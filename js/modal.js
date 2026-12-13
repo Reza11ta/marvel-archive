@@ -44,7 +44,6 @@ export function initModal({ onClose } = {}) {
     facts: document.getElementById('modal-facts'),
     castWrap: document.getElementById('modal-cast-wrap'),
     cast: document.getElementById('modal-cast'),
-    link: document.getElementById('modal-link'),
   };
 
   dialog.querySelector('.modal-close')?.addEventListener('click', closeModal);
@@ -144,7 +143,6 @@ function populate(record) {
     .map((person) => `<li>${escapeHtml(person.name)}${person.character ? ` <span>${escapeHtml(person.character)}</span>` : ''}</li>`)
     .join('');
 
-  fields.link.href = record.tmdbUrl || `https://www.themoviedb.org/${record.type === 'tv' ? 'tv' : 'movie'}/${record.tmdbId}`;
 }
 
 export function openModal(record) {

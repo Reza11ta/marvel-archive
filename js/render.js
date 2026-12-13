@@ -100,7 +100,7 @@ export function renderPhases(container, collections, records) {
       const countLabel = phase.count === 1 ? t('phases.titleOne') : t('phases.titles', { count: formatNumber(phase.count || 0) });
       return `<button type="button" class="phase-card" data-phase="${phase.phase}" aria-label="${escapeHtml(`${phaseLabel(phase.phase)} — ${countLabel}`)}">
         <span class="phase-top">
-          <span class="phase-number">${escapeHtml(String(phase.phase).padStart(2, '0'))}</span>
+          <span class="phase-number">${escapeHtml(formatNumber(phase.phase))}</span>
           <span class="phase-count">${escapeHtml(countLabel)}</span>
         </span>
         <span class="phase-name">${escapeHtml(t('phases.cardName', { n: formatNumber(phase.phase) }))}</span>
@@ -164,17 +164,6 @@ export function renderUniverses(container, collections, records) {
     .join('');
 }
 
-export function renderAnimationRail(container, records) {
-  const items = records
-    .filter((record) => record.animation)
-    .sort((a, b) => Number(b.featured) - Number(a.featured) || (b.rating || 0) - (a.rating || 0) || (b.year || 0) - (a.year || 0))
-    .slice(0, 16);
-
-  container.innerHTML = items
-    .map((record, index) => `<div class="rail-item">${cardMarkup(record, { index, wide: false })}</div>`)
-    .join('');
-}
-
 export function renderFiltersChips(container, state, labels, onRemove) {
   const chips = [];
   const add = (type, label) => chips.push({ type, label });
@@ -187,7 +176,7 @@ export function renderFiltersChips(container, state, labels, onRemove) {
   if (state.genre !== 'all') add('genre', t('library.chipGenre', { value: labels.genre }));
 
   container.innerHTML = chips
-    .map((chip) => `<span class="filter-chip">${escapeHtml(chip.label)}<button type="button" data-remove="${chip.type}" aria-label="${escapeHtml(`Remove ${chip.label}`)}">×</button></span>`)
+    .map((chip) => `<span class="filter-chip">${escapeHtml(chip.label)}<button type="button" data-remove="${chip.type}" aria-label="${escapeHtml(t('library.removeFilter', { value: chip.label }))}">×</button></span>`)
     .join('');
 
   container.querySelectorAll('button[data-remove]').forEach((button) => {

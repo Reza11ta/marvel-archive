@@ -16,7 +16,6 @@ import {
   renderGrid,
   renderPhases,
   renderUniverses,
-  renderAnimationRail,
   renderFiltersChips,
   escapeHtml,
 } from './render.js';
@@ -69,15 +68,9 @@ function cacheElements() {
   elements.activeFilters = $('#active-filters');
   elements.phaseGrid = $('#phase-grid');
   elements.universeGrid = $('#universe-grid');
-  elements.animationRail = $('#animation-rail');
   elements.random = $('#random-title');
-  elements.menuToggle = $('.menu-toggle');
-  elements.nav = $('#main-nav');
   elements.langButtons = $$('.lang-switch button');
-  elements.stats = $$('[data-stat]');
   elements.toast = $('#toast');
-  elements.header = $('.site-header');
-  elements.footerYear = $('#footer-year');
 }
 
 function debounce(fn, wait) {
@@ -105,32 +98,8 @@ function updateLangButtons() {
   }
 }
 
-function animateStat(element, target) {
-  if (!element) return;
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduced || target < 5) {
-    element.textContent = formatNumber(target);
-    return;
-  }
-  const start = performance.now();
-  const duration = 900;
-  const from = 0;
-  const step = (now) => {
-    const progress = Math.min(1, (now - start) / duration);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    element.textContent = formatNumber(Math.round(from + (target - from) * eased));
-    if (progress < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
-}
-
 function updateStats() {
   const stats = buildStats(state.records);
-  const values = { total: stats.total, movies: stats.movies, shows: stats.shows, animation: stats.animation, mcu: stats.mcu };
-  for (const element of elements.stats) {
-    const key = element.dataset.stat;
-    if (key in values) animateStat(element, values[key]);
-  }
   const counts = {
     all: stats.total,
     movie: stats.movies,
@@ -140,7 +109,6 @@ function updateStats() {
   $$('[data-count]').forEach((element) => {
     element.textContent = formatNumber(counts[element.dataset.count] || 0);
   });
-  if (elements.footerYear) elements.footerYear.textContent = new Date().getFullYear();
 }
 
 const UNIVERSE_ORDER = [
@@ -214,7 +182,7 @@ function syncControls() {
     elements.searchClear.hidden = !state.query;
   }
   for (const button of elements.typeTabs) {
-    button.setAttribute('aria-selected', String(button.dataset.type === state.type));
+    button.setAttribute('aria-pressed', String(button.dataset.type === state.type));
   }
   if (state.ready) {
     elements.universe.value = state.universe;
@@ -282,9 +250,7 @@ function updateLibrary({ scroll = false } = {}) {
   const total = state.records.length;
   const visible = state.visible.length;
   if (!visible) {
-    elements.results.innerHTML = t('library.resultsOne', {}) && total === 1
-      ? t('library.resultsOne')
-      : t('library.results', { count: formatNumber(0) });
+    elements.results.textContent = t('library.results', { count: formatNumber(0) });
   } else if (visible === total) {
     elements.results.innerHTML = total === 1
       ? t('library.resultsOne')
@@ -393,7 +359,6 @@ function handleHash() {
 function renderSections() {
   renderPhases(elements.phaseGrid, state.collections, state.records);
   renderUniverses(elements.universeGrid, state.collections, state.records);
-  renderAnimationRail(elements.animationRail, state.records);
 }
 
 function changeLanguage(lang) {
@@ -402,6 +367,7 @@ function changeLanguage(lang) {
   setLang(state.lang);
   applyStaticTranslations();
   updateLangButtons();
+  updateStats();
   populateFilters();
   renderSections();
   updateLibrary();
@@ -487,10 +453,6 @@ function bindEvents() {
     if (card) openRecord(state.byKey.get(card.dataset.key));
   });
 
-  elements.animationRail.addEventListener('click', (event) => {
-    const card = event.target.closest('.card[data-key]');
-    if (card) openRecord(state.byKey.get(card.dataset.key));
-  });
 
   elements.phaseGrid.addEventListener('click', (event) => {
     const card = event.target.closest('[data-phase]');
@@ -524,40 +486,13 @@ function bindEvents() {
     button.addEventListener('click', () => changeLanguage(button.dataset.lang));
   }
 
-  elements.menuToggle.addEventListener('click', () => {
-    const open = elements.nav.classList.toggle('is-open');
-    elements.menuToggle.setAttribute('aria-expanded', String(open));
-  });
-
-  elements.nav.addEventListener('click', (event) => {
-    if (event.target.closest('a')) {
-      elements.nav.classList.remove('is-open');
-      elements.menuToggle.setAttribute('aria-expanded', 'false');
-    }
-  });
-
-  document.addEventListener('click', (event) => {
-    if (!elements.nav.classList.contains('is-open')) return;
-    if (!event.target.closest('.site-header')) {
-      elements.nav.classList.remove('is-open');
-      elements.menuToggle.setAttribute('aria-expanded', 'false');
-    }
-  });
-
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && elements.nav.classList.contains('is-open')) {
-      elements.nav.classList.remove('is-open');
-      elements.menuToggle.setAttribute('aria-expanded', 'false');
-    }
-    if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '') && !document.activeElement?.isContentEditable) {
+    if (event.key === '/' && !modal.isOpen() && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '') && !document.activeElement?.isContentEditable) {
       event.preventDefault();
       elements.search.focus();
     }
   });
 
-  window.addEventListener('scroll', () => {
-    elements.header.classList.toggle('is-scrolled', window.scrollY > 12);
-  }, { passive: true });
 }
 
 function initReveal() {
@@ -575,23 +510,6 @@ function initReveal() {
     }
   }, { threshold: 0.01, rootMargin: '0px 0px 20% 0px' });
   elementsToReveal.forEach((element) => observer.observe(element));
-}
-
-function initScrollSpy() {
-  const links = $$('.main-nav a');
-  const sections = links
-    .map((link) => document.querySelector(link.getAttribute('href')))
-    .filter(Boolean);
-  if (!sections.length) return;
-  const observer = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      for (const link of links) {
-        link.classList.toggle('is-active', link.getAttribute('href') === `#${entry.target.id}`);
-      }
-    }
-  }, { rootMargin: '-38% 0px -55% 0px', threshold: 0 });
-  sections.forEach((section) => observer.observe(section));
 }
 
 async function load() {
@@ -632,7 +550,6 @@ function init() {
   readUrlState();
   bindEvents();
   initReveal();
-  initScrollSpy();
   load();
 }
 

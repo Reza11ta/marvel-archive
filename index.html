@@ -28,120 +28,24 @@
     <div class="bg-noise"></div>
   </div>
 
-  <header class="site-header" id="top">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="MARVEL ARCHIVE — home">
-        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
-          <defs>
-            <linearGradient id="markGrad" x1="8" y1="6" x2="40" y2="42" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#8ef0c2"/>
-              <stop offset=".5" stop-color="#2fbf82"/>
-              <stop offset="1" stop-color="#7d8f84"/>
-            </linearGradient>
-          </defs>
-          <path d="M24 2.8 43.2 13.6v20.8L24 45.2 4.8 34.4V13.6L24 2.8Z" fill="none" stroke="url(#markGrad)" stroke-width="1.6"/>
-          <path d="M13.5 33.5V15.2L24 25l10.5-9.8v18.3" fill="none" stroke="url(#markGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="24" cy="24" r="2.1" fill="#8ef0c2"/>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-top">MARVEL</span>
-          <span class="brand-bottom">ARCHIVE</span>
-        </span>
-      </a>
-
-      <nav class="main-nav" id="main-nav" aria-label="Primary">
-        <a href="#library" data-i18n="nav.library">Library</a>
-        <a href="#phases" data-i18n="nav.phases">Phases</a>
-        <a href="#universes" data-i18n="nav.universes">Universes</a>
-        <a href="#animation" data-i18n="nav.animation">Animation</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language / زبان">
-          <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
-          <button type="button" data-lang="fa" aria-pressed="false">FA</button>
-        </div>
-        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
-          <span class="sr-only" data-i18n="a11y.menu">Menu</span>
-          <span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
   <main id="main">
-    <section class="intro" aria-labelledby="intro-title">
-      <div class="shell intro-grid">
-        <div class="intro-copy reveal">
-          <p class="eyebrow">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-i18n="intro.eyebrow">The cinematic universe, indexed</span>
-          </p>
-          <h1 id="intro-title" class="intro-title">
-            <span class="title-line">MARVEL</span>
-            <span class="title-line title-line--accent">ARCHIVE</span>
-          </h1>
-          <p class="lede" data-i18n="intro.lede">
-            A curated library of films, series and animation — from the Infinity Saga to the multiverse,
-            across every Marvel universe worth knowing.
-          </p>
-          <div class="intro-actions">
-            <a class="btn btn-primary" href="#library">
-              <span data-i18n="intro.explore">Explore the archive</span>
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <button class="btn btn-ghost" type="button" id="random-title">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7M21 16v5h-5M14 14l7 7M3 8V3h5M10 10 3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span data-i18n="intro.random">Surprise me</span>
-            </button>
-          </div>
-          <p class="intro-footnote" data-i18n="intro.footnote">Movies · Series · Animation · Verified timelines · EN / FA</p>
-        </div>
-
-        <aside class="stats-panel reveal" aria-labelledby="stats-title">
-          <div class="stats-head">
-            <h2 id="stats-title" data-i18n="stats.title">Archive index</h2>
-            <span class="live-dot"><span data-i18n="stats.live">local data</span></span>
-          </div>
-          <div class="stats-grid">
-            <div class="stat">
-              <span class="stat-value" data-stat="total">—</span>
-              <span class="stat-label" data-i18n="stats.titles">Titles</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value" data-stat="movies">—</span>
-              <span class="stat-label" data-i18n="stats.movies">Films</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value" data-stat="shows">—</span>
-              <span class="stat-label" data-i18n="stats.shows">Series</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value" data-stat="animation">—</span>
-              <span class="stat-label" data-i18n="stats.animation">Animation</span>
-            </div>
-          </div>
-          <div class="stats-note">
-            <span class="note-kicker" data-i18n="stats.mcuKicker">Marvel Cinematic Universe</span>
-            <span class="note-value"><span data-stat="mcu">—</span> <span data-i18n="stats.mcuEntries">entries mapped</span></span>
-          </div>
-        </aside>
-      </div>
-    </section>
-
     <section class="section library-section" id="library" aria-labelledby="library-title">
       <div class="shell">
-        <header class="section-head reveal">
+        <header class="archive-heading">
           <div>
-            <p class="section-kicker" data-i18n="library.kicker">The collection</p>
-            <h2 id="library-title" data-i18n="library.title">Every story. One archive.</h2>
+            <h1 id="library-title" lang="en" dir="ltr">MARVEL <span>ARCHIVE</span></h1>
+            <p data-i18n="library.subtitle">Movies, series and animation. Search the archive or open a title for details.</p>
           </div>
-          <p class="section-sub" data-i18n="library.subtitle">
-            Search, filter and sort the full library. Open any title for cast, timeline and production details.
-          </p>
+          <div class="archive-actions">
+            <button class="btn btn-ghost" type="button" id="random-title" data-i18n="intro.random">Random title</button>
+            <div class="lang-switch" role="group" aria-label="Language / زبان">
+              <button type="button" data-lang="en" class="is-active" aria-pressed="true" lang="en">EN</button>
+              <button type="button" data-lang="fa" aria-pressed="false" lang="fa">FA</button>
+            </div>
+          </div>
         </header>
 
-        <div class="toolbar reveal" role="search">
+        <div class="toolbar" role="search">
           <div class="search-field">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
             <label class="sr-only" for="search" data-i18n="library.searchLabel">Search titles</label>
@@ -151,15 +55,15 @@
             </button>
           </div>
 
-          <div class="type-tabs" role="tablist" aria-label="Production type">
-            <button type="button" role="tab" aria-selected="true" data-type="all"><span data-i18n="library.all">All</span><span class="tab-count" data-count="all">—</span></button>
-            <button type="button" role="tab" aria-selected="false" data-type="movie"><span data-i18n="library.movies">Films</span><span class="tab-count" data-count="movie">—</span></button>
-            <button type="button" role="tab" aria-selected="false" data-type="tv"><span data-i18n="library.series">Series</span><span class="tab-count" data-count="tv">—</span></button>
-            <button type="button" role="tab" aria-selected="false" data-type="animation"><span data-i18n="library.animation">Animation</span><span class="tab-count" data-count="animation">—</span></button>
+          <div class="type-tabs" role="group" aria-label="Production type" data-i18n-aria-label="library.type">
+            <button type="button" aria-pressed="true" data-type="all"><span data-i18n="library.all">All</span><span class="tab-count" data-count="all">—</span></button>
+            <button type="button" aria-pressed="false" data-type="movie"><span data-i18n="library.movies">Films</span><span class="tab-count" data-count="movie">—</span></button>
+            <button type="button" aria-pressed="false" data-type="tv"><span data-i18n="library.series">Series</span><span class="tab-count" data-count="tv">—</span></button>
+            <button type="button" aria-pressed="false" data-type="animation"><span data-i18n="library.animation">Animation</span><span class="tab-count" data-count="animation">—</span></button>
           </div>
         </div>
 
-        <div class="filter-row reveal">
+        <div class="filter-row">
           <label class="select-field">
             <span data-i18n="library.universe">Universe</span>
             <select id="filter-universe"></select>
@@ -197,7 +101,7 @@
           <div class="active-filters" id="active-filters"></div>
         </div>
 
-        <div class="card-grid" id="card-grid" aria-live="polite">
+        <div class="card-grid" id="card-grid">
           <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
           <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
           <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
@@ -245,47 +149,15 @@
       </div>
     </section>
 
-    <section class="section animation-section" id="animation" aria-labelledby="animation-title">
-      <div class="shell">
-        <header class="section-head reveal">
-          <div>
-            <p class="section-kicker" data-i18n="animation.kicker">The animated wing</p>
-            <h2 id="animation-title" data-i18n="animation.title">Ink, motion, multiverse.</h2>
-          </div>
-          <p class="section-sub" data-i18n="animation.subtitle">Animated films and series, from Saturday-morning classics to Spider-Verse and X-Men ’97.</p>
-        </header>
-        <div class="poster-rail" id="animation-rail"></div>
-      </div>
-    </section>
+    <aside class="shell attribution" aria-label="TMDB attribution">
+      <img src="./assets/images/tmdb-logo.svg" alt="TMDB" width="22" height="22" loading="lazy">
+      <p data-i18n="footer.tmdb">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    </aside>
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-grid">
-      <div class="footer-brand">
-        <span class="brand-top">MARVEL</span>
-        <span class="brand-bottom">ARCHIVE</span>
-        <p data-i18n="footer.note">An independent, personal archive. Not affiliated with Marvel Studios or The Walt Disney Company.</p>
-      </div>
-      <div class="footer-links">
-        <a href="#library" data-i18n="nav.library">Library</a>
-        <a href="#phases" data-i18n="nav.phases">Phases</a>
-        <a href="#universes" data-i18n="nav.universes">Universes</a>
-        <a href="#animation" data-i18n="nav.animation">Animation</a>
-        <a href="https://github.com/Reza11ta/marvel-archive" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-      <div class="footer-meta">
-        <p class="credit credit-en" lang="en">Made with ☕ by <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Reza Tavakoli</a></p>
-        <p class="credit credit-fa" lang="fa" dir="rtl">ساخته شده با ☕ توسط <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">رضا توکلی</a></p>
-        <p class="attribution">
-          <img src="./assets/images/tmdb-logo.svg" alt="TMDB" width="22" height="22" loading="lazy">
-          <span data-i18n="footer.tmdb">This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
-        </p>
-      </div>
-    </div>
-    <div class="shell footer-bottom">
-      <span data-i18n="footer.built">Built with HTML, CSS & vanilla JavaScript</span>
-      <span class="footer-year">© <span id="footer-year">2026</span></span>
-    </div>
+    <p class="credit credit-en" lang="en">Made with ☕ by <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Reza Tavakoli</a></p>
+    <p class="credit credit-fa" lang="fa" dir="rtl">ساخته شده با ☕ توسط <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">رضا توکلی</a></p>
   </footer>
 
   <dialog class="detail-modal" id="detail-dialog" aria-labelledby="modal-title">
@@ -312,12 +184,6 @@
           <div class="modal-cast" id="modal-cast-wrap">
             <h3 data-i18n="modal.cast">Main cast</h3>
             <ul id="modal-cast"></ul>
-          </div>
-          <div class="modal-actions">
-            <a class="btn btn-ghost" id="modal-link" href="#" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="modal.tmdb">View on TMDB</span>
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M20 14v6H4V4h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
           </div>
         </div>
       </div>

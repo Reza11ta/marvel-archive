@@ -17,6 +17,9 @@ The design takes its atmosphere from oxidised emerald, brushed metal and near-bl
 - Complete RTL Persian interface with locally hosted Vazirmatn, plus local Sora and Manrope.
 - Local JSON data and locally downloaded artwork. **No API calls are made when the site is used.**
 - Responsive layouts, lazy images, reduced-motion support, keyboard-friendly controls.
+- Compact archive-first interface with no navigation bar or hero; animations remain in the main library rather than a separate section.
+- Featured cards use local landscape backdrops with titles below the artwork; readable badges distinguish movies, TV series and animation.
+- All 133 productions have English and Persian titles and overviews. Missing translations were completed manually from the existing English summaries.
 
 ## Technology
 
@@ -133,7 +136,7 @@ Each record contains:
 
 `key`, `tmdbId`, `type`, `format`, `animation`, `category`, `universe`, `franchise`, `mcu`, `phase`, `saga`, `featured`, `title { en, fa, original }`, `overview { en, fa }`, `releaseDate`, `year`, `tagline`, `poster`, `backdrop`, `ratings { tmdb, imdb, votes }`, `runtime`, `episodeRuntime`, `seasons`, `episodes`, `genres`, `directors`, `cast`, `imdbId`, `tmdbUrl`, `chronoOrder`, `chronoGroup`, `releaseOrder`.
 
-Persian text falls back to English when a translation does not exist. Missing images render a designed poster placeholder rather than an empty card.
+All current records contain both languages. Title and overview helpers also handle blank or whitespace-only values, using another available language or a localized message. Missing images render a designed poster placeholder rather than an empty card.
 
 ## Chronology notes
 
@@ -146,8 +149,14 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 - Metadata and artwork originate from [The Movie Database (TMDB)](https://www.themoviedb.org/).
 - Marvel characters, titles and artwork belong to their respective rights holders. This is a non-commercial personal portfolio project.
 - IMDb ratings are included when an `OMDB_API_KEY` is configured; otherwise the field is `null` and `data/collection-report.json` records the limitation. TMDB ratings are always included.
-- Some Persian titles or overviews may fall back to English if TMDB has no Persian translation.
-- The archive is curated, not exhaustive. Persian titles and overviews fall back to English when TMDB has no Persian translation.
+- Local translations fill TMDB's gaps: 20 Persian titles and 41 overviews were completed from the existing production context without changing factual metadata.
+- The archive is curated, not exhaustive.
+
+## Refinement verification
+
+`npm run validate` checks all records for complete bilingual titles and overviews, duplicate IDs/keys and local artwork availability.
+
+Focused browser checks passed for bilingual search, combined filters, all five sorting modes, reset and empty states, phase/universe shortcuts, modal opening/closing and focus restoration, language persistence, deep links, loading retry and reduced motion. All 31 animations remain accessible. The five requested featured backdrops were checked on desktop and touch mobile. Both languages were checked at widths of 320, 375, 390, 640, 768, 1024 and 1440 pixels with no horizontal overflow. Footer links and separate TMDB attribution were also verified.
 
 ## Credits
 

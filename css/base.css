@@ -96,7 +96,6 @@
   --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-fa: 'Vazirmatn', 'Manrope', system-ui, sans-serif;
   --shell: 1240px;
-  --header-h: 68px;
   --ease: cubic-bezier(0.22, 0.68, 0.24, 1);
 }
 
@@ -106,7 +105,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 26px);
+  scroll-padding-top: 26px;
   -webkit-text-size-adjust: 100%;
 }
 

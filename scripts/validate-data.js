@@ -23,6 +23,8 @@ let errors = 0;
 let missingPosters = 0;
 let missingBackdrops = 0;
 let missingFa = 0;
+let missingEnglish = 0;
+let missingPersianTitles = 0;
 
 for (const record of records) {
   if (!record.key || !record.tmdbId || !record.title?.en) {
@@ -41,7 +43,21 @@ for (const record of records) {
   ids.add(record.tmdbId);
   if (!record.poster || !fs.existsSync(path.join(ROOT, record.poster))) missingPosters += 1;
   if (!record.backdrop || !fs.existsSync(path.join(ROOT, record.backdrop))) missingBackdrops += 1;
-  if (!record.overview?.fa) missingFa += 1;
+  if (!record.title?.en?.trim() || !record.overview?.en?.trim()) {
+    console.error(`Missing English title or overview: ${record.key}`);
+    missingEnglish += 1;
+    errors += 1;
+  }
+  if (!/[\u0600-\u06ff]/.test(record.title?.fa || '')) {
+    console.error(`Missing Persian title: ${record.key}`);
+    missingPersianTitles += 1;
+    errors += 1;
+  }
+  if (!/[\u0600-\u06ff]/.test(record.overview?.fa || '')) {
+    console.error(`Missing Persian overview: ${record.key}`);
+    missingFa += 1;
+    errors += 1;
+  }
 }
 
 const stats = {
@@ -54,6 +70,8 @@ const stats = {
   missingPosters,
   missingBackdrops,
   missingFa,
+  missingPersianTitles,
+  missingEnglish,
   errors,
 };
 console.log(JSON.stringify(stats, null, 2));

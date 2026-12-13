@@ -429,16 +429,17 @@ export function recordTypeLabel(record, lang = currentLang) {
 }
 
 export function recordTitle(record, lang = currentLang) {
-  if (lang === 'fa') return record.title?.fa || record.title?.en || 'Untitled';
-  return record.title?.en || record.title?.fa || 'Untitled';
+  const titles = record.title || {};
+  return [titles[lang], titles.en, titles.fa, titles.original]
+    .find((value) => typeof value === 'string' && value.trim())?.trim()
+    || (lang === 'fa' ? 'عنوان ثبت نشده' : 'Untitled');
 }
 
 export function recordOverview(record, lang = currentLang) {
-  if (lang === 'fa') {
-    const fa = record.overview?.fa;
-    if (fa && fa.trim()) return fa;
-  }
-  return record.overview?.en || '';
+  const overviews = record.overview || {};
+  return [overviews[lang], overviews.en, overviews.fa]
+    .find((value) => typeof value === 'string' && value.trim())?.trim()
+    || (lang === 'fa' ? 'خلاصهٔ داستان هنوز در دسترس نیست.' : 'A synopsis is not available yet.');
 }
 
 export function applyStaticTranslations() {

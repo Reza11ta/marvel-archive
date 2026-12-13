@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050a07">
+  <meta name="description" content="MARVEL ARCHIVE — a premium, bilingual library of Marvel films, series and animation. Built with HTML, CSS and vanilla JavaScript.">
+  <meta property="og:title" content="MARVEL ARCHIVE — Cinematic Universe Library">
+  <meta property="og:description" content="A curated, bilingual Marvel archive: films, series, animation, universes and timelines.">
+  <meta property="og:type" content="website">
+  <title>MARVEL ARCHIVE — Cinematic Universe Library</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/sora-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#library" data-i18n="a11y.skip">Skip to library</a>
+
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-glow bg-glow--one"></div>
+    <div class="bg-glow bg-glow--two"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="MARVEL ARCHIVE — home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="markGrad" x1="8" y1="6" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#8ef0c2"/>
+              <stop offset=".5" stop-color="#2fbf82"/>
+              <stop offset="1" stop-color="#7d8f84"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 2.8 43.2 13.6v20.8L24 45.2 4.8 34.4V13.6L24 2.8Z" fill="none" stroke="url(#markGrad)" stroke-width="1.6"/>
+          <path d="M13.5 33.5V15.2L24 25l10.5-9.8v18.3" fill="none" stroke="url(#markGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="24" r="2.1" fill="#8ef0c2"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-top">MARVEL</span>
+          <span class="brand-bottom">ARCHIVE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="#library" data-i18n="nav.library">Library</a>
+        <a href="#phases" data-i18n="nav.phases">Phases</a>
+        <a href="#universes" data-i18n="nav.universes">Universes</a>
+        <a href="#animation" data-i18n="nav.animation">Animation</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language / زبان">
+          <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+          <button type="button" data-lang="fa" aria-pressed="false">FA</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+          <span class="sr-only" data-i18n="a11y.menu">Menu</span>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="shell intro-grid">
+        <div class="intro-copy reveal">
+          <p class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="intro.eyebrow">The cinematic universe, indexed</span>
+          </p>
+          <h1 id="intro-title" class="intro-title">
+            <span class="title-line">MARVEL</span>
+            <span class="title-line title-line--accent">ARCHIVE</span>
+          </h1>
+          <p class="lede" data-i18n="intro.lede">
+            A curated library of films, series and animation — from the Infinity Saga to the multiverse,
+            across every Marvel universe worth knowing.
+          </p>
+          <div class="intro-actions">
+            <a class="btn btn-primary" href="#library">
+              <span data-i18n="intro.explore">Explore the archive</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" id="random-title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7M21 16v5h-5M14 14l7 7M3 8V3h5M10 10 3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="intro.random">Surprise me</span>
+            </button>
+          </div>
+          <p class="intro-footnote" data-i18n="intro.footnote">Movies · Series · Animation · Verified timelines · EN / FA</p>
+        </div>
+
+        <aside class="stats-panel reveal" aria-labelledby="stats-title">
+          <div class="stats-head">
+            <h2 id="stats-title" data-i18n="stats.title">Archive index</h2>
+            <span class="live-dot"><span data-i18n="stats.live">local data</span></span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat">
+              <span class="stat-value" data-stat="total">—</span>
+              <span class="stat-label" data-i18n="stats.titles">Titles</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-stat="movies">—</span>
+              <span class="stat-label" data-i18n="stats.movies">Films</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-stat="shows">—</span>
+              <span class="stat-label" data-i18n="stats.shows">Series</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-stat="animation">—</span>
+              <span class="stat-label" data-i18n="stats.animation">Animation</span>
+            </div>
+          </div>
+          <div class="stats-note">
+            <span class="note-kicker" data-i18n="stats.mcuKicker">Marvel Cinematic Universe</span>
+            <span class="note-value"><span data-stat="mcu">—</span> <span data-i18n="stats.mcuEntries">entries mapped</span></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section library-section" id="library" aria-labelledby="library-title">
+      <div class="shell">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="library.kicker">The collection</p>
+            <h2 id="library-title" data-i18n="library.title">Every story. One archive.</h2>
+          </div>
+          <p class="section-sub" data-i18n="library.subtitle">
+            Search, filter and sort the full library. Open any title for cast, timeline and production details.
+          </p>
+        </header>
+
+        <div class="toolbar reveal" role="search">
+          <div class="search-field">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="search" data-i18n="library.searchLabel">Search titles</label>
+            <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search by title, cast or universe…" data-i18n-placeholder="library.searchPlaceholder">
+            <button class="search-clear" type="button" id="search-clear" aria-label="Clear search" data-i18n-aria-label="library.clearSearch" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+
+          <div class="type-tabs" role="tablist" aria-label="Production type">
+            <button type="button" role="tab" aria-selected="true" data-type="all"><span data-i18n="library.all">All</span><span class="tab-count" data-count="all">—</span></button>
+            <button type="button" role="tab" aria-selected="false" data-type="movie"><span data-i18n="library.movies">Films</span><span class="tab-count" data-count="movie">—</span></button>
+            <button type="button" role="tab" aria-selected="false" data-type="tv"><span data-i18n="library.series">Series</span><span class="tab-count" data-count="tv">—</span></button>
+            <button type="button" role="tab" aria-selected="false" data-type="animation"><span data-i18n="library.animation">Animation</span><span class="tab-count" data-count="animation">—</span></button>
+          </div>
+        </div>
+
+        <div class="filter-row reveal">
+          <label class="select-field">
+            <span data-i18n="library.universe">Universe</span>
+            <select id="filter-universe"></select>
+          </label>
+          <label class="select-field">
+            <span data-i18n="library.phase">MCU phase</span>
+            <select id="filter-phase"></select>
+          </label>
+          <label class="select-field">
+            <span data-i18n="library.year">Release year</span>
+            <select id="filter-year"></select>
+          </label>
+          <label class="select-field">
+            <span data-i18n="library.genre">Genre</span>
+            <select id="filter-genre"></select>
+          </label>
+          <label class="select-field">
+            <span data-i18n="library.sort">Sort by</span>
+            <select id="sort-by">
+              <option value="release" data-i18n="sort.release">Release order</option>
+              <option value="chrono" data-i18n="sort.chrono">Chronological</option>
+              <option value="newest" data-i18n="sort.newest">Newest first</option>
+              <option value="oldest" data-i18n="sort.oldest">Oldest first</option>
+              <option value="rating" data-i18n="sort.rating">Highest rated</option>
+            </select>
+          </label>
+          <button class="btn btn-reset" type="button" id="reset-filters">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="library.reset">Reset</span>
+          </button>
+        </div>
+
+        <div class="library-status">
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+          <div class="active-filters" id="active-filters"></div>
+        </div>
+
+        <div class="card-grid" id="card-grid" aria-live="polite">
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-mark" aria-hidden="true">∅</div>
+          <h3 data-i18n="library.emptyTitle">Nothing in this corner of the multiverse</h3>
+          <p data-i18n="library.emptyText">Try a different search or clear a filter to bring the archive back.</p>
+          <button class="btn btn-primary" type="button" id="empty-reset" data-i18n="library.resetFilters">Reset filters</button>
+        </div>
+
+        <div class="error-state" id="error-state" hidden>
+          <h3 data-i18n="library.errorTitle">The archive could not be opened</h3>
+          <p data-i18n="library.errorText">The local JSON files are missing or blocked. Run the project through a local web server and try again.</p>
+          <button class="btn btn-ghost" type="button" id="retry-load" data-i18n="library.retry">Retry</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section phases-section" id="phases" aria-labelledby="phases-title">
+      <div class="shell">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="phases.kicker">The Infinity Saga → the Multiverse Saga</p>
+            <h2 id="phases-title" data-i18n="phases.title">Six phases. One throughline.</h2>
+          </div>
+          <p class="section-sub" data-i18n="phases.subtitle">Only MCU productions receive phases. Pick a phase to filter the library.</p>
+        </header>
+        <div class="phase-grid" id="phase-grid"></div>
+      </div>
+    </section>
+
+    <section class="section universes-section" id="universes" aria-labelledby="universes-title">
+      <div class="shell">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="universes.kicker">Beyond one timeline</p>
+            <h2 id="universes-title" data-i18n="universes.title">Separate worlds, separate rules.</h2>
+          </div>
+          <p class="section-sub" data-i18n="universes.subtitle">The MCU is only one universe. Explore Fox’s X-Men, Sony’s Spider-Man worlds, the Spider-Verse and more.</p>
+        </header>
+        <div class="universe-grid" id="universe-grid"></div>
+      </div>
+    </section>
+
+    <section class="section animation-section" id="animation" aria-labelledby="animation-title">
+      <div class="shell">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="animation.kicker">The animated wing</p>
+            <h2 id="animation-title" data-i18n="animation.title">Ink, motion, multiverse.</h2>
+          </div>
+          <p class="section-sub" data-i18n="animation.subtitle">Animated films and series, from Saturday-morning classics to Spider-Verse and X-Men ’97.</p>
+        </header>
+        <div class="poster-rail" id="animation-rail"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <span class="brand-top">MARVEL</span>
+        <span class="brand-bottom">ARCHIVE</span>
+        <p data-i18n="footer.note">An independent, personal archive. Not affiliated with Marvel Studios or The Walt Disney Company.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#library" data-i18n="nav.library">Library</a>
+        <a href="#phases" data-i18n="nav.phases">Phases</a>
+        <a href="#universes" data-i18n="nav.universes">Universes</a>
+        <a href="#animation" data-i18n="nav.animation">Animation</a>
+        <a href="https://github.com/Reza11ta/marvel-archive" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-meta">
+        <p class="credit credit-en" lang="en">Made with ☕ by <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Reza Tavakoli</a></p>
+        <p class="credit credit-fa" lang="fa" dir="rtl">ساخته شده با ☕ توسط <a href="https://reza11ta.github.io/portfolio/" target="_blank" rel="noopener noreferrer">رضا توکلی</a></p>
+        <p class="attribution">
+          <img src="./assets/images/tmdb-logo.svg" alt="TMDB" width="22" height="22" loading="lazy">
+          <span data-i18n="footer.tmdb">This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+        </p>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span data-i18n="footer.built">Built with HTML, CSS & vanilla JavaScript</span>
+      <span class="footer-year">© <span id="footer-year">2026</span></span>
+    </div>
+  </footer>
+
+  <dialog class="detail-modal" id="detail-dialog" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <button class="modal-close" type="button" aria-label="Close details" data-i18n-aria-label="modal.close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-hero">
+        <img id="modal-backdrop" alt="" loading="eager" decoding="async">
+        <div class="modal-hero-fade"></div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-poster-wrap">
+          <img id="modal-poster" class="modal-poster" alt="" loading="eager" decoding="async">
+        </div>
+        <div class="modal-main">
+          <p class="modal-eyebrow" id="modal-universe"></p>
+          <h2 id="modal-title"></h2>
+          <p class="modal-original" id="modal-original"></p>
+          <div class="modal-meta" id="modal-meta"></div>
+          <div class="modal-genres" id="modal-genres"></div>
+          <p class="modal-overview" id="modal-overview"></p>
+          <dl class="modal-facts" id="modal-facts"></dl>
+          <div class="modal-cast" id="modal-cast-wrap">
+            <h3 data-i18n="modal.cast">Main cast</h3>
+            <ul id="modal-cast"></ul>
+          </div>
+          <div class="modal-actions">
+            <a class="btn btn-ghost" id="modal-link" href="#" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="modal.tmdb">View on TMDB</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M20 14v6H4V4h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
+

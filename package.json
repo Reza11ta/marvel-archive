@@ -5,7 +5,11 @@
   "description": "Premium cinematic Marvel library built with vanilla HTML, CSS and JavaScript.",
   "scripts": {
     "collect": "node scripts/collect.js",
+    "collect:web": "node scripts/collect-web.js",
     "serve": "node scripts/serve.js",
     "validate": "node scripts/validate-data.js"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0"
   }
 }

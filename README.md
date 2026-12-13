@@ -1,3 +1,153 @@
 # MARVEL ARCHIVE
 
-A premium cinematic Marvel library. Built with HTML, CSS and vanilla JavaScript.
+A premium, bilingual (English / Persian) cinematic library of Marvel films, television series and animation — built as a static website with **HTML5, vanilla CSS and vanilla JavaScript**.
+
+The design takes its atmosphere from oxidised emerald, brushed metal and near-black cinematic light. It is an independent, personal portfolio project and is **not** affiliated with Marvel Studios, The Walt Disney Company or TMDB.
+
+![MARVEL ARCHIVE](assets/favicon.svg)
+
+## Highlights
+
+- Curated archive of 130+ Marvel productions from 1998 onward.
+- MCU phases assigned only to MCU live-action productions; animations keep their own category.
+- Separate universes: MCU, Marvel Television, Fox X-Men, Sony's Spider-Man Universe, Spider-Verse, Raimi trilogy, Amazing Spider-Man, Fantastic Four, Blade, Marvel Knights and more.
+- Search across English and Persian titles, cast, directors, genres and universes.
+- Filters for type, universe, MCU phase, year and genre; five sort modes including release order and in-universe chronology.
+- Cinematic detail modal with backdrop, poster, overview, cast, crew, runtime, seasons/episodes and timeline.
+- Complete RTL Persian interface with locally hosted Vazirmatn, plus local Sora and Manrope.
+- Local JSON data and locally downloaded artwork. **No API calls are made when the site is used.**
+- Responsive layouts, lazy images, reduced-motion support, keyboard-friendly controls.
+
+## Technology
+
+- HTML5
+- Vanilla CSS (custom properties, grid, flexbox, container-free responsive layout)
+- Vanilla JavaScript ES modules
+- Node.js only for development tooling (TMDB collection, local server, validation)
+- No frontend framework, no build step, no runtime dependency
+
+## Project structure
+
+```
+.
+├── index.html
+├── css/
+│   ├── base.css          # tokens, fonts, reset, atmosphere
+│   ├── layout.css        # header, intro, sections, footer
+│   ├── components.css    # cards, filters, phases, modal
+│   └── responsive.css    # intentional mobile / tablet layouts
+├── js/
+│   ├── app.js            # state, filters, events, orchestration
+│   ├── data.js           # local JSON loading and normalization
+│   ├── i18n.js           # EN/FA dictionary and formatters
+│   ├── modal.js          # accessible detail dialog
+│   └── render.js         # cards and archive sections
+├── data/
+│   ├── movies.json
+│   ├── tv-shows.json
+│   ├── animations.json
+│   ├── collections.json
+│   ├── meta.json
+│   └── collection-report.json
+├── assets/
+│   ├── fonts/
+│   └── images/
+│       ├── posters/
+│       ├── backdrops/
+│       └── tmdb-logo.svg
+├── scripts/
+│   ├── catalog.js        # curated list of titles
+│   ├── collect.js        # TMDB API collector
+│   ├── collect-web.js    # TMDB website fallback collector
+│   ├── validate-data.js
+│   └── serve.js
+├── .github/workflows/collect.yml
+└── .env.example
+```
+
+## Run locally
+
+```bash
+npm run serve
+```
+
+Open <http://localhost:4173>. The site must be served over HTTP because it uses ES modules and `fetch()` for local JSON.
+
+You can use any static server instead:
+
+```bash
+python -m http.server 4173
+```
+
+Opening `index.html` directly with `file://` will show the built-in error state.
+
+## TMDB data collection
+
+Create a local `.env.local` file in the project root:
+
+```env
+TMDB_BEARER_TOKEN=your_v4_read_access_token
+# or, as a fallback:
+TMDB_API_KEY=your_v3_api_key
+```
+
+The legacy variable name `API_Read_Access_Token` in a root `.env` file is also supported.
+
+Then:
+
+```bash
+npm run collect       # official TMDB API
+npm run collect:web   # fallback: official TMDB website, no credentials exposed
+npm run validate      # check JSON integrity and local images
+```
+
+The collector:
+
+- searches TMDB by title and year, avoiding remakes and duplicate TMDB IDs;
+- fetches English and Persian metadata, cast, crew, ratings, seasons and episode counts;
+- downloads posters (`w500`) and backdrops (`w1280`) into `assets/images/`;
+- retries failed requests, handles rate limits, caches website pages, and never hardcodes credentials;
+- writes `data/*.json` plus `data/collection-report.json` with failures, warnings and missing assets.
+
+`scripts/collect.js` is the primary API path. `scripts/collect-web.js` is a resilient fallback for networks where `api.themoviedb.org` is unreachable: it reads the same official TMDB pages and writes an identical schema.
+
+### GitHub Actions
+
+`.github/workflows/collect.yml` can refresh the dataset automatically. Add `TMDB_BEARER_TOKEN` as an encrypted repository secret, then run the **Collect TMDB data** workflow manually. The workflow commits refreshed data back to the repository.
+
+## Deploy to GitHub Pages
+
+1. Push the project to GitHub.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch `main` and folder `/ (root)`.
+5. Save. The site will be published at `https://<user>.github.io/<repo>/`.
+
+The project is fully static and uses relative paths, so no base-path configuration is needed. `.nojekyll` is included so files are served as-is.
+
+## Data model (abridged)
+
+Each record contains:
+
+`key`, `tmdbId`, `type`, `format`, `animation`, `category`, `universe`, `franchise`, `mcu`, `phase`, `saga`, `featured`, `title { en, fa, original }`, `overview { en, fa }`, `releaseDate`, `year`, `tagline`, `poster`, `backdrop`, `ratings { tmdb, imdb, votes }`, `runtime`, `episodeRuntime`, `seasons`, `episodes`, `genres`, `directors`, `cast`, `imdbId`, `tmdbUrl`, `chronoOrder`, `chronoGroup`, `releaseOrder`.
+
+Persian text falls back to English when a translation does not exist. Missing images render a designed poster placeholder rather than an empty card.
+
+## Chronology notes
+
+Release order is based on real release dates. Chronological order is a curated, coarse in-universe placement. The MCU is grouped by narrative era (`1943–1945`, `2018–2023`, `2026–2027`, etc.) instead of pretending every title has an exact date. Fox’s X-Men, Sony’s universe, the Raimi trilogy, the Amazing Spider-Man films and the Spider-Verse are kept as separate timelines. Animated productions do not receive MCU phases.
+
+## Attribution and limitations
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+- Metadata and artwork originate from [The Movie Database (TMDB)](https://www.themoviedb.org/).
+- Marvel characters, titles and artwork belong to their respective rights holders. This is a non-commercial personal portfolio project.
+- IMDb ratings are included when the collection environment can reach IMDb; otherwise the field is `null` and the report records the limitation.
+- Some Persian titles or overviews may fall back to English if TMDB has no Persian translation.
+- The archive is curated, not exhaustive.
+
+## Credits
+
+Made with ☕ by [Reza Tavakoli](https://reza11ta.github.io/portfolio/).
+

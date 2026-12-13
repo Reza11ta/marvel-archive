@@ -271,8 +271,8 @@ const CHRONO_SPECIAL = {
   '1960s · Earth-828': 'دهه ۱۹۶۰ · زمین ۸۲۸',
 };
 const SAGA_LABELS = {
-  'The Infinity Saga': { en: 'The Infinity Saga', fa: 'ساگای بی‌نهایت' },
-  'The Multiverse Saga': { en: 'The Multiverse Saga', fa: 'ساگای مولتی‌ورس' },
+  'The Infinity Saga': { en: 'The Infinity Saga', fa: 'حماسهٔ بی‌نهایت' },
+  'The Multiverse Saga': { en: 'The Multiverse Saga', fa: 'حماسهٔ چندجهانی' },
 };
 
 let currentLang = 'en';

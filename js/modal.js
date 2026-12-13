@@ -15,7 +15,7 @@ import {
   franchiseLabel,
   chronoLabel,
 } from './i18n.js';
-import { escapeHtml } from './render.js';
+import { escapeHtml, artworkPosition } from './render.js';
 
 const STAR = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>';
 
@@ -53,7 +53,10 @@ export function initModal({ onClose } = {}) {
   dialog.addEventListener('close', () => {
     document.body.classList.remove('modal-open');
     document.body.style.overflow = '';
-    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    const focusTarget = lastFocused?.isConnected
+      ? lastFocused
+      : [...document.querySelectorAll('.card[data-key]')].find((card) => card.dataset.key === dialog.dataset.key);
+    focusTarget?.focus();
     lastFocused = null;
     closeHandler?.();
   });
@@ -73,6 +76,7 @@ function populate(record) {
   const overview = recordOverview(record);
 
   const image = record.backdropPath || record.posterPath;
+  backdrop.style.objectPosition = artworkPosition(record.key);
   if (image) {
     backdrop.src = image;
     backdrop.alt = '';

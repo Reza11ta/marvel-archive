@@ -85,9 +85,9 @@
   .card-overlay span { display: none; }
 
   .phase-grid { grid-template-columns: 1fr; gap: 10px; }
-  .phase-card { min-height: 142px; padding: 15px; }
-  .phase-number { font-size: 2.2rem; }
-  .phase-name { margin-top: 10px; font-size: 0.95rem; }
+  .phase-card { min-height: 174px; padding: 18px; }
+  .phase-number { font-size: 2.65rem; }
+  .phase-name { margin-top: 14px; font-size: 1.08rem; }
   .universe-grid { grid-template-columns: 1fr; gap: 10px; }
   .universe-card { min-height: 138px; padding: 15px; }
   .universe-title { font-size: 1rem; }
@@ -140,5 +140,11 @@
   .archive-actions { width: 100%; justify-content: space-between; }
   .type-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
   .type-tabs button { min-width: 0; height: 42px; padding-inline: 5px; font-size: 0.72rem; }
+  .type-badge { font-size: 0.68rem; padding: 3px 6px; }
+  .select-field > span { font-size: 0.63rem; letter-spacing: 0.03em; }
+  .select-field select { min-height: 34px; font-size: 0.78rem; }
+  .filter-chip { font-size: 0.72rem; padding-block: 3px; }
+  .filter-chip button { width: 28px; height: 28px; font-size: 0.95rem; }
+  .search-clear { width: 34px; height: 34px; }
   .attribution { align-items: flex-start; font-size: 0.66rem; }
 }

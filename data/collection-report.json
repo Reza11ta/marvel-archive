@@ -161,7 +161,7 @@
   "notes": "Initial full web collection completed in about 3 minutes. Four ambiguous matches were corrected with explicit TMDB IDs and refreshed.",
   "localization": {
     "source": "Manual translations from existing English overviews",
-    "titlesCompleted": 19,
+    "titlesCompleted": 20,
     "overviewsCompleted": 41,
     "keys": [
       "ghost-rider-2007",

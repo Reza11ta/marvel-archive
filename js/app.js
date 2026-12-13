@@ -241,6 +241,9 @@ function typeLabelFor(value) {
 
 function updateLibrary({ scroll = false } = {}) {
   if (!state.ready) return;
+  clearTimeout(searchTimer);
+  state.query = elements.search.value.trim();
+  elements.searchClear.hidden = !state.query;
   state.visible = sortedRecords(filteredRecords());
 
   renderGrid(elements.grid, state.visible);
@@ -268,11 +271,21 @@ function updateLibrary({ scroll = false } = {}) {
     genre: state.genre === 'all' ? '' : genreLabel(state.genre),
   }, removeFilter);
 
+  for (const name of ['universe', 'phase', 'year', 'genre', 'sort']) {
+    const active = state[name] !== (name === 'sort' ? 'release' : 'all');
+    elements[name].closest('.select-field').classList.toggle('is-active', active);
+  }
+  elements.reset.disabled = !state.query && state.type === 'all'
+    && ['universe', 'phase', 'year', 'genre'].every((name) => state[name] === 'all')
+    && state.sort === 'release';
+
   syncUrl();
   if (scroll) scrollToLibrary();
 }
 
 function removeFilter(type) {
+  clearTimeout(searchTimer);
+  state.query = elements.search.value.trim();
   if (type === 'query') {
     state.query = '';
     elements.search.value = '';
@@ -417,6 +430,8 @@ function bindEvents() {
 
   for (const button of elements.typeTabs) {
     button.addEventListener('click', () => {
+      clearTimeout(searchTimer);
+      state.query = elements.search.value.trim();
       state.type = button.dataset.type;
       syncControls();
       updateLibrary();
@@ -458,6 +473,8 @@ function bindEvents() {
     const card = event.target.closest('[data-phase]');
     if (!card) return;
     state.phase = card.dataset.phase;
+    state.year = 'all';
+    state.genre = 'all';
     state.type = 'all';
     state.universe = 'all';
     state.query = '';
@@ -471,6 +488,8 @@ function bindEvents() {
     const card = event.target.closest('[data-universe]');
     if (!card) return;
     state.universe = card.dataset.universe;
+    state.year = 'all';
+    state.genre = 'all';
     state.phase = 'all';
     state.type = 'all';
     state.query = '';
@@ -535,6 +554,7 @@ async function load() {
     console.error(error);
     state.ready = false;
     elements.grid.innerHTML = '';
+    delete elements.grid.dataset.signature;
     elements.grid.hidden = true;
     elements.empty.hidden = true;
     elements.error.hidden = false;

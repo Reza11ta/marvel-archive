@@ -2,6 +2,7 @@
 
 import {
   t,
+  getLang,
   formatNumber,
   formatYear,
   formatRating,
@@ -19,7 +20,18 @@ const WIDE_FEATURED = new Set([
   'deadpool-wolverine-2024',
   'fantastic-four-first-steps-2025',
   'spider-man-into-the-spider-verse-2018',
+  'spider-man-across-the-spider-verse-2023',
 ]);
+
+const ARTWORK_POSITIONS = {
+  'spider-man-no-way-home-2021': '58% 36%',
+  'spider-man-into-the-spider-verse-2018': '50% 28%',
+  'spider-man-across-the-spider-verse-2023': '50% 30%',
+  'deadpool-wolverine-2024': '50% 32%',
+  'fantastic-four-first-steps-2025': '50% 30%',
+};
+
+export const artworkPosition = (key) => ARTWORK_POSITIONS[key] || '50% 30%';
 
 export function escapeHtml(value) {
   return String(value ?? '')
@@ -38,9 +50,10 @@ export function cardMarkup(record, { index = 0, wide = false } = {}) {
   const type = recordTypeLabel(record);
   const universe = universeLabel(record.universe);
   const wideClass = wide ? ' card--wide' : '';
-  const delay = Math.min(280, index * 12);
-  const poster = record.posterPath
-    ? `<img src="${escapeHtml(record.posterPath)}" alt="" width="500" height="750" loading="lazy" decoding="async">`
+  const image = wide ? record.backdropPath || record.posterPath : record.posterPath;
+  const typeClass = record.animation ? 'animation' : record.type === 'tv' ? 'tv' : 'movie';
+  const poster = image
+    ? `<img src="${escapeHtml(image)}" alt="" width="${wide ? 1280 : 500}" height="${wide ? 720 : 750}" loading="${index < 6 ? 'eager' : 'lazy'}" decoding="async">`
     : `<span class="poster-fallback" data-initials="${escapeHtml(record.initials)}" aria-hidden="true"></span>`;
   const rating = record.rating
     ? `<span class="rating-chip" title="${escapeHtml(t('modal.rating'))}">${STAR_ICON}${escapeHtml(formatRating(record.rating))}</span>`
@@ -49,26 +62,36 @@ export function cardMarkup(record, { index = 0, wide = false } = {}) {
     ? `<span class="featured-chip">${escapeHtml(t('modal.featured'))}</span>`
     : '';
 
-  return `<button type="button" class="card${wideClass}" data-key="${escapeHtml(record.key)}" style="--delay:${delay}ms" aria-label="${escapeHtml(`${title} (${year}) — ${type}, ${universe}. ${t('misc.viewDetails')}`)}">
+  const body = `<span class="card-body">
+    <span class="card-year">${escapeHtml(year)}</span>
+    <span class="card-title">${escapeHtml(title)}</span>
+    <span class="card-sub"><span class="type-badge type-badge--${typeClass}">${escapeHtml(type)}</span><span class="card-universe">${escapeHtml(universe)}</span></span>
+  </span>`;
+
+  return `<button type="button" class="card${wideClass}" data-key="${escapeHtml(record.key)}" aria-label="${escapeHtml(`${title} (${year}) — ${type}, ${universe}. ${t('misc.viewDetails')}`)}">
     <span class="card-media">
       ${poster}
       <span class="card-topline">${rating}${featured}</span>
-      <span class="card-body">
-        <span class="card-year">${escapeHtml(year)}</span>
-        <span class="card-title">${escapeHtml(title)}</span>
-        <span class="card-sub">${escapeHtml(type)}<i class="dot"></i>${escapeHtml(universe)}</span>
-      </span>
+      ${wide ? '' : body}
       <span class="card-overlay"><span>${escapeHtml(t('misc.viewDetails'))}</span></span>
     </span>
+    ${wide ? body : ''}
   </button>`;
 }
 
 export function renderGrid(container, records) {
+  const signature = `${getLang()}:${records.map((record) => record.key).join(',')}`;
+  if (container.dataset.signature === signature) return;
+  container.dataset.signature = signature;
+  container.getAnimations().forEach((animation) => animation.cancel());
   if (!records.length) {
     container.innerHTML = '';
     return;
   }
   container.innerHTML = records.map((record, index) => cardMarkup(record, { index, wide: WIDE_FEATURED.has(record.key) })).join('');
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    container.animate([{ opacity: 0.7 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
+  }
 }
 
 function pickPosters(records, count = 4) {
@@ -88,13 +111,11 @@ function stripMarkup(records, count = 5) {
 
 export function renderPhases(container, collections, records) {
   const phases = collections?.phases?.length ? collections.phases : [1, 2, 3, 4, 5, 6].map((phase) => ({ phase, count: 0, keys: [] }));
-  const byKey = new Map(records.map((record) => [record.key, record]));
   const maxCount = Math.max(...phases.map((phase) => phase.count || 0), 1);
 
   container.innerHTML = phases
     .filter((phase) => phase.phase >= 1 && phase.phase <= 6)
     .map((phase) => {
-      const items = (phase.keys || []).map((key) => byKey.get(key)).filter(Boolean);
       const percent = Math.round(((phase.count || 0) / maxCount) * 100);
       const saga = phase.phase <= 3 ? t('phases.infinity') : t('phases.multiverse');
       const countLabel = phase.count === 1 ? t('phases.titleOne') : t('phases.titles', { count: formatNumber(phase.count || 0) });

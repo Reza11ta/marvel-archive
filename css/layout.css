@@ -116,7 +116,7 @@ html[lang='fa'] .credit-fa { display: block; }
   width: 40px;
   height: auto;
   opacity: 0.85;
-  filter: grayscale(1) brightness(2);
+  filter: invert(1);
   margin-top: 1px;
 }
 

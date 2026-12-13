@@ -1,0 +1,11 @@
+{
+  "name": "marvel-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium cinematic Marvel library built with vanilla HTML, CSS and JavaScript.",
+  "scripts": {
+    "collect": "node scripts/collect.js",
+    "serve": "node scripts/serve.js",
+    "validate": "node scripts/validate-data.js"
+  }
+}

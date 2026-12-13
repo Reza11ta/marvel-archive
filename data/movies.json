@@ -1,0 +1,5856 @@
+[
+  {
+    "key": "blade-1998",
+    "tmdbId": 36647,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Blade",
+    "franchise": "Blade",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Blade",
+      "fa": "تیغه",
+      "original": "Blade"
+    },
+    "overview": {
+      "en": "The Daywalker known as \"Blade\" - a half-vampire, half-mortal man - becomes the protector of humanity against an underground army of vampires.",
+      "fa": "با بليد (و نه ماتريکس برادران واچووسکي، 1999)، دوره ي تازه ي فيلم هاي اکشن آغاز مي شود. فيلم در ترکيب اکشن و جلوه هاي ويژه (به خصوص در صحنه ي آغازين) متفاوت و موفق عمل مي کند. «بليد» يکي از نخستين قهرمانان افريقايي – امريکايي داستان هاي مصور است که (با طراحي جين کولن و قصه ي مارو وولفمن) در سال 1973 پا به عرصه گذاشت. دنباله ها: بليد2 (گيلرمو دل تورو، 2002) و بليد: قسمت سوم (ديويد گوير، 2004). ـ داستان: خون آشامي مادر «بليد» را در دوره ي بارداري اش مي گزد. او هنگام مرگ، ناخواسته تمام خصوصيات خوب يک خون آشام را به هم راه بهترين ويژگي هاي انساني به پسرش منتقل مي کند. «بليد» (اسنايپس) رشد مي کند و به شکارچي خون آشام ها تبديل مي شود تا انتقام مرگ مادرش را بگيرد....."
+    },
+    "releaseDate": "1998-08-21",
+    "year": 1998,
+    "tagline": "Against an army of Immortals, one warrior must draw first blood.",
+    "poster": "assets/images/posters/blade-1998.jpg",
+    "backdrop": "assets/images/backdrops/blade-1998.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 7171
+    },
+    "runtime": 121,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Horror",
+      "Action"
+    ],
+    "directors": [
+      "Stephen Norrington"
+    ],
+    "cast": [
+      {
+        "name": "Wesley Snipes",
+        "character": "Blade"
+      },
+      {
+        "name": "N'Bushe Wright",
+        "character": "Karen"
+      },
+      {
+        "name": "Stephen Dorff",
+        "character": "Deacon Frost"
+      },
+      {
+        "name": "Kris Kristofferson",
+        "character": "Whistler"
+      },
+      {
+        "name": "Donal Logue",
+        "character": "Quinn"
+      },
+      {
+        "name": "Udo Kier",
+        "character": "Dragonetti"
+      }
+    ],
+    "imdbId": "tt0120611",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36647-blade",
+    "chronoOrder": 3501,
+    "chronoGroup": "1998",
+    "releaseOrder": 1
+  },
+  {
+    "key": "x-men-2000",
+    "tmdbId": 36657,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men",
+      "fa": "مردان ایکس",
+      "original": "X-Men"
+    },
+    "overview": {
+      "en": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
+      "fa": "دو مرد با قدرت‌های خارق‌العاده به یک آکادمی خصوصی از هم نوعانشان می‌آیند. در واقع افراد این آکادمی تیمی از ابرقهرمان‌ها هستند که باید با یک تشکیلات تروریستی با قدرت‌های مشابه مقابله کند."
+    },
+    "releaseDate": "2000-07-13",
+    "year": 2000,
+    "tagline": "Trust a few. Fear the rest.",
+    "poster": "assets/images/posters/x-men-2000.jpg",
+    "backdrop": "assets/images/backdrops/x-men-2000.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 12859
+    },
+    "runtime": 104,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Bryan Singer"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "Patrick Stewart",
+        "character": "Xavier"
+      },
+      {
+        "name": "Ian McKellen",
+        "character": "Magneto"
+      },
+      {
+        "name": "Famke Janssen",
+        "character": "Jean Grey"
+      },
+      {
+        "name": "James Marsden",
+        "character": "Cyclops"
+      },
+      {
+        "name": "Halle Berry",
+        "character": "Storm"
+      }
+    ],
+    "imdbId": "tt0120903",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36657-x-men",
+    "chronoOrder": 2100,
+    "chronoGroup": "2000s",
+    "releaseOrder": 2
+  },
+  {
+    "key": "blade-2-2002",
+    "tmdbId": 36586,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Blade",
+    "franchise": "Blade",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Blade II",
+      "fa": "تیغه ۲",
+      "original": "Blade II"
+    },
+    "overview": {
+      "en": "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+      "fa": "دنباله ی فیلم تیغ(استیون نارینگتن، 1998) که خود الهام گرفته از داستان مصوری به همین نام اثر مارو وولفمن و جین کولَن از مجموعه انتشارات مارول است. اسنایپس ستاره ی این فیلم ها(که دستی در تولیدشان هم دارد) با بهره جویی از مهارتش در ورزش های رزمی، تصویری کاملاً وفادار به «بلید» در داستان مصور اصلی ارائه می دهد. دنباله: بلید: قسمت سوم(دیوید گویر، 2004). ـ داستان: «بلید» (اسنایپس) موجودی نیم انسان/نیم خون آشام وشکارچی بی رحم خون آشامان است. کلیدهای موفقیت بلید، «سِرُم»ای است که به او اجازه می دهد در مقابل نیاز خودش به خونخواری مقاومت کند؛ واز طرف دیگر سلاح هایی مرگبار و مبتکرانه که هردوی این ها را استاد و مرشدش، «ویسلر» (کریستوفرسن) در اختیار او گذاشته است..."
+    },
+    "releaseDate": "2002-03-22",
+    "year": 2002,
+    "tagline": "Faster. Sharper. Deadlier.",
+    "poster": "assets/images/posters/blade-2-2002.jpg",
+    "backdrop": "assets/images/backdrops/blade-2-2002.jpg",
+    "ratings": {
+      "tmdb": 6.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 5566
+    },
+    "runtime": 117,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Fantasy",
+      "Horror",
+      "Action",
+      "Thriller"
+    ],
+    "directors": [
+      "Guillermo del Toro"
+    ],
+    "cast": [
+      {
+        "name": "Wesley Snipes",
+        "character": "Blade"
+      },
+      {
+        "name": "Kris Kristofferson",
+        "character": "Whistler"
+      },
+      {
+        "name": "Norman Reedus",
+        "character": "Scud"
+      },
+      {
+        "name": "Ron Perlman",
+        "character": "Reinhardt"
+      },
+      {
+        "name": "Leonor Varela",
+        "character": "Nyssa"
+      },
+      {
+        "name": "Thomas Kretschmann",
+        "character": "Damaskinos"
+      }
+    ],
+    "imdbId": "tt0187738",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36586-blade-ii",
+    "chronoOrder": 3502,
+    "chronoGroup": "2002",
+    "releaseOrder": 4
+  },
+  {
+    "key": "spider-man-2002",
+    "tmdbId": 557,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Raimi Spider-Man Trilogy",
+    "franchise": "Raimi Trilogy",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spider-Man",
+      "fa": "مرد عنکبوتی",
+      "original": "Spider-Man"
+    },
+    "overview": {
+      "en": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "fa": "یک نوجوان دبیرستانی خجالتی و ترسو بعد از اینکه توسط یک عنکبوت جهش یافته گزیده می‌شود، خصوصیاتی همانند عنکبوت‌ها در بدن خود مشاهده می‌کند. بعد از حادثه غم انگیزی که برای خانواده‌اش رخ می‌دهد، او تصمیم می‌گیرد از این توانایی‌های منحصر به فردش، همانند قهرمان‌ها در مقابل انسان‌های شرور استفاده کند."
+    },
+    "releaseDate": "2002-05-01",
+    "year": 2002,
+    "tagline": "Go for the ultimate spin.",
+    "poster": "assets/images/posters/spider-man-2002.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-2002.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 21951
+    },
+    "runtime": 121,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Sam Raimi"
+    ],
+    "cast": [
+      {
+        "name": "Tobey Maguire",
+        "character": "Spider-Man / Peter Parker"
+      },
+      {
+        "name": "Willem Dafoe",
+        "character": "Green Goblin / Norman Osborn"
+      },
+      {
+        "name": "Kirsten Dunst",
+        "character": "Mary Jane Watson"
+      },
+      {
+        "name": "James Franco",
+        "character": "Harry Osborn"
+      },
+      {
+        "name": "Cliff Robertson",
+        "character": "Ben Parker"
+      },
+      {
+        "name": "Rosemary Harris",
+        "character": "May Parker"
+      }
+    ],
+    "imdbId": "tt0145487",
+    "tmdbUrl": "https://www.themoviedb.org/movie/557-spider-man",
+    "chronoOrder": 3001,
+    "chronoGroup": "2002",
+    "releaseOrder": 5
+  },
+  {
+    "key": "daredevil-2003",
+    "tmdbId": 9480,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Marvel Knights",
+    "franchise": "Marvel Knights",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Daredevil",
+      "fa": "بی‌باک",
+      "original": "Daredevil"
+    },
+    "overview": {
+      "en": "By day, blind attorney Matt Murdock toils for justice in Hell's Kitchen. By night, he's Daredevil, The Man Without Fear - a powerful, masked vigilante stalking the dark streets with an uncanny \"radar sense\" that allows him to \"see\" with superhuman capabilities. But when the love of his life, fiery Elektra Natchios, is targeted by New York City's ruthless Kingpin of crime and his deadly assassin Bullseye, Daredevil may be about to meet his match.",
+      "fa": "داستان سریال درباره شخصیتی با نام مت مورداک می باشد، کسی که در کودکی بینایی خود را از دست داد اما در عوض حواس خارق العاده ای را به دست آورد. حال او در روز به عنوان یکی وکیل، و در شب به عنوان یک ابر قهرمان در نیویورک مدرن با بی قانونی مبارزه می کند..."
+    },
+    "releaseDate": "2003-02-14",
+    "year": 2003,
+    "tagline": "When the streets have gone to Hell, have faith in the devil.",
+    "poster": "assets/images/posters/daredevil-2003.jpg",
+    "backdrop": "assets/images/backdrops/daredevil-2003.jpg",
+    "ratings": {
+      "tmdb": 5.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 5728
+    },
+    "runtime": 103,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "directors": [
+      "Mark Steven Johnson"
+    ],
+    "cast": [
+      {
+        "name": "Ben Affleck",
+        "character": "Matt Murdock / Daredevil"
+      },
+      {
+        "name": "Jennifer Garner",
+        "character": "Elektra"
+      },
+      {
+        "name": "Colin Farrell",
+        "character": "Bullseye"
+      },
+      {
+        "name": "Michael Clarke Duncan",
+        "character": "Kingpin / Fisk"
+      },
+      {
+        "name": "Joe Pantoliano",
+        "character": "Urich"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Franklin Nelson"
+      }
+    ],
+    "imdbId": "tt0287978",
+    "tmdbUrl": "https://www.themoviedb.org/movie/9480-daredevil",
+    "chronoOrder": 3601,
+    "chronoGroup": "2003",
+    "releaseOrder": 6
+  },
+  {
+    "key": "x2-2003",
+    "tmdbId": 36658,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X2",
+      "fa": "مردان ایکس ۲",
+      "original": "X2"
+    },
+    "overview": {
+      "en": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
+      "fa": "بلافاصله پس از حوادث قسمت اول آغاز می شود. ولورین مرد سر سخت، در پی یافتن گذشته خود است. پروفسور چارلز بزرگترین تله پاتیست جهان نیز مشغول اداره مدرسه ایکس است. او در این مدرسه به میوتانتهای جوان نحوه استفاده صلح آمیز از تواناییهای خارق العاده شان را آموزش می دهد (میتانتها موجودات جهش یافته با تواناییهای خارق العاده هستند). اما ماگنتو بر خلاف وی معتقد است که میوتانتها بخاطر توانایی و دانایی بیشتر بایستی بر انسانها و جهان حکومت کنند. در همین هنگام موضوع میوتانتها تبدیل به یک بحث سیاسی حساس در میان انسانها شده است. در این زمان حادثه سو قصد به جان رئیس جمهور پیش می آید که توسط یک میوتانت مرموز به اسم خزنده شب انجام می شود. رئیس جمهور جان سالم بدر می برد اما موج مبارزه با میوتانتها در سطح کشور براه می افتد. در این هنگام نیروهای نظامی به رهبری ژنرال استرایکر به مدرسه ایکس حمله کرده و میوتانتها را بازداشت و محاصره می کنند. این در حالیست که در واقع استرایکر همان کسی است که در پشت ماجرای ترور بوده و این نقشه را برای نابودی میوتانتها طرح کرده است"
+    },
+    "releaseDate": "2003-04-27",
+    "year": 2003,
+    "tagline": "The time has come for those who are different to stand united.",
+    "poster": "assets/images/posters/x2-2003.jpg",
+    "backdrop": "assets/images/backdrops/x2-2003.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11474
+    },
+    "runtime": 133,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Bryan Singer"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "Patrick Stewart",
+        "character": "Professor Charles Xavier"
+      },
+      {
+        "name": "Ian McKellen",
+        "character": "Erik Lehnsherr / Magneto"
+      },
+      {
+        "name": "James Marsden",
+        "character": "Scott Summers / Cyclops"
+      },
+      {
+        "name": "Brian Cox",
+        "character": "William Stryker"
+      },
+      {
+        "name": "Famke Janssen",
+        "character": "Jean Grey"
+      }
+    ],
+    "imdbId": "tt0290334",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36658-x2",
+    "chronoOrder": 2101,
+    "chronoGroup": "2000s",
+    "releaseOrder": 7
+  },
+  {
+    "key": "hulk-2003",
+    "tmdbId": 1927,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Other Marvel Adaptations",
+    "franchise": "Other Marvel Adaptations",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Hulk",
+      "fa": "هالک",
+      "original": "Hulk"
+    },
+    "overview": {
+      "en": "Bruce Banner, a genetics researcher with a tragic past, suffers massive radiation exposure in his laboratory that causes him to transform into a raging green monster when he gets angry.",
+      "fa": "بروس بنر، یک محقق ژنتیک با گذشته‌ای غم انگیز، بخاطر یک بیماری هر موقع که خشمگین میشود به غول سبز بزرگ خشمگین تبدیل میشود."
+    },
+    "releaseDate": "2003-06-19",
+    "year": 2003,
+    "tagline": "What if everything you were forced to keep inside was suddenly set free?",
+    "poster": "assets/images/posters/hulk-2003.jpg",
+    "backdrop": "assets/images/backdrops/hulk-2003.jpg",
+    "ratings": {
+      "tmdb": 5.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 6618
+    },
+    "runtime": 138,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "directors": [
+      "Ang Lee"
+    ],
+    "cast": [
+      {
+        "name": "Eric Bana",
+        "character": "Bruce Banner"
+      },
+      {
+        "name": "Jennifer Connelly",
+        "character": "Betty Ross"
+      },
+      {
+        "name": "Sam Elliott",
+        "character": "Ross"
+      },
+      {
+        "name": "Josh Lucas",
+        "character": "Talbot"
+      },
+      {
+        "name": "Nick Nolte",
+        "character": "Father"
+      },
+      {
+        "name": "Paul Kersey",
+        "character": "Young David Banner"
+      }
+    ],
+    "imdbId": "tt0286716",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1927-hulk",
+    "chronoOrder": 3801,
+    "chronoGroup": "2003",
+    "releaseOrder": 8
+  },
+  {
+    "key": "the-punisher-2004",
+    "tmdbId": 7220,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Marvel Knights",
+    "franchise": "Marvel Knights",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Punisher",
+      "fa": "مجازاتگر",
+      "original": "The Punisher"
+    },
+    "overview": {
+      "en": "When undercover FBI agent Frank Castle's wife and son are slaughtered, he becomes 'the Punisher' -- a ruthless vigilante willing to go to any length to avenge his family.",
+      "fa": "دومین فیلمی است که براساس کمیک بوک مجازاتگر ساخته و در سال ۲۰۰۴ میلادی اکران عمومی شد. در این فیلم توماس جین نقش \"فرانک کاستل\" (پانیشر) را بازی می کند و جان تراولتا نقش منفی این فیلم را ایفا کرده است. به دستور هاوارد ساینت (جان تراولتا) فرانک کاستل (توماس جین) و خانواده‌اش، ترور می شوند. اما فرانک از این حادثه شوم جان سالم بدر برده و در پی انتقام برمی آید و تبدیل به مامور مجازات می شود ..."
+    },
+    "releaseDate": "2004-04-15",
+    "year": 2004,
+    "tagline": "There is no justice, there is only revenge.",
+    "poster": "assets/images/posters/the-punisher-2004.jpg",
+    "backdrop": "assets/images/backdrops/the-punisher-2004.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3388
+    },
+    "runtime": 124,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "directors": [
+      "Jonathan Hensleigh"
+    ],
+    "cast": [
+      {
+        "name": "Thomas Jane",
+        "character": "Frank Castle / The Punisher"
+      },
+      {
+        "name": "John Travolta",
+        "character": "Howard Saint"
+      },
+      {
+        "name": "Will Patton",
+        "character": "Quentin Glass"
+      },
+      {
+        "name": "Roy Scheider",
+        "character": "Frank Castle, Sr."
+      },
+      {
+        "name": "Laura Harring",
+        "character": "Livia Saint"
+      },
+      {
+        "name": "Ben Foster",
+        "character": "Specker Dave"
+      }
+    ],
+    "imdbId": "tt0330793",
+    "tmdbUrl": "https://www.themoviedb.org/movie/7220-the-punisher",
+    "chronoOrder": 3603,
+    "chronoGroup": "2004",
+    "releaseOrder": 10
+  },
+  {
+    "key": "spider-man-2-2004",
+    "tmdbId": 558,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Raimi Spider-Man Trilogy",
+    "franchise": "Raimi Trilogy",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spider-Man 2",
+      "fa": "مرد عنکبوتی ۲",
+      "original": "Spider-Man 2"
+    },
+    "overview": {
+      "en": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
+      "fa": "«پیتر پارکر» (مگوایر) خود را از فعالیت‌های نجات بخش کنار کشیده و با زحمت درسش را در دانشگاه کلمبیا ادامه می‌دهد و کماکان به عنوان عکاسی نیمه وقت برای روزنامه‌ی «دیلی با گل» کار می‌کند. تا این که ناچار می‌شود برای مقابله با تهدیدات دانشمند دیوانه‌ای به نام «دکتر اکتاویوس» (مولینا) وارد عمل شود..."
+    },
+    "releaseDate": "2004-06-25",
+    "year": 2004,
+    "tagline": "There's a hero in all of us.",
+    "poster": "assets/images/posters/spider-man-2-2004.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-2-2004.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 17355
+    },
+    "runtime": 127,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Sam Raimi"
+    ],
+    "cast": [
+      {
+        "name": "Tobey Maguire",
+        "character": "Spider-Man / Peter Parker"
+      },
+      {
+        "name": "Kirsten Dunst",
+        "character": "Mary Jane Watson"
+      },
+      {
+        "name": "James Franco",
+        "character": "Harry Osborn"
+      },
+      {
+        "name": "Alfred Molina",
+        "character": "Doc Ock / Otto Octavius"
+      },
+      {
+        "name": "Rosemary Harris",
+        "character": "May Parker"
+      },
+      {
+        "name": "J.K. Simmons",
+        "character": "J. Jonah Jameson"
+      }
+    ],
+    "imdbId": "tt0316654",
+    "tmdbUrl": "https://www.themoviedb.org/movie/558-spider-man-2",
+    "chronoOrder": 3002,
+    "chronoGroup": "2004",
+    "releaseOrder": 11
+  },
+  {
+    "key": "blade-trinity-2004",
+    "tmdbId": 36648,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Blade",
+    "franchise": "Blade",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Blade: Trinity",
+      "fa": "تیغه: سه‌ گانگی",
+      "original": "Blade: Trinity"
+    },
+    "overview": {
+      "en": "For years, Blade has fought against the vampires in the cover of the night. But now, after falling into the crosshairs of the FBI, he is forced out into the daylight, where he is driven to join forces with a clan of human vampire hunters he never knew existed—The Nightstalkers. Together with Abigail and Hannibal, two deftly trained Nightstalkers, Blade follows a trail of blood to the ancient creature that is also hunting him—the original vampire, Dracula.",
+      "fa": "تیغه: سه‌گانگی (به انگلیسی: Blade: Trinity) فیلمی خون‌آشامی - ابرقهرمانی محصول سال ۲۰۰۴ آمریکا به نویسندگی و کارگردانی دیوید اس. گویر است. این فیلم سومین قسمت در مجموعه فیلم‌های تیغه به شمار می‌رود و پس از نسخه‌های تیغه و تیغه ۲ است. در این فیلم بازیگرانی همچون وسلی اسنایپس، کریس کریستوفرسون، جسیکا بیل، رایان رینولدز، دامینیک پرسل تریپل اچ، پارکر پوزی، کلوم کیت رنی، ناتاشا لیون، جان مایکل هیگینس، پتن اسوالت، جیمز رمار اریک بوگوسیان و کریستوفر هیردال ایفای نقش کرده‌اند."
+    },
+    "releaseDate": "2004-12-08",
+    "year": 2004,
+    "tagline": "The final hunt begins.",
+    "poster": "assets/images/posters/blade-trinity-2004.jpg",
+    "backdrop": "assets/images/backdrops/blade-trinity-2004.jpg",
+    "ratings": {
+      "tmdb": 5.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4587
+    },
+    "runtime": 113,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Horror",
+      "Science Fiction"
+    ],
+    "directors": [
+      "David S. Goyer"
+    ],
+    "cast": [
+      {
+        "name": "Wesley Snipes",
+        "character": "Blade"
+      },
+      {
+        "name": "Jessica Biel",
+        "character": "Abigail Whistler"
+      },
+      {
+        "name": "Ryan Reynolds",
+        "character": "Hannibal King"
+      },
+      {
+        "name": "Kris Kristofferson",
+        "character": "Whistler"
+      },
+      {
+        "name": "Dominic Purcell",
+        "character": "Drake"
+      },
+      {
+        "name": "Parker Posey",
+        "character": "Danica Talos"
+      }
+    ],
+    "imdbId": "tt0359013",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36648-blade-trinity",
+    "chronoOrder": 3503,
+    "chronoGroup": "2004",
+    "releaseOrder": 12
+  },
+  {
+    "key": "elektra-2005",
+    "tmdbId": 9947,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Marvel Knights",
+    "franchise": "Marvel Knights",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Elektra",
+      "fa": "الکترا",
+      "original": "Elektra"
+    },
+    "overview": {
+      "en": "Elektra the warrior survives a near-death experience, becomes an assassin-for-hire, and tries to protect her two latest targets, a single father and his young daughter, from a group of supernatural assassins.",
+      "fa": "زن جنگجویی بنام «الکترا» که بتازگی از مرگ نجات یافته، اکنون سعی دارد از یک پیرمرد و دخترش، در مقابل مامورانی که دارای قدرت های ماورای طبیعی هستند، محافظت کند..."
+    },
+    "releaseDate": "2005-01-13",
+    "year": 2005,
+    "tagline": "Looks CAN kill.",
+    "poster": "assets/images/posters/elektra-2005.jpg",
+    "backdrop": "assets/images/backdrops/elektra-2005.jpg",
+    "ratings": {
+      "tmdb": 5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2817
+    },
+    "runtime": 97,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "directors": [
+      "Rob Bowman"
+    ],
+    "cast": [
+      {
+        "name": "Jennifer Garner",
+        "character": "Elektra"
+      },
+      {
+        "name": "Kirsten Zien",
+        "character": "Abby"
+      },
+      {
+        "name": "Goran Višnjić",
+        "character": "Mark"
+      },
+      {
+        "name": "Will Yun Lee",
+        "character": "Kirigi"
+      },
+      {
+        "name": "Terence Stamp",
+        "character": "Stick"
+      },
+      {
+        "name": "Cary-Hiroyuki Tagawa",
+        "character": "Roshi"
+      }
+    ],
+    "imdbId": "tt0357277",
+    "tmdbUrl": "https://www.themoviedb.org/movie/9947-elektra",
+    "chronoOrder": 3602,
+    "chronoGroup": "2005",
+    "releaseOrder": 13
+  },
+  {
+    "key": "fantastic-four-2005",
+    "tmdbId": 9738,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Fantastic Four",
+    "franchise": "Fantastic Four",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Fantastic Four",
+      "fa": "چهار شگفت‌انگیز",
+      "original": "Fantastic Four"
+    },
+    "overview": {
+      "en": "During a space voyage, four scientists are altered by cosmic rays: Reed Richards gains the ability to stretch his body; Sue Storm can become invisible; Johnny Storm controls fire; and Ben Grimm is turned into a super-strong … thing. Together, these \"Fantastic Four\" must now thwart the evil plans of Dr. Doom and save the world from certain destruction.",
+      "fa": "چهار فضانورد که سوار بر سفینه ای جدید به مأموریتی آزمایشی رفته اند، به طور پیش بینی نشده ای، در معرض مقدار زیادی اشعه ی گاما قرار می گیرند. این حادثه، تغییر و تحولات غریب و غافل گیر کننده ای در هر چهار نفر به وجود می آورد و پس از چندی آنان به «چهار شگفت انگیز» معرو ف می شوند…"
+    },
+    "releaseDate": "2005-06-29",
+    "year": 2005,
+    "tagline": "4 times the action. 4 times the adventure. 4 times the fantastic.",
+    "poster": "assets/images/posters/fantastic-four-2005.jpg",
+    "backdrop": "assets/images/backdrops/fantastic-four-2005.jpg",
+    "ratings": {
+      "tmdb": 5.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 10422
+    },
+    "runtime": 125,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Tim Story"
+    ],
+    "cast": [
+      {
+        "name": "Ioan Gruffudd",
+        "character": "Reed Richards"
+      },
+      {
+        "name": "Jessica Alba",
+        "character": "Sue Storm"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Johnny Storm"
+      },
+      {
+        "name": "Michael Chiklis",
+        "character": "Ben Grimm"
+      },
+      {
+        "name": "Julian McMahon",
+        "character": "Victor Von Doom"
+      },
+      {
+        "name": "Hamish Linklater",
+        "character": "Leonard"
+      }
+    ],
+    "imdbId": "tt0120667",
+    "tmdbUrl": "https://www.themoviedb.org/movie/9738-fantastic-four",
+    "chronoOrder": 3401,
+    "chronoGroup": "2005",
+    "releaseOrder": 14
+  },
+  {
+    "key": "x-men-last-stand-2006",
+    "tmdbId": 36668,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men: The Last Stand",
+      "fa": "مردان ایکس: آخرین ایستادگی",
+      "original": "X-Men: The Last Stand"
+    },
+    "overview": {
+      "en": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants.",
+      "fa": "یک دارو برای از بین بردن ژن ایکس ایجاد شده است. در میان انسان‌های جهش یافته دو گروه بوجود می آیند: «مردان ایکس»، که توسط پروفسور چارلز ژاویر رهبری می شود، و «برادری»، گروهی از جهش یافتگان قدرتمند که «مغناطیس»، دوست سابق پروفسور ژاویر در راس آن‌ها قرار دارد."
+    },
+    "releaseDate": "2006-05-24",
+    "year": 2006,
+    "tagline": "Whose side will you be on?",
+    "poster": "assets/images/posters/x-men-last-stand-2006.jpg",
+    "backdrop": "assets/images/backdrops/x-men-last-stand-2006.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 10925
+    },
+    "runtime": 104,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Brett Ratner"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "Halle Berry",
+        "character": "Ororo Munroe / Storm"
+      },
+      {
+        "name": "Ian McKellen",
+        "character": "Erik Lehnsherr / Magneto"
+      },
+      {
+        "name": "Patrick Stewart",
+        "character": "Professor Charles Xavier"
+      },
+      {
+        "name": "Famke Janssen",
+        "character": "Jean Grey / Phoenix"
+      },
+      {
+        "name": "Anna Paquin",
+        "character": "Marie / Rogue"
+      }
+    ],
+    "imdbId": "tt0376994",
+    "tmdbUrl": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand",
+    "chronoOrder": 2102,
+    "chronoGroup": "2000s",
+    "releaseOrder": 16
+  },
+  {
+    "key": "ghost-rider-2007",
+    "tmdbId": 1250,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Other Marvel Adaptations",
+    "franchise": "Ghost Rider",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Ghost Rider",
+      "fa": "روح سوار",
+      "original": "Ghost Rider"
+    },
+    "overview": {
+      "en": "In order to save his dying father, young stunt cyclist Johnny Blaze sells his soul to Mephistopheles and sadly parts from the pure-hearted Roxanne Simpson, the love of his life. Years later, Johnny's path crosses again with Roxanne, now a go-getting reporter, and also with Mephistopheles, who offers to release Johnny's soul if Johnny becomes the fabled, fiery 'Ghost Rider'.",
+      "fa": "In order to save his dying father, young stunt cyclist Johnny Blaze sells his soul to Mephistopheles and sadly parts from the pure-hearted Roxanne Simpson, the love of his life. Years later, Johnny's path crosses again with Roxanne, now a go-getting reporter, and also with Mephistopheles, who offers to release Johnny's soul if Johnny becomes the fabled, fiery 'Ghost Rider'."
+    },
+    "releaseDate": "2007-01-15",
+    "year": 2007,
+    "tagline": "Long ago he made a deal to save someone he loved.",
+    "poster": "assets/images/posters/ghost-rider-2007.jpg",
+    "backdrop": "assets/images/backdrops/ghost-rider-2007.jpg",
+    "ratings": {
+      "tmdb": 5.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 6816
+    },
+    "runtime": 114,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Thriller",
+      "Action",
+      "Fantasy"
+    ],
+    "directors": [
+      "Mark Steven Johnson"
+    ],
+    "cast": [
+      {
+        "name": "Nicolas Cage",
+        "character": "Johnny Blaze / Ghost Rider"
+      },
+      {
+        "name": "Eva Mendes",
+        "character": "Roxanne Simpson"
+      },
+      {
+        "name": "Sam Elliott",
+        "character": "Carter Slade / Phantom Rider"
+      },
+      {
+        "name": "Wes Bentley",
+        "character": "Blackheart / Black King"
+      },
+      {
+        "name": "Peter Fonda",
+        "character": "Mephistopheles / Mephisto"
+      },
+      {
+        "name": "Matt Long",
+        "character": "Young Johnny Blaze"
+      }
+    ],
+    "imdbId": "tt0259324",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1250-ghost-rider",
+    "chronoOrder": 3701,
+    "chronoGroup": "2007",
+    "releaseOrder": 19
+  },
+  {
+    "key": "spider-man-3-2007",
+    "tmdbId": 559,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Raimi Spider-Man Trilogy",
+    "franchise": "Raimi Trilogy",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spider-Man 3",
+      "fa": "مرد عنکبوتی ۳",
+      "original": "Spider-Man 3"
+    },
+    "overview": {
+      "en": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
+      "fa": "«پیتر پارکر» (مگوایر) هنوز برای روزنامه‌ی «دیلی باگل» کار می‌کند و هنوز آماده است تا در هیئت «اسپایدر من» به کمک مردم بشتابد. تا این که یک توده‌ی سیاه رنگ ماورای زمینی خود را به بدن او می‌چسباند و «پیتر» را متوجه نیمه‌ی تاریک وجودش می‌کند. به این ترتیب یک «اسپایدر من» خشن و بی رحم پا به عرصه می‌گذارد..."
+    },
+    "releaseDate": "2007-05-01",
+    "year": 2007,
+    "tagline": "The greatest battle lies within.",
+    "poster": "assets/images/posters/spider-man-3-2007.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-3-2007.jpg",
+    "ratings": {
+      "tmdb": 6.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 16143
+    },
+    "runtime": 139,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Sam Raimi"
+    ],
+    "cast": [
+      {
+        "name": "Tobey Maguire",
+        "character": "Spider-Man / Peter Parker"
+      },
+      {
+        "name": "Kirsten Dunst",
+        "character": "Mary Jane Watson"
+      },
+      {
+        "name": "James Franco",
+        "character": "New Goblin / Harry Osborn"
+      },
+      {
+        "name": "Thomas Haden Church",
+        "character": "Sandman / Flint Marko"
+      },
+      {
+        "name": "Topher Grace",
+        "character": "Venom / Eddie Brock"
+      },
+      {
+        "name": "Bryce Dallas Howard",
+        "character": "Gwen Stacy"
+      }
+    ],
+    "imdbId": "tt0413300",
+    "tmdbUrl": "https://www.themoviedb.org/movie/559-spider-man-3",
+    "chronoOrder": 3003,
+    "chronoGroup": "2007",
+    "releaseOrder": 20
+  },
+  {
+    "key": "fantastic-four-silver-surfer-2007",
+    "tmdbId": 1979,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Fantastic Four",
+    "franchise": "Fantastic Four",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Fantastic Four: Rise of the Silver Surfer",
+      "fa": "چهار شگفت‌انگیز: قیام موج‌سوار نقره‌ای",
+      "original": "Fantastic Four: Rise of the Silver Surfer"
+    },
+    "overview": {
+      "en": "The Fantastic Four return to the big screen as a new and all powerful enemy threatens the Earth. The seemingly unstoppable 'Silver Surfer', but all is not what it seems and there are old and new enemies that pose a greater threat than the intrepid superheroes realize.",
+      "fa": "بعد از مرگ دکتر Doom، چهار شگفت انگیز احساس میکنند که باید زندگى نرمال خود برگردند و در این بین ریچارد و استورم با هم ازدواج میکنند. چهارشگفت انگیز متوجه مى شوند که آنها تنها افراد با نیروهاى فرازمینى نیستندکه روى زمین وجود دارند. آنها با دو تهدید مواجه شدهاند: یکى موج سوارنقره اى که با تفکرات مخرب زیادى به زمین آمده و دیگرى همان الهه انتقام قبلیشان. آنها متوجه میشوند که دشمنى تازه به نام Silver Surfer قصد اینرا دارد که زمین را تخریب کند و زمین را از بین ببرد بنابراین در صددمخالفت با آن بر مى آیند …"
+    },
+    "releaseDate": "2007-06-13",
+    "year": 2007,
+    "tagline": "Discover the secret of the Surfer.",
+    "poster": "assets/images/posters/fantastic-four-silver-surfer-2007.jpg",
+    "backdrop": "assets/images/backdrops/fantastic-four-silver-surfer-2007.jpg",
+    "ratings": {
+      "tmdb": 5.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 8745
+    },
+    "runtime": 92,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "Tim Story"
+    ],
+    "cast": [
+      {
+        "name": "Ioan Gruffudd",
+        "character": "Reed Richards"
+      },
+      {
+        "name": "Jessica Alba",
+        "character": "Sue Richards"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Johnny Storm"
+      },
+      {
+        "name": "Michael Chiklis",
+        "character": "Ben Grimm"
+      },
+      {
+        "name": "Julian McMahon",
+        "character": "Victor Von Doom"
+      },
+      {
+        "name": "Laurence Fishburne",
+        "character": "Silver Surfer (voice)"
+      }
+    ],
+    "imdbId": "tt0486576",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1979-fantastic-four-rise-of-the-silver-surfer",
+    "chronoOrder": 3402,
+    "chronoGroup": "2007",
+    "releaseOrder": 21
+  },
+  {
+    "key": "iron-man-2008",
+    "tmdbId": 1726,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Iron Man",
+      "fa": "مرد آهنی",
+      "original": "Iron Man"
+    },
+    "overview": {
+      "en": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "fa": "تونی استارک یک نابغه مهندسی است. در جریان سفری به افغانستان برای نمایش یکی از تولیدات موشکی‌اش، اسیر می‌شود. او از دانش فناوری خود برای فرارش بهره می‌گیرد. اما پس از آزادی رفته رفته همین فناوری را برای اهداف بزرگتری بکار می‌گیرد."
+    },
+    "releaseDate": "2008-04-30",
+    "year": 2008,
+    "tagline": "Heroes aren't born. They're built.",
+    "poster": "assets/images/posters/iron-man-2008.jpg",
+    "backdrop": "assets/images/backdrops/iron-man-2008.jpg",
+    "ratings": {
+      "tmdb": 7.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 29451
+    },
+    "runtime": 126,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "Jon Favreau"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark"
+      },
+      {
+        "name": "Terrence Howard",
+        "character": "Rhodey"
+      },
+      {
+        "name": "Jeff Bridges",
+        "character": "Obadiah Stane"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Pepper Potts"
+      },
+      {
+        "name": "Leslie Bibb",
+        "character": "Christine Everhart"
+      },
+      {
+        "name": "Shaun Toub",
+        "character": "Yinsen"
+      }
+    ],
+    "imdbId": "tt0371746",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1726-iron-man",
+    "chronoOrder": 300,
+    "chronoGroup": "2008–2012",
+    "releaseOrder": 24
+  },
+  {
+    "key": "incredible-hulk-2008",
+    "tmdbId": 1724,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "The Incredible Hulk",
+      "fa": "هالک شگفت انگیز",
+      "original": "The Incredible Hulk"
+    },
+    "overview": {
+      "en": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
+      "fa": "دکتر بروس بنر بخاطر تماس اشتباهی با اشعه گاما، هرگاه که ضربان قلبش بالا میرود، تبدیل به یک غول سبز خشمگین می شود. در همین حال یک سرباز نیز از همین تکنولوژی استفاده می کند تا با او مقابله کند."
+    },
+    "releaseDate": "2008-06-12",
+    "year": 2008,
+    "tagline": "You'll like him when he's angry.",
+    "poster": "assets/images/posters/incredible-hulk-2008.jpg",
+    "backdrop": "assets/images/backdrops/incredible-hulk-2008.jpg",
+    "ratings": {
+      "tmdb": 6.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 13461
+    },
+    "runtime": 114,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Louis Leterrier"
+    ],
+    "cast": [
+      {
+        "name": "Edward Norton",
+        "character": "Bruce Banner"
+      },
+      {
+        "name": "Liv Tyler",
+        "character": "Betty Ross"
+      },
+      {
+        "name": "Tim Roth",
+        "character": "Emil Blonsky"
+      },
+      {
+        "name": "William Hurt",
+        "character": "General 'Thunderbolt' Ross"
+      },
+      {
+        "name": "Tim Blake Nelson",
+        "character": "Samuel Sterns"
+      },
+      {
+        "name": "Ty Burrell",
+        "character": "Leonard"
+      }
+    ],
+    "imdbId": "tt0800080",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1724-the-incredible-hulk",
+    "chronoOrder": 301,
+    "chronoGroup": "2008–2012",
+    "releaseOrder": 25
+  },
+  {
+    "key": "punisher-war-zone-2008",
+    "tmdbId": 13056,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Marvel Knights",
+    "franchise": "Marvel Knights",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Punisher: War Zone",
+      "fa": "مجازاتگر: منطقه جنگی",
+      "original": "Punisher: War Zone"
+    },
+    "overview": {
+      "en": "Waging his one-man war on the world of organized crime, ruthless vigilante-hero Frank Castle sets his sights on overeager mob boss Billy Russoti. After Russoti is left horribly disfigured by Castle, he sets out for vengeance under his new alias: Jigsaw. With the \"Punisher Task Force\" hot on his trail and the FBI unable to take Jigsaw in, Frank must stand up to the formidable army that Jigsaw has recruited before more of his evil deeds go unpunished.",
+      "fa": "فرانک هنوز سرگرم مبارزه با جنایتکاران و گروه های خلافکار است. اما اکنون او باید با بزرگترین دشمنش ، که یک جنایتکار بسیار قدرتمند است ، به مبارزه بپردازد و…"
+    },
+    "releaseDate": "2008-12-05",
+    "year": 2008,
+    "tagline": "Vengeance has a name.",
+    "poster": "assets/images/posters/punisher-war-zone-2008.jpg",
+    "backdrop": "assets/images/backdrops/punisher-war-zone-2008.jpg",
+    "ratings": {
+      "tmdb": 5.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1421
+    },
+    "runtime": 102,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "directors": [
+      "Lexi Alexander"
+    ],
+    "cast": [
+      {
+        "name": "Ray Stevenson",
+        "character": "Frank Castle / The Punisher"
+      },
+      {
+        "name": "Dominic West",
+        "character": "Billy 'The Beaut' Russoti / Jigsaw"
+      },
+      {
+        "name": "Julie Benz",
+        "character": "Angela Donatelli"
+      },
+      {
+        "name": "Colin Salmon",
+        "character": "Paul Budiansky"
+      },
+      {
+        "name": "Doug Hutchison",
+        "character": "James Russoti / 'Loony Bin Jim' / 'LBJ'"
+      },
+      {
+        "name": "Dash Mihok",
+        "character": "Martin Soap"
+      }
+    ],
+    "imdbId": "tt0450314",
+    "tmdbUrl": "https://www.themoviedb.org/movie/13056-punisher-war-zone",
+    "chronoOrder": 3604,
+    "chronoGroup": "2008",
+    "releaseOrder": 27
+  },
+  {
+    "key": "x-men-origins-wolverine-2009",
+    "tmdbId": 2080,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men Origins: Wolverine",
+      "fa": "مردان ایکس: ولورین",
+      "original": "X-Men Origins: Wolverine"
+    },
+    "overview": {
+      "en": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
+      "fa": "لوگان بعد از جستجو برای یک زندگی معمولی، برای گرفتن انتقام قتل نامزدش، به برنامه سلاح ایکس تن می‌دهد و تبدیل به وولورین می‌شود."
+    },
+    "releaseDate": "2009-04-28",
+    "year": 2009,
+    "tagline": "Witness the origin.",
+    "poster": "assets/images/posters/x-men-origins-wolverine-2009.jpg",
+    "backdrop": "assets/images/backdrops/x-men-origins-wolverine-2009.jpg",
+    "ratings": {
+      "tmdb": 6.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11801
+    },
+    "runtime": 107,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Gavin Hood"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "Liev Schreiber",
+        "character": "Victor Creed"
+      },
+      {
+        "name": "Danny Huston",
+        "character": "Stryker"
+      },
+      {
+        "name": "Lynn Collins",
+        "character": "Kayla Silverfox"
+      },
+      {
+        "name": "Kevin Durand",
+        "character": "Fred Dukes"
+      },
+      {
+        "name": "Dominic Monaghan",
+        "character": "Bradley"
+      }
+    ],
+    "imdbId": "tt0458525",
+    "tmdbUrl": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine",
+    "chronoOrder": 2000,
+    "chronoGroup": "1845–1979",
+    "releaseOrder": 31
+  },
+  {
+    "key": "iron-man-2-2010",
+    "tmdbId": 10138,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Iron Man 2",
+      "fa": "مرد آهنی ۲",
+      "original": "Iron Man 2"
+    },
+    "overview": {
+      "en": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
+      "fa": "تونی استارک از سمّی مهلک درون بدن خود، که از آثار سو فناوری مردآهنی است بطور مخفیانه رنج می‌برد. او قدم به قدم به مرگ نزدیکتر می‌شود. اما از سوی دیگر، یک مهندس روسی بنام «ایوان» در صدد است از تونی استارک انتقام مرگ و زندگی سخت پدر خود را بگیرد. پدرش سابقا همکار پدر تونی استارک بود. او موفق به ساخت شلاق‌های انرژی‌داری می‌شود که قابلیت رد شدن از آهن را دارند. در جریان سفری به موناکو تونی با وی برای بار نخست روبرو می‌شود. از سوی دیگر دولت آمریکا بدنبال تسخیر فناوری مردآهنی برای مقاصد اسلحه‌سازیست. تونی مدام مقاومت می‌کند. تا اینکه تونی به یک پیغام شخصی از پدر مرحوم خود برخورد می‌کند و …"
+    },
+    "releaseDate": "2010-04-28",
+    "year": 2010,
+    "tagline": "It's not the armor that makes the hero, but the man inside.",
+    "poster": "assets/images/posters/iron-man-2-2010.jpg",
+    "backdrop": "assets/images/backdrops/iron-man-2-2010.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 23394
+    },
+    "runtime": 124,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jon Favreau"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Pepper Potts"
+      },
+      {
+        "name": "Don Cheadle",
+        "character": "Lt. Col. James 'Rhodey' Rhodes"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natalie Rushman / Natasha Romanoff"
+      },
+      {
+        "name": "Sam Rockwell",
+        "character": "Justin Hammer"
+      },
+      {
+        "name": "Mickey Rourke",
+        "character": "Ivan Vanko"
+      }
+    ],
+    "imdbId": "tt1228705",
+    "tmdbUrl": "https://www.themoviedb.org/movie/10138-iron-man-2",
+    "chronoOrder": 302,
+    "chronoGroup": "2008–2012",
+    "releaseOrder": 33
+  },
+  {
+    "key": "thor-2011",
+    "tmdbId": 10195,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Thor",
+      "fa": "ثور",
+      "original": "Thor"
+    },
+    "overview": {
+      "en": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
+      "fa": "«تور» جنگجویی قدرتمند اما متکبر از قلمرو افسانه‌ای «آسگارد» تبعید شده تا در این دنیا همراه انسان‌ها زندگی کند، و از این رو، او به یکی از بهترین مدافعان آن‌ها تبدیل می‌شود."
+    },
+    "releaseDate": "2011-04-27",
+    "year": 2011,
+    "tagline": "Courage is immortal.",
+    "poster": "assets/images/posters/thor-2011.jpg",
+    "backdrop": "assets/images/backdrops/thor-2011.jpg",
+    "ratings": {
+      "tmdb": 6.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 23207
+    },
+    "runtime": 115,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "directors": [
+      "Kenneth Branagh"
+    ],
+    "cast": [
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Natalie Portman",
+        "character": "Jane Foster"
+      },
+      {
+        "name": "Tom Hiddleston",
+        "character": "Loki"
+      },
+      {
+        "name": "Anthony Hopkins",
+        "character": "Odin"
+      },
+      {
+        "name": "Stellan Skarsgård",
+        "character": "Erik Selvig"
+      },
+      {
+        "name": "Kat Dennings",
+        "character": "Darcy Lewis"
+      }
+    ],
+    "imdbId": "tt0800369",
+    "tmdbUrl": "https://www.themoviedb.org/movie/10195-thor",
+    "chronoOrder": 303,
+    "chronoGroup": "2008–2012",
+    "releaseOrder": 35
+  },
+  {
+    "key": "x-men-first-class-2011",
+    "tmdbId": 49538,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men: First Class",
+      "fa": "مردان ایکس: کلاس اول",
+      "original": "X-Men: First Class"
+    },
+    "overview": {
+      "en": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+      "fa": "قبل از اینکه «چارلز ژاویر» (جیمز مک‌آووی) و «اریک لنشر» (مایکل فسبندر) به نام‌های پروفسور ایکس و مغناطیس مشهور شوند، دو مرد جوان بودند که به قدرت‌های بخصوصشان پی می‌بردند. قبل از اینکه به دشمنان قسم خورده تبدیل شوند، آن‌ها بهترین دوستان یکدیگر بودند و به همراه دیگر جهش یافتگان در مقابل بزرگ‌ترین تهدید جهان صف آرایی کردند. و در همان زمان بود که اولین اختلافات در بین آن دو شکل گرفت..."
+    },
+    "releaseDate": "2011-06-01",
+    "year": 2011,
+    "tagline": "Witness the moment that will change our world.",
+    "poster": "assets/images/posters/x-men-first-class-2011.jpg",
+    "backdrop": "assets/images/backdrops/x-men-first-class-2011.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 14158
+    },
+    "runtime": 132,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "Matthew Vaughn"
+    ],
+    "cast": [
+      {
+        "name": "James McAvoy",
+        "character": "Charles Xavier (24 Years)"
+      },
+      {
+        "name": "Michael Fassbender",
+        "character": "Erik Lehnsherr"
+      },
+      {
+        "name": "Jennifer Lawrence",
+        "character": "Raven / Mystique"
+      },
+      {
+        "name": "Rose Byrne",
+        "character": "Moira MacTaggert"
+      },
+      {
+        "name": "Kevin Bacon",
+        "character": "Sebastian Shaw"
+      },
+      {
+        "name": "January Jones",
+        "character": "Emma Frost"
+      }
+    ],
+    "imdbId": "tt1270798",
+    "tmdbUrl": "https://www.themoviedb.org/movie/49538-x-men-first-class",
+    "chronoOrder": 2001,
+    "chronoGroup": "1962",
+    "releaseOrder": 37
+  },
+  {
+    "key": "captain-america-first-avenger-2011",
+    "tmdbId": 1771,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Captain America: The First Avenger",
+      "fa": "کاپیتان آمریکا: نخستین انتقام‌جو",
+      "original": "Captain America: The First Avenger"
+    },
+    "overview": {
+      "en": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
+      "fa": "سال ۱۹۴۲. آمریکا به تازگی وارد جنگ جهانی دوم شده، و «استیو راجرز» (کریس ایوانز) که در امتحان ورودی ارتش قبول نشده است،‌ در کمال نا امیدی به سر می برد. اما وقتی که او برای یک پروژه سری داوطلب می شود، همه چیز تغییر می کند. او تحت یک آزمایش فوق سری قرار می گیرد، و ناگهان بدن ضعیف او به طرزی باورنکردنی قدرتمند می شود..."
+    },
+    "releaseDate": "2011-07-22",
+    "year": 2011,
+    "tagline": "The one who never gives up awakens.",
+    "poster": "assets/images/posters/captain-america-first-avenger-2011.jpg",
+    "backdrop": "assets/images/backdrops/captain-america-first-avenger-2011.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 23666
+    },
+    "runtime": 124,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Joe Johnston"
+    ],
+    "cast": [
+      {
+        "name": "Chris Evans",
+        "character": "Captain America / Steve Rogers"
+      },
+      {
+        "name": "Hayley Atwell",
+        "character": "Peggy Carter"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "James Buchanan 'Bucky' Barnes"
+      },
+      {
+        "name": "Tommy Lee Jones",
+        "character": "Colonel Chester Phillips"
+      },
+      {
+        "name": "Hugo Weaving",
+        "character": "Johann Schmidt / Red Skull"
+      },
+      {
+        "name": "Dominic Cooper",
+        "character": "Howard Stark"
+      }
+    ],
+    "imdbId": "tt0458339",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1771-captain-america-the-first-avenger",
+    "chronoOrder": 100,
+    "chronoGroup": "1943–1945",
+    "releaseOrder": 38
+  },
+  {
+    "key": "ghost-rider-spirit-of-vengeance-2011",
+    "tmdbId": 71676,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Other Marvel Adaptations",
+    "franchise": "Ghost Rider",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Ghost Rider: Spirit of Vengeance",
+      "fa": "روح سوار: روح انتقام",
+      "original": "Ghost Rider: Spirit of Vengeance"
+    },
+    "overview": {
+      "en": "When the devil resurfaces with aims to take over the world in human form, Johnny Blaze reluctantly comes out of hiding to transform into the flame-spewing supernatural hero Ghost Rider -- and rescue a 10-year-old boy from an unsavory end.",
+      "fa": "When the devil resurfaces with aims to take over the world in human form, Johnny Blaze reluctantly comes out of hiding to transform into the flame-spewing supernatural hero Ghost Rider -- and rescue a 10-year-old boy from an unsavory end."
+    },
+    "releaseDate": "2011-12-10",
+    "year": 2011,
+    "tagline": "He rides again.",
+    "poster": "assets/images/posters/ghost-rider-spirit-of-vengeance-2011.jpg",
+    "backdrop": "assets/images/backdrops/ghost-rider-spirit-of-vengeance-2011.jpg",
+    "ratings": {
+      "tmdb": 5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4279
+    },
+    "runtime": 96,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "directors": [
+      "Mark Neveldine",
+      "Brian Taylor"
+    ],
+    "cast": [
+      {
+        "name": "Nicolas Cage",
+        "character": "Johnny Blaze / Ghost Rider"
+      },
+      {
+        "name": "Fergus Riordan",
+        "character": "Danny"
+      },
+      {
+        "name": "Violante Placido",
+        "character": "Nadya"
+      },
+      {
+        "name": "Ciarán Hinds",
+        "character": "Roarke"
+      },
+      {
+        "name": "Johnny Whitworth",
+        "character": "Ray Carrigan"
+      },
+      {
+        "name": "Idris Elba",
+        "character": "Moreau"
+      }
+    ],
+    "imdbId": "tt1071875",
+    "tmdbUrl": "https://www.themoviedb.org/movie/71676-ghost-rider-spirit-of-vengeance",
+    "chronoOrder": 3702,
+    "chronoGroup": "2011",
+    "releaseOrder": 39
+  },
+  {
+    "key": "avengers-2012",
+    "tmdbId": 24428,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 1,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "The Avengers",
+      "fa": "انتقام جویان",
+      "original": "The Avengers"
+    },
+    "overview": {
+      "en": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+      "fa": "وقتی لوکی (Loki)، برادر ثور، با استفاده از قدرت تسراکت و ارتشی از موجودات فضایی قصد تسلط بر زمین را پیدا می‌کند، نیک فیوری، مدیر سازمان شیلد (S.H.I.E.L.D.)، تصمیم می‌گیرد گروهی از قدرتمندترین قهرمانان را گرد هم بیاورد. آیرون‌من، کاپیتان آمریکا، ثور، هالک، بلک ویدو و هاوک‌آی باید اختلافات و تضادهای شخصیتی خود را کنار بگذارند و برای نجات زمین با یکدیگر متحد شوند."
+    },
+    "releaseDate": "2012-04-25",
+    "year": 2012,
+    "tagline": "Some assembly required.",
+    "poster": "assets/images/posters/avengers-2012.jpg",
+    "backdrop": "assets/images/backdrops/avengers-2012.jpg",
+    "ratings": {
+      "tmdb": 8.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 40662
+    },
+    "runtime": 143,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Joss Whedon"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "character": "Bruce Banner / The Hulk"
+      },
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Jeremy Renner",
+        "character": "Clint Barton / Hawkeye"
+      }
+    ],
+    "imdbId": "tt0848228",
+    "tmdbUrl": "https://www.themoviedb.org/movie/24428-the-avengers",
+    "chronoOrder": 310,
+    "chronoGroup": "2012",
+    "releaseOrder": 41
+  },
+  {
+    "key": "amazing-spider-man-2012",
+    "tmdbId": 1930,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "The Amazing Spider-Man",
+    "franchise": "Amazing Spider-Man",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Amazing Spider-Man",
+      "fa": "مرد عنکبوتی شگفت‌انگیز",
+      "original": "The Amazing Spider-Man"
+    },
+    "overview": {
+      "en": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+      "fa": "در این فیلم که روایت متفاوتی از داستان مرد عنکبوتی است، «پیتر پارکر» (اندرو گارفیلد) مدارکی را به‌دست می‌آورد که ممکن است به کمک آن‌ها بتواند دریابد که پدر و مادرش چگونه در زمان کودکی او ناپدید شده‌اند. او در همین راه با دکتر «کرت کانرز»، که شریک سابق پدرش بوده،‌ آشنا می‌شود..."
+    },
+    "releaseDate": "2012-06-23",
+    "year": 2012,
+    "tagline": "The untold story begins.",
+    "poster": "assets/images/posters/amazing-spider-man-2012.jpg",
+    "backdrop": "assets/images/backdrops/amazing-spider-man-2012.jpg",
+    "ratings": {
+      "tmdb": 6.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 19484
+    },
+    "runtime": 136,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Marc Webb"
+    ],
+    "cast": [
+      {
+        "name": "Andrew Garfield",
+        "character": "Spider-Man / Peter Parker"
+      },
+      {
+        "name": "Emma Stone",
+        "character": "Gwen Stacy"
+      },
+      {
+        "name": "Rhys Ifans",
+        "character": "The Lizard / Dr. Curt Connors"
+      },
+      {
+        "name": "Denis Leary",
+        "character": "Captain Stacy"
+      },
+      {
+        "name": "Martin Sheen",
+        "character": "Uncle Ben"
+      },
+      {
+        "name": "Sally Field",
+        "character": "Aunt May"
+      }
+    ],
+    "imdbId": "tt0948470",
+    "tmdbUrl": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man",
+    "chronoOrder": 3101,
+    "chronoGroup": "2012",
+    "releaseOrder": 42
+  },
+  {
+    "key": "iron-man-3-2013",
+    "tmdbId": 68721,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Iron Man 3",
+      "fa": "مرد آهنی ۳",
+      "original": "Iron Man 3"
+    },
+    "overview": {
+      "en": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+      "fa": "زندگی تونی استارک توسط تروریست مخوف از هم متلاشی می شود و او تصمیم می گیرد که دوباره زندگی جدیدی را آغاز کند همه چیز را از نو بسازد …"
+    },
+    "releaseDate": "2013-04-18",
+    "year": 2013,
+    "tagline": "Unleash the power behind the armor.",
+    "poster": "assets/images/posters/iron-man-3-2013.jpg",
+    "backdrop": "assets/images/backdrops/iron-man-3-2013.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 24320
+    },
+    "runtime": 130,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Shane Black"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Pepper Potts"
+      },
+      {
+        "name": "Don Cheadle",
+        "character": "Colonel James Rhodes"
+      },
+      {
+        "name": "Guy Pearce",
+        "character": "Aldrich Killian"
+      },
+      {
+        "name": "Rebecca Hall",
+        "character": "Maya Hansen"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Happy Hogan"
+      }
+    ],
+    "imdbId": "tt1300854",
+    "tmdbUrl": "https://www.themoviedb.org/movie/68721-iron-man-3",
+    "chronoOrder": 400,
+    "chronoGroup": "2012–2013",
+    "releaseOrder": 43
+  },
+  {
+    "key": "the-wolverine-2013",
+    "tmdbId": 76170,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Wolverine",
+      "fa": "ولورین",
+      "original": "The Wolverine"
+    },
+    "overview": {
+      "en": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
+      "fa": "لوگان (هیوجکمن) در ژاپن به سر می برد و در آنجا با سامورایی ها درگیر می شود و نبردی حماسی برای او رقم می خورد که زندگی او را برای همیشه تحت تاثیر قرار میدهد..."
+    },
+    "releaseDate": "2013-07-24",
+    "year": 2013,
+    "tagline": "When he's most vulnerable, he's most dangerous.",
+    "poster": "assets/images/posters/the-wolverine-2013.jpg",
+    "backdrop": "assets/images/backdrops/the-wolverine-2013.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 10810
+    },
+    "runtime": 126,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "James Mangold"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan"
+      },
+      {
+        "name": "Tao Okamoto",
+        "character": "Mariko"
+      },
+      {
+        "name": "Rila Fukushima",
+        "character": "Yukio"
+      },
+      {
+        "name": "Will Yun Lee",
+        "character": "Harada"
+      },
+      {
+        "name": "Svetlana Khodchenkova",
+        "character": "Viper"
+      },
+      {
+        "name": "Hal Yamanouchi",
+        "character": "Yashida"
+      }
+    ],
+    "imdbId": "tt1430132",
+    "tmdbUrl": "https://www.themoviedb.org/movie/76170-the-wolverine",
+    "chronoOrder": 2103,
+    "chronoGroup": "2013",
+    "releaseOrder": 45
+  },
+  {
+    "key": "thor-dark-world-2013",
+    "tmdbId": 76338,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Thor: The Dark World",
+      "fa": "تور: جهان تاریک",
+      "original": "Thor: The Dark World"
+    },
+    "overview": {
+      "en": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
+      "fa": "بعد از اینکه «جین فاستر» (ناتالی پورتمن) مورد تهدید ساکنان دنیای تاریک «سارتالفیم» قرار می‌گیرد، «تور» آماده می‌شود تا به زمین بازگشته و به هر قیمتی از جان او محافظت کند..."
+    },
+    "releaseDate": "2013-10-30",
+    "year": 2013,
+    "tagline": "Delve into the darkness.",
+    "poster": "assets/images/posters/thor-dark-world-2013.jpg",
+    "backdrop": "assets/images/backdrops/thor-dark-world-2013.jpg",
+    "ratings": {
+      "tmdb": 6.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 19110
+    },
+    "runtime": 112,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "directors": [
+      "Alan Taylor"
+    ],
+    "cast": [
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Natalie Portman",
+        "character": "Jane Foster"
+      },
+      {
+        "name": "Tom Hiddleston",
+        "character": "Loki"
+      },
+      {
+        "name": "Christopher Eccleston",
+        "character": "Malekith"
+      },
+      {
+        "name": "Anthony Hopkins",
+        "character": "Odin"
+      },
+      {
+        "name": "Jaimie Alexander",
+        "character": "Sif"
+      }
+    ],
+    "imdbId": "tt1981115",
+    "tmdbUrl": "https://www.themoviedb.org/movie/76338-thor-the-dark-world",
+    "chronoOrder": 401,
+    "chronoGroup": "2013",
+    "releaseOrder": 48
+  },
+  {
+    "key": "captain-america-winter-soldier-2014",
+    "tmdbId": 100402,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Captain America: The Winter Soldier",
+      "fa": "کاپیتان آمریکا: سرباز زمستان",
+      "original": "Captain America: The Winter Soldier"
+    },
+    "overview": {
+      "en": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
+      "fa": "«کاپیتان آمریکا (استیو راجرز)» در پی یافتن و تثبیت جایگاهش در دنیای جدید است و با نبردها و چالش‌های قدیم در قالب شخصیتی جدید به نام «ماموری از شوروی سابق به نام سرباز زمستان» نمایان می‌شود..."
+    },
+    "releaseDate": "2014-03-20",
+    "year": 2014,
+    "tagline": "In heroes we trust.",
+    "poster": "assets/images/posters/captain-america-winter-soldier-2014.jpg",
+    "backdrop": "assets/images/backdrops/captain-america-winter-soldier-2014.jpg",
+    "ratings": {
+      "tmdb": 7.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 20876
+    },
+    "runtime": 136,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Joe Russo",
+      "Anthony Russo"
+    ],
+    "cast": [
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Robert Redford",
+        "character": "Alexander Pierce"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      },
+      {
+        "name": "Anthony Mackie",
+        "character": "Sam Wilson / Falcon"
+      }
+    ],
+    "imdbId": "tt1843866",
+    "tmdbUrl": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier",
+    "chronoOrder": 410,
+    "chronoGroup": "2014",
+    "releaseOrder": 49
+  },
+  {
+    "key": "amazing-spider-man-2-2014",
+    "tmdbId": 102382,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "The Amazing Spider-Man",
+    "franchise": "Amazing Spider-Man",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Amazing Spider-Man 2",
+      "fa": "مرد عنکبوتی شگفت‌انگیز ۲",
+      "original": "The Amazing Spider-Man 2"
+    },
+    "overview": {
+      "en": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
+      "fa": "پیتر پارکر به زندگی معمولی خودش ادامه می دهد تا اینکه یک کمپانی مرموز به نام اوسکورپ افرادی را با قدرت های خارق العاده برای مقابله با پیتر می فرستد..."
+    },
+    "releaseDate": "2014-04-16",
+    "year": 2014,
+    "tagline": "His greatest battle begins.",
+    "poster": "assets/images/posters/amazing-spider-man-2-2014.jpg",
+    "backdrop": "assets/images/backdrops/amazing-spider-man-2-2014.jpg",
+    "ratings": {
+      "tmdb": 6.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 15081
+    },
+    "runtime": 141,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Marc Webb"
+    ],
+    "cast": [
+      {
+        "name": "Andrew Garfield",
+        "character": "Spider-Man / Peter Parker"
+      },
+      {
+        "name": "Emma Stone",
+        "character": "Gwen Stacy"
+      },
+      {
+        "name": "Jamie Foxx",
+        "character": "Electro / Max Dillon"
+      },
+      {
+        "name": "Dane DeHaan",
+        "character": "Green Goblin / Harry Osborn"
+      },
+      {
+        "name": "Colm Feore",
+        "character": "Donald Menken"
+      },
+      {
+        "name": "Felicity Jones",
+        "character": "Felicia"
+      }
+    ],
+    "imdbId": "tt1872181",
+    "tmdbUrl": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2",
+    "chronoOrder": 3102,
+    "chronoGroup": "2014",
+    "releaseOrder": 50
+  },
+  {
+    "key": "x-men-days-of-future-past-2014",
+    "tmdbId": 127585,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men: Days of Future Past",
+      "fa": "مردان ایکس: روزهای گذشته آینده",
+      "original": "X-Men: Days of Future Past"
+    },
+    "overview": {
+      "en": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
+      "fa": "مردان ایکس، ولوورین را به گذشته می فرستند تا از اتفاقی که منجر به نابودی انسان ها و جهش یافتگان در آینده می شود، جلوگیری کند..."
+    },
+    "releaseDate": "2014-05-15",
+    "year": 2014,
+    "tagline": "To save the future, they must alter the past.",
+    "poster": "assets/images/posters/x-men-days-of-future-past-2014.jpg",
+    "backdrop": "assets/images/backdrops/x-men-days-of-future-past-2014.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 17022
+    },
+    "runtime": 132,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Bryan Singer"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "James McAvoy",
+        "character": "Charles Xavier"
+      },
+      {
+        "name": "Michael Fassbender",
+        "character": "Erik Lehnsherr"
+      },
+      {
+        "name": "Patrick Stewart",
+        "character": "Professor X"
+      },
+      {
+        "name": "Ian McKellen",
+        "character": "Magneto"
+      },
+      {
+        "name": "Jennifer Lawrence",
+        "character": "Raven / Mystique"
+      }
+    ],
+    "imdbId": "tt1877832",
+    "tmdbUrl": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past",
+    "chronoOrder": 2002,
+    "chronoGroup": "1973 / 2023",
+    "releaseOrder": 51
+  },
+  {
+    "key": "guardians-galaxy-2014",
+    "tmdbId": 118340,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Guardians of the Galaxy",
+      "fa": "نگهبانان کهکشان",
+      "original": "Guardians of the Galaxy"
+    },
+    "overview": {
+      "en": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+      "fa": "داستان فیلم درباره پنج ابرقهرمان بین کهکشانی است که برای مقابله با یک نیروی شیطانی که قصد نابودی کهکشان را دارد، متحد شده و گروه نگهبانان کهکشان را تشکیل میدهند..."
+    },
+    "releaseDate": "2014-07-30",
+    "year": 2014,
+    "tagline": "All heroes start somewhere.",
+    "poster": "assets/images/posters/guardians-galaxy-2014.jpg",
+    "backdrop": "assets/images/backdrops/guardians-galaxy-2014.jpg",
+    "ratings": {
+      "tmdb": 7.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 30830
+    },
+    "runtime": 121,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "James Gunn"
+    ],
+    "cast": [
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Gamora"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Groot (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      },
+      {
+        "name": "Lee Pace",
+        "character": "Ronan"
+      }
+    ],
+    "imdbId": "tt2015381",
+    "tmdbUrl": "https://www.themoviedb.org/movie/118340-guardians-of-the-galaxy",
+    "chronoOrder": 420,
+    "chronoGroup": "2014",
+    "releaseOrder": 52
+  },
+  {
+    "key": "avengers-age-of-ultron-2015",
+    "tmdbId": 99861,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Avengers: Age of Ultron",
+      "fa": "انتقام جویان: عصر آلترون",
+      "original": "Avengers: Age of Ultron"
+    },
+    "overview": {
+      "en": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+      "fa": "تونی استارک روی یک پروژه برای حفظ صلح کار می کند، اما اوضاع از کنترلش خارج می شود و اکنون گروه انتقام جویان باید آلترون، ساخته ی دست استارک را، از رسیدن به اهداف شریرانه اش باز دارند..."
+    },
+    "releaseDate": "2015-04-22",
+    "year": 2015,
+    "tagline": "A new age has come.",
+    "poster": "assets/images/posters/avengers-age-of-ultron-2015.jpg",
+    "backdrop": "assets/images/backdrops/avengers-age-of-ultron-2015.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 25522
+    },
+    "runtime": 141,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Joss Whedon"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "character": "Bruce Banner / Hulk"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Jeremy Renner",
+        "character": "Clint Barton / Hawkeye"
+      }
+    ],
+    "imdbId": "tt2395427",
+    "tmdbUrl": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron",
+    "chronoOrder": 510,
+    "chronoGroup": "2015",
+    "releaseOrder": 56
+  },
+  {
+    "key": "ant-man-2015",
+    "tmdbId": 102899,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 2,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Ant-Man",
+      "fa": "مرد مورچه‌ای",
+      "original": "Ant-Man"
+    },
+    "overview": {
+      "en": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
+      "fa": "اسکات (پل راد) که به دلیل سابقه کیفری قادر نیست شغل آبرومندی داشته باشد، تصمیم می‌گیرد به خلافکاری به نام لوئیس (مایکل پنا) ملحق شود و به خانه‌ای دستبرد بزند. اما اسکات در این خانه به جز یک لباس که فکر می‌کند لباس مخصوص موتورسواران هست چیزی پیدا نمی‌کند. به همین جهت وی لباس را به منزل آورده و پس از پوشیدن آن متوجه می‌شود که این لباس، یک لباس عادی نیست. اما پس از بازگشت به منزلی که لباس را از آن دزدیده دستگیر می‌شود. اسکات به‌زودی متوجه می‌شود که این لباس خارق‌العاده را دانشمندی به نام هنک پایم (مایکل داگلاس) ساخته و حالا این دانشمند قصد دارد از اسکات استفاده کند تا..."
+    },
+    "releaseDate": "2015-07-14",
+    "year": 2015,
+    "tagline": "Heroes don't get any bigger.",
+    "poster": "assets/images/posters/ant-man-2015.jpg",
+    "backdrop": "assets/images/backdrops/ant-man-2015.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 21608
+    },
+    "runtime": 117,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "Peyton Reed"
+    ],
+    "cast": [
+      {
+        "name": "Paul Rudd",
+        "character": "Scott Lang / Ant-Man"
+      },
+      {
+        "name": "Michael Douglas",
+        "character": "Dr. Hank Pym"
+      },
+      {
+        "name": "Evangeline Lilly",
+        "character": "Hope van Dyne"
+      },
+      {
+        "name": "Corey Stoll",
+        "character": "Darren Cross / Yellowjacket"
+      },
+      {
+        "name": "Bobby Cannavale",
+        "character": "Paxton"
+      },
+      {
+        "name": "Anthony Mackie",
+        "character": "Sam Wilson / Falcon"
+      }
+    ],
+    "imdbId": "tt0478970",
+    "tmdbUrl": "https://www.themoviedb.org/movie/102899-ant-man",
+    "chronoOrder": 520,
+    "chronoGroup": "2015",
+    "releaseOrder": 57
+  },
+  {
+    "key": "fantastic-four-2015",
+    "tmdbId": 166424,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Fantastic Four",
+    "franchise": "Fantastic Four",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Fantastic Four",
+      "fa": "چهار شگفت‌انگیز",
+      "original": "Fantastic Four"
+    },
+    "overview": {
+      "en": "Four young outsiders teleport to a dangerous universe, which alters their physical form in shocking ways. Their lives irrevocably upended, the team must learn to harness their daunting new abilities and work together to save Earth from a former friend turned enemy.",
+      "fa": "چهار دانشمند جوان در حال انجام آزمایشی جدید بطور اتفاقی نیروهای ماورای طبیعی بدست می آورند. اکنون آن ها باید از این نیروی خود برای مبارزه با فردی ظالم که قصد تسخیر دنیا را دارد، استفاده کنند..."
+    },
+    "releaseDate": "2015-08-05",
+    "year": 2015,
+    "tagline": "Change is coming.",
+    "poster": "assets/images/posters/fantastic-four-2015.jpg",
+    "backdrop": "assets/images/backdrops/fantastic-four-2015.jpg",
+    "ratings": {
+      "tmdb": 4.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 6663
+    },
+    "runtime": 100,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Josh Trank"
+    ],
+    "cast": [
+      {
+        "name": "Miles Teller",
+        "character": "Reed Richards"
+      },
+      {
+        "name": "Michael B. Jordan",
+        "character": "Johnny Storm"
+      },
+      {
+        "name": "Kate Mara",
+        "character": "Sue Storm"
+      },
+      {
+        "name": "Jamie Bell",
+        "character": "Ben Grimm / The Thing"
+      },
+      {
+        "name": "Toby Kebbell",
+        "character": "Victor von Doom / Dr. Doom"
+      },
+      {
+        "name": "Reg E. Cathey",
+        "character": "Dr. Franklin Storm"
+      }
+    ],
+    "imdbId": "tt1502712",
+    "tmdbUrl": "https://www.themoviedb.org/movie/166424-fantastic-four",
+    "chronoOrder": 3403,
+    "chronoGroup": "2015",
+    "releaseOrder": 58
+  },
+  {
+    "key": "deadpool-2016",
+    "tmdbId": 293660,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Deadpool",
+      "fa": "ددپول",
+      "original": "Deadpool"
+    },
+    "overview": {
+      "en": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+      "fa": "مامور ویژه ای بنام «وید ویلسون» (رایان رینالدز) که تبدیل به یک مزدور شده است، تحت یک آزمایشی شرورانه قرار میگیرد و قدرت های ویژه ای بدست می آورد. او با استفاده از این قدرتش شروع میکند به شکار افرادی که زندگی اش را نابود کردند."
+    },
+    "releaseDate": "2016-02-09",
+    "year": 2016,
+    "tagline": "Feel the love.",
+    "poster": "assets/images/posters/deadpool-2016.jpg",
+    "backdrop": "assets/images/backdrops/deadpool-2016.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 33800
+    },
+    "runtime": 108,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "directors": [
+      "Tim Miller"
+    ],
+    "cast": [
+      {
+        "name": "Ryan Reynolds",
+        "character": "Wade / Deadpool"
+      },
+      {
+        "name": "Morena Baccarin",
+        "character": "Vanessa"
+      },
+      {
+        "name": "Ed Skrein",
+        "character": "Ajax"
+      },
+      {
+        "name": "T.J. Miller",
+        "character": "Weasel"
+      },
+      {
+        "name": "Gina Carano",
+        "character": "Angel Dust"
+      },
+      {
+        "name": "Leslie Uggams",
+        "character": "Blind Al"
+      }
+    ],
+    "imdbId": "tt1431045",
+    "tmdbUrl": "https://www.themoviedb.org/movie/293660-deadpool",
+    "chronoOrder": 2105,
+    "chronoGroup": "2016",
+    "releaseOrder": 61
+  },
+  {
+    "key": "captain-america-civil-war-2016",
+    "tmdbId": 271110,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Captain America: Civil War",
+      "fa": "کاپیتان آمریکا: جنگ داخلی",
+      "original": "Captain America: Civil War"
+    },
+    "overview": {
+      "en": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
+      "fa": "دولت‌های جهان قانونی را وضع می‌کنند که طی آن فعالیت‌های تمامی ابرقهرمانان کنترل می‌شوند و آن‌ها باید برای دولت آمریکا کار کنند. کاپیتان آمریکا و مرد آهنی که در مورد این قانون نظرات متفاوتی دارند، مقابل یکدیگر می‌ایستند."
+    },
+    "releaseDate": "2016-04-27",
+    "year": 2016,
+    "tagline": "United we stand. Divided we fall.",
+    "poster": "assets/images/posters/captain-america-civil-war-2016.jpg",
+    "backdrop": "assets/images/backdrops/captain-america-civil-war-2016.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 25023
+    },
+    "runtime": 147,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Joe Russo",
+      "Anthony Russo"
+    ],
+    "cast": [
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      },
+      {
+        "name": "Anthony Mackie",
+        "character": "Sam Wilson / Falcon"
+      },
+      {
+        "name": "Don Cheadle",
+        "character": "Lieutenant James Rhodes / War Machine"
+      }
+    ],
+    "imdbId": "tt3498820",
+    "tmdbUrl": "https://www.themoviedb.org/movie/271110-captain-america-civil-war",
+    "chronoOrder": 600,
+    "chronoGroup": "2016",
+    "releaseOrder": 62
+  },
+  {
+    "key": "x-men-apocalypse-2016",
+    "tmdbId": 246655,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men: Apocalypse",
+      "fa": "مردان ایکس: آخر الزمان",
+      "original": "X-Men: Apocalypse"
+    },
+    "overview": {
+      "en": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
+      "fa": "با ظهور اولین جهش یافته‌ی دنیا که \"آخرالزمان/Apocalypse\" نام دارد، مردان ایکس باید با هم متحد شوند تا از نقشه‌ای که او برای انقراض نسل کشیده، جلوگیری کنند..."
+    },
+    "releaseDate": "2016-05-18",
+    "year": 2016,
+    "tagline": "Only the strong will survive.",
+    "poster": "assets/images/posters/x-men-apocalypse-2016.jpg",
+    "backdrop": "assets/images/backdrops/x-men-apocalypse-2016.jpg",
+    "ratings": {
+      "tmdb": 6.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 14395
+    },
+    "runtime": 144,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Fantasy",
+      "Action"
+    ],
+    "directors": [
+      "Bryan Singer"
+    ],
+    "cast": [
+      {
+        "name": "James McAvoy",
+        "character": "Professor Charles Xavier"
+      },
+      {
+        "name": "Michael Fassbender",
+        "character": "Erik Lehnsherr / Magneto"
+      },
+      {
+        "name": "Jennifer Lawrence",
+        "character": "Raven / Mystique"
+      },
+      {
+        "name": "Nicholas Hoult",
+        "character": "Hank McCoy / Beast"
+      },
+      {
+        "name": "Oscar Isaac",
+        "character": "En Sabah Nur / Apocalypse"
+      },
+      {
+        "name": "Rose Byrne",
+        "character": "Moira MacTaggert"
+      }
+    ],
+    "imdbId": "tt3385516",
+    "tmdbUrl": "https://www.themoviedb.org/movie/246655-x-men-apocalypse",
+    "chronoOrder": 2003,
+    "chronoGroup": "1983",
+    "releaseOrder": 63
+  },
+  {
+    "key": "doctor-strange-2016",
+    "tmdbId": 284052,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Doctor Strange",
+      "fa": "دکتر استرنج",
+      "original": "Doctor Strange"
+    },
+    "overview": {
+      "en": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
+      "fa": "یک جراح با استعداد اما متکبر و مغرور که پس از حادثه ای ناگوار شغلش را از دست می‌دهد، راه تازه‌ای را پیش روی زندگی‌اش می‌بیند. او توسط یک جادوگر آموزش‌هایی را فرا میگیرد تا از دنیا در برابر افراد شرور محافظت کند."
+    },
+    "releaseDate": "2016-10-25",
+    "year": 2016,
+    "tagline": "The impossibilities are endless.",
+    "poster": "assets/images/posters/doctor-strange-2016.jpg",
+    "backdrop": "assets/images/backdrops/doctor-strange-2016.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 24370
+    },
+    "runtime": 115,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "Scott Derrickson"
+    ],
+    "cast": [
+      {
+        "name": "Benedict Cumberbatch",
+        "character": "Dr. Stephen Strange"
+      },
+      {
+        "name": "Chiwetel Ejiofor",
+        "character": "Mordo"
+      },
+      {
+        "name": "Rachel McAdams",
+        "character": "Dr. Christine Palmer"
+      },
+      {
+        "name": "Benedict Wong",
+        "character": "Wong"
+      },
+      {
+        "name": "Mads Mikkelsen",
+        "character": "Kaecilius"
+      },
+      {
+        "name": "Tilda Swinton",
+        "character": "The Ancient One"
+      }
+    ],
+    "imdbId": "tt1211837",
+    "tmdbUrl": "https://www.themoviedb.org/movie/284052-doctor-strange",
+    "chronoOrder": 620,
+    "chronoGroup": "2016–2017",
+    "releaseOrder": 65
+  },
+  {
+    "key": "logan-2017",
+    "tmdbId": 263115,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": true,
+    "title": {
+      "en": "Logan",
+      "fa": "لوگان",
+      "original": "Logan"
+    },
+    "overview": {
+      "en": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
+      "fa": "اتفاقات فیلم در سال ۲۰۲۹ رخ می‌دهد زمانی که قدرت شفا بخشی ولورین به‌شدت کاهش یافته و پروفسور چارلز اگزاویر بسیار ضعیف شده است. با این حال، این دو به دنبال نجات یک دختر جهش یافته هستند. دولت در یک عملیات مخفیانه در نظر دارد که جهش یافته‌های زیر سن قانونی را دستگیر کرده و سپس آن‌ها را به سلاح‌هایی مرگبار تبدیل کند."
+    },
+    "releaseDate": "2017-02-28",
+    "year": 2017,
+    "tagline": "Someone has come along.",
+    "poster": "assets/images/posters/logan-2017.jpg",
+    "backdrop": "assets/images/backdrops/logan-2017.jpg",
+    "ratings": {
+      "tmdb": 7.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 21224
+    },
+    "runtime": 137,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Drama",
+      "Science Fiction"
+    ],
+    "directors": [
+      "James Mangold"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / X-24"
+      },
+      {
+        "name": "Dafne Keen",
+        "character": "Laura"
+      },
+      {
+        "name": "Patrick Stewart",
+        "character": "Charles"
+      },
+      {
+        "name": "Elizabeth Rodriguez",
+        "character": "Gabriela"
+      },
+      {
+        "name": "Boyd Holbrook",
+        "character": "Pierce"
+      },
+      {
+        "name": "Stephen Merchant",
+        "character": "Caliban"
+      }
+    ],
+    "imdbId": "tt3315342",
+    "tmdbUrl": "https://www.themoviedb.org/movie/263115-logan",
+    "chronoOrder": 2108,
+    "chronoGroup": "2029",
+    "releaseOrder": 67
+  },
+  {
+    "key": "guardians-galaxy-vol-2-2017",
+    "tmdbId": 283995,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Guardians of the Galaxy Vol. 2",
+      "fa": "نگهبانان كهكشان قسمت دوم",
+      "original": "Guardians of the Galaxy Vol. 2"
+    },
+    "overview": {
+      "en": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
+      "fa": "داستان فیلم ادامه ماجراجویی های تیم نگهبانان كهكشان برای حل رمز و راز اصل و نسب \"پیتر کوئیل\" (کریس پرت) می باشد."
+    },
+    "releaseDate": "2017-04-25",
+    "year": 2017,
+    "tagline": "You only get one chance to save the galaxy twice.",
+    "poster": "assets/images/posters/guardians-galaxy-vol-2-2017.jpg",
+    "backdrop": "assets/images/backdrops/guardians-galaxy-vol-2-2017.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 23911
+    },
+    "runtime": 137,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "James Gunn"
+    ],
+    "cast": [
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Gamora"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Baby Groot (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      },
+      {
+        "name": "Kurt Russell",
+        "character": "Ego"
+      }
+    ],
+    "imdbId": "tt3896198",
+    "tmdbUrl": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2",
+    "chronoOrder": 430,
+    "chronoGroup": "2014",
+    "releaseOrder": 69
+  },
+  {
+    "key": "spider-man-homecoming-2017",
+    "tmdbId": 315635,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Spider-Man: Homecoming",
+      "fa": "مرد عنکبوتی: بازگشت به خانه",
+      "original": "Spider-Man: Homecoming"
+    },
+    "overview": {
+      "en": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
+      "fa": "پیتر پارکر پس از اتفاقات فیلم Captain America: Civil War (کاپیتان آمریکا: جنگ داخلی) به محله کوئینز در شهر نیویورک بازگشته است و با هویت جدید مرد عنکبوتی در فیلم Spider-Man: Homecoming تصمیم دارد خود را ثابت کند. او از تجربه‌ای که با انتقام‌جویان داشته است، بسیار هیجان‌زده است. با این حال، او همچنان با زن عمو می زندگی می‌کند و پیتر اکنون تحت مراقبت تونی استارک نیز است. پیتر تلاش می‌کند تا بتواند بین زندگی جدید خود و دوستانش، تعادل ایجاد کند؛ اما زمانی که ولچر ظاهر می‌شود پیتر باید با مهم‌ترین تهدید خود مقابله کند."
+    },
+    "releaseDate": "2017-07-05",
+    "year": 2017,
+    "tagline": "Homework can wait. The city can't.",
+    "poster": "assets/images/posters/spider-man-homecoming-2017.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-homecoming-2017.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 24408
+    },
+    "runtime": 133,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jon Watts"
+    ],
+    "cast": [
+      {
+        "name": "Tom Holland",
+        "character": "Peter Parker / Spider-Man"
+      },
+      {
+        "name": "Michael Keaton",
+        "character": "Adrian Toomes / Vulture"
+      },
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Marisa Tomei",
+        "character": "May Parker"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Happy Hogan"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Pepper Potts"
+      }
+    ],
+    "imdbId": "tt2250912",
+    "tmdbUrl": "https://www.themoviedb.org/movie/315635-spider-man-homecoming",
+    "chronoOrder": 610,
+    "chronoGroup": "2016",
+    "releaseOrder": 70
+  },
+  {
+    "key": "thor-ragnarok-2017",
+    "tmdbId": 284053,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Thor: Ragnarok",
+      "fa": "ثور: رگناروک",
+      "original": "Thor: Ragnarok"
+    },
+    "overview": {
+      "en": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+      "fa": "پس از رخدادهای انتقام‌جویان: عصر اولتران، ثور بدون چکش خود میولنیر در دنیای دیگر زندانی شده است و در آنجا باید به منظور بازگشت به موقع به آسگارد و جلوگیری از رویداد محتمل الوقوع راگناروک (نبرد پایانی و فرجام کار جهان در اساطیر اسکاندیناوی)، توسط شخصیت بد ذات هلا در یک مبارزه به سبک گلادیاتورها در مقابل دوست قدیمی‌اش هالک قرار گیرد ..."
+    },
+    "releaseDate": "2017-10-24",
+    "year": 2017,
+    "tagline": "No hammer. No problem.",
+    "poster": "assets/images/posters/thor-ragnarok-2017.jpg",
+    "backdrop": "assets/images/backdrops/thor-ragnarok-2017.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 22921
+    },
+    "runtime": 131,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Taika Waititi"
+    ],
+    "cast": [
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "character": "Bruce Banner / Hulk"
+      },
+      {
+        "name": "Tom Hiddleston",
+        "character": "Loki"
+      },
+      {
+        "name": "Cate Blanchett",
+        "character": "Hela"
+      },
+      {
+        "name": "Idris Elba",
+        "character": "Heimdall"
+      },
+      {
+        "name": "Jeff Goldblum",
+        "character": "Grandmaster"
+      }
+    ],
+    "imdbId": "tt3501632",
+    "tmdbUrl": "https://www.themoviedb.org/movie/284053-thor-ragnarok",
+    "chronoOrder": 700,
+    "chronoGroup": "2017",
+    "releaseOrder": 75
+  },
+  {
+    "key": "black-panther-2018",
+    "tmdbId": 284054,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Black Panther",
+      "fa": "پلنگ سیاه",
+      "original": "Black Panther"
+    },
+    "overview": {
+      "en": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
+      "fa": "تچالا پس از مرگ پدرش، پادشاه واکاندا، به خانه‌اش که کشوری منزوی و با تکنولوژی پیشرفته در آفریقا است بازمی‌گردد تا بر تخت سلطنت تکیه زده و به جایگاه بر حقش به عنوان پادشاه برسد."
+    },
+    "releaseDate": "2018-02-13",
+    "year": 2018,
+    "tagline": "Long live the king.",
+    "poster": "assets/images/posters/black-panther-2018.jpg",
+    "backdrop": "assets/images/backdrops/black-panther-2018.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 24400
+    },
+    "runtime": 135,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Ryan Coogler"
+    ],
+    "cast": [
+      {
+        "name": "Chadwick Boseman",
+        "character": "T'Challa / Black Panther"
+      },
+      {
+        "name": "Michael B. Jordan",
+        "character": "Erik Killmonger"
+      },
+      {
+        "name": "Lupita Nyong'o",
+        "character": "Nakia"
+      },
+      {
+        "name": "Danai Gurira",
+        "character": "Okoye"
+      },
+      {
+        "name": "Martin Freeman",
+        "character": "Everett K. Ross"
+      },
+      {
+        "name": "Daniel Kaluuya",
+        "character": "W'Kabi"
+      }
+    ],
+    "imdbId": "tt1825683",
+    "tmdbUrl": "https://www.themoviedb.org/movie/284054-black-panther",
+    "chronoOrder": 605,
+    "chronoGroup": "2016",
+    "releaseOrder": 78
+  },
+  {
+    "key": "avengers-infinity-war-2018",
+    "tmdbId": 299536,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": true,
+    "title": {
+      "en": "Avengers: Infinity War",
+      "fa": "انتقام جویان: جنگ ابدیت",
+      "original": "Avengers: Infinity War"
+    },
+    "overview": {
+      "en": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+      "fa": "اعضای تیم انتقام‌جویان و همچنین متحدان آنها در حال محافظت از سیاره زمین هستند و با تهدیدهایی مقابله می‌کنند که بزرگ‌تر از حد توان هر قهرمانی برای مقابله با آنها است. در همین برهه زمانی خطر جدیدی ظاهر می‌شود که از پس سایه‌های دنیای کهکشانی بیرون آمده و فراتر از تصور همه است؛ آن هم کسی نیست جز تانوس، حاکم ظالم و ستمگر بدنام دنیای بین کهکشانی. هدف او از به راه انداختن این بازی ناعادلانه، به‌دست آوردن هر شش سنگِ سنگ‌های بینهایت (Infinity Stones) است؛ سنگ‌هایی که دارای قدرت‌های غیرقابل تصور هستند. تانوس با داشتن این سنگ‌های بینهایت می‌تواند روی همه واقعیت‌ها تاثیر بگذارد. هر چیزی که اعضای تیم انتقام‌جویان برای آن جنگیده بودند، آنها را به این نقطه زمانی رساند؛ در هیچ برهه زمانی‌ای، سرنوشت زمین و همچنین آینده موجودیت آن تا این اندازه نامشخص و نگران‌کننده نبوده است."
+    },
+    "releaseDate": "2018-04-25",
+    "year": 2018,
+    "tagline": "An entire universe. Once and for all.",
+    "poster": "assets/images/posters/avengers-infinity-war-2018.jpg",
+    "backdrop": "assets/images/backdrops/avengers-infinity-war-2018.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 33630
+    },
+    "runtime": 149,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Josh Brolin",
+        "character": "Thanos"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "character": "Bruce Banner / Hulk"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      }
+    ],
+    "imdbId": "tt4154756",
+    "tmdbUrl": "https://www.themoviedb.org/movie/299536-avengers-infinity-war",
+    "chronoOrder": 710,
+    "chronoGroup": "2018",
+    "releaseOrder": 79
+  },
+  {
+    "key": "deadpool-2-2018",
+    "tmdbId": 383498,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Deadpool 2",
+      "fa": "ددپول ۲",
+      "original": "Deadpool 2"
+    },
+    "overview": {
+      "en": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
+      "fa": "پس از زنده ماندن در یک حمله مرگبار،سرآشپز کافه تریا وید ویلسون تلاش می کند تا به دنبال رویای خود برود، او همچنین در حال یادگیری است تا بتواند از عهده ی ..."
+    },
+    "releaseDate": "2018-05-15",
+    "year": 2018,
+    "tagline": "Prepare for the Second Coming.",
+    "poster": "assets/images/posters/deadpool-2-2018.jpg",
+    "backdrop": "assets/images/backdrops/deadpool-2-2018.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 20069
+    },
+    "runtime": 120,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Adventure"
+    ],
+    "directors": [
+      "David Leitch"
+    ],
+    "cast": [
+      {
+        "name": "Ryan Reynolds",
+        "character": "Wade Wilson / Deadpool / Juggernaut (voice)"
+      },
+      {
+        "name": "Josh Brolin",
+        "character": "Cable"
+      },
+      {
+        "name": "Morena Baccarin",
+        "character": "Vanessa"
+      },
+      {
+        "name": "Julian Dennison",
+        "character": "Firefist"
+      },
+      {
+        "name": "Zazie Beetz",
+        "character": "Domino"
+      },
+      {
+        "name": "T.J. Miller",
+        "character": "Weasel"
+      }
+    ],
+    "imdbId": "tt5463162",
+    "tmdbUrl": "https://www.themoviedb.org/movie/383498-deadpool-2",
+    "chronoOrder": 2106,
+    "chronoGroup": "2018",
+    "releaseOrder": 80
+  },
+  {
+    "key": "ant-man-and-the-wasp-2018",
+    "tmdbId": 363088,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Ant-Man and the Wasp",
+      "fa": "مرد مورچه‌ای و زنبورک",
+      "original": "Ant-Man and the Wasp"
+    },
+    "overview": {
+      "en": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
+      "fa": "اسکات لنگ که در حبس خانگی به سر می‌برد ، قرار است با کمک هنک پیم و فرزندش وارد ماجراجویی جدیدی شوند. اما…"
+    },
+    "releaseDate": "2018-07-04",
+    "year": 2018,
+    "tagline": "Real heroes. Not actual size.",
+    "poster": "assets/images/posters/ant-man-and-the-wasp-2018.jpg",
+    "backdrop": "assets/images/backdrops/ant-man-and-the-wasp-2018.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 14816
+    },
+    "runtime": 119,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Peyton Reed"
+    ],
+    "cast": [
+      {
+        "name": "Paul Rudd",
+        "character": "Scott Lang / Ant-Man"
+      },
+      {
+        "name": "Evangeline Lilly",
+        "character": "Hope Van Dyne / Wasp"
+      },
+      {
+        "name": "Michael Douglas",
+        "character": "Dr. Hank Pym"
+      },
+      {
+        "name": "Hannah John-Kamen",
+        "character": "Ava / Ghost"
+      },
+      {
+        "name": "Randall Park",
+        "character": "Jimmy Woo"
+      },
+      {
+        "name": "Michelle Pfeiffer",
+        "character": "Janet Van Dyne / Wasp"
+      }
+    ],
+    "imdbId": "tt5095030",
+    "tmdbUrl": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp",
+    "chronoOrder": 705,
+    "chronoGroup": "2018",
+    "releaseOrder": 82
+  },
+  {
+    "key": "venom-2018",
+    "tmdbId": 335983,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Venom",
+      "fa": "ونوم",
+      "original": "Venom"
+    },
+    "overview": {
+      "en": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
+      "fa": "یک فیلم ابرقهرمانی آمریکایی به کارگردانی روبن فلیشر و نویسندگی اسکات روزنبرگ، جف پینکنر و کلی مارسل است، که بر اساس شخصیتی به همین نام از مجموعه کتاب‌های کمیک کمپانی مارول کامیکس ساخته شده‌ است. از بازیگران آن می‌توان به تام هاردی، میشل ویلیامز، ریز احمد، اسکات هیز و رید اسکات اشاره کرد. وقتی که \"ادی بروک\" قدرت \"سیمبیوت\" را بدست می‌آورد؛ او با آزادسازی شخصیت دومش \"ونوم\" سعی در نجات جان خود دارد…"
+    },
+    "releaseDate": "2018-09-28",
+    "year": 2018,
+    "tagline": "The world has enough superheroes.",
+    "poster": "assets/images/posters/venom-2018.jpg",
+    "backdrop": "assets/images/backdrops/venom-2018.jpg",
+    "ratings": {
+      "tmdb": 6.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 17916
+    },
+    "runtime": 112,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action"
+    ],
+    "directors": [
+      "Ruben Fleischer"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hardy",
+        "character": "Eddie Brock / Venom"
+      },
+      {
+        "name": "Michelle Williams",
+        "character": "Anne Weying"
+      },
+      {
+        "name": "Riz Ahmed",
+        "character": "Carlton Drake / Riot"
+      },
+      {
+        "name": "Scott Haze",
+        "character": "Security Chief Roland Treece"
+      },
+      {
+        "name": "Reid Scott",
+        "character": "Dr. Dan Lewis"
+      },
+      {
+        "name": "Jenny Slate",
+        "character": "Dr. Dora Skirth"
+      }
+    ],
+    "imdbId": "tt1270797",
+    "tmdbUrl": "https://www.themoviedb.org/movie/335983-venom",
+    "chronoOrder": 3201,
+    "chronoGroup": "2018",
+    "releaseOrder": 83
+  },
+  {
+    "key": "captain-marvel-2019",
+    "tmdbId": 299537,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Captain Marvel",
+      "fa": "کاپیتان مارول",
+      "original": "Captain Marvel"
+    },
+    "overview": {
+      "en": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
+      "fa": "کارول دانورز تبدیل به یکی از قدرتمندترین قهرمانان جهان شده و در نبردی میان‌کهکشانی بین دو نژاد فضایی گرفتار می‌شود و…"
+    },
+    "releaseDate": "2019-03-06",
+    "year": 2019,
+    "tagline": "Higher. Further. Faster.",
+    "poster": "assets/images/posters/captain-marvel-2019.jpg",
+    "backdrop": "assets/images/backdrops/captain-marvel-2019.jpg",
+    "ratings": {
+      "tmdb": 6.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 17489
+    },
+    "runtime": 124,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Ryan Fleck",
+      "Anna Boden"
+    ],
+    "cast": [
+      {
+        "name": "Brie Larson",
+        "character": "Carol Danvers / Vers / Captain Marvel"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Ben Mendelsohn",
+        "character": "Talos / Keller"
+      },
+      {
+        "name": "Jude Law",
+        "character": "Yon-Rogg"
+      },
+      {
+        "name": "Annette Bening",
+        "character": "Supreme Intelligence / Dr. Wendy Lawson"
+      },
+      {
+        "name": "Djimon Hounsou",
+        "character": "Korath"
+      }
+    ],
+    "imdbId": "tt4154664",
+    "tmdbUrl": "https://www.themoviedb.org/movie/299537-captain-marvel",
+    "chronoOrder": 200,
+    "chronoGroup": "1995",
+    "releaseOrder": 86
+  },
+  {
+    "key": "avengers-endgame-2019",
+    "tmdbId": 299534,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": true,
+    "title": {
+      "en": "Avengers: Endgame",
+      "fa": "انتقام جویان: پایان بازی",
+      "original": "Avengers: Endgame"
+    },
+    "overview": {
+      "en": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "fa": "پس از وقایع ویرانگر\"انتقام‌جویان: جنگ ابدیت\"، جهان ویرانه شده و انتقام‌جویان به کمک متحدان باقیمانده‌ی خود بار دیگر گرد هم می‌آیند تا اعمال تانوس را خنثی کرده و نظم را به دنیا بازگردانند..."
+    },
+    "releaseDate": "2019-04-24",
+    "year": 2019,
+    "tagline": "Avenge the fallen.",
+    "poster": "assets/images/posters/avengers-endgame-2019.jpg",
+    "backdrop": "assets/images/backdrops/avengers-endgame-2019.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 29694
+    },
+    "runtime": 181,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "directors": [
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "cast": [
+      {
+        "name": "Robert Downey Jr.",
+        "character": "Tony Stark / Iron Man"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "character": "Bruce Banner / Hulk"
+      },
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Jeremy Renner",
+        "character": "Clint Barton / Hawkeye"
+      }
+    ],
+    "imdbId": "tt4154796",
+    "tmdbUrl": "https://www.themoviedb.org/movie/299534-avengers-endgame",
+    "chronoOrder": 720,
+    "chronoGroup": "2018–2023",
+    "releaseOrder": 87
+  },
+  {
+    "key": "dark-phoenix-2019",
+    "tmdbId": 320288,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Dark Phoenix",
+      "fa": "دارک فونیکس",
+      "original": "Dark Phoenix"
+    },
+    "overview": {
+      "en": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
+      "fa": "جین گری قدرتی خارق العاده دارد که او را به ققنوس سیاه تبدیل می‌کند. حال مردان ایکس باید تصمیم بگیرند که زندگی یک نفر از اعضای تیم مهم است یا تمامی مردم"
+    },
+    "releaseDate": "2019-06-05",
+    "year": 2019,
+    "tagline": "A Phoenix will rise. The X-Men will fall.",
+    "poster": "assets/images/posters/dark-phoenix-2019.jpg",
+    "backdrop": "assets/images/backdrops/dark-phoenix-2019.jpg",
+    "ratings": {
+      "tmdb": 6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 7496
+    },
+    "runtime": 114,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Simon Kinberg"
+    ],
+    "cast": [
+      {
+        "name": "Sophie Turner",
+        "character": "Jean Grey / Dark Phoenix"
+      },
+      {
+        "name": "James McAvoy",
+        "character": "Charles Xavier / Professor X"
+      },
+      {
+        "name": "Nicholas Hoult",
+        "character": "Hank McCoy / Beast"
+      },
+      {
+        "name": "Tye Sheridan",
+        "character": "Scott Summers / Cyclops"
+      },
+      {
+        "name": "Michael Fassbender",
+        "character": "Erik Lensherr / Magneto"
+      },
+      {
+        "name": "Alexandra Shipp",
+        "character": "Ororo Munroe / Storm"
+      }
+    ],
+    "imdbId": "tt6565702",
+    "tmdbUrl": "https://www.themoviedb.org/movie/320288-dark-phoenix",
+    "chronoOrder": 2004,
+    "chronoGroup": "1992",
+    "releaseOrder": 88
+  },
+  {
+    "key": "spider-man-far-from-home-2019",
+    "tmdbId": 429617,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 3,
+    "saga": "The Infinity Saga",
+    "featured": false,
+    "title": {
+      "en": "Spider-Man: Far From Home",
+      "fa": "مرد عنکبوتی: دور از خانه",
+      "original": "Spider-Man: Far From Home"
+    },
+    "overview": {
+      "en": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
+      "fa": "پیتر پارکر و دوستانش برای تعطیلات به اروپا می‌روند اما در آنجا او باید دوستانش را در مقابل میستریو محافظت کند."
+    },
+    "releaseDate": "2019-06-28",
+    "year": 2019,
+    "tagline": "It's time to step up.",
+    "poster": "assets/images/posters/spider-man-far-from-home-2019.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-far-from-home-2019.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 18069
+    },
+    "runtime": 129,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jon Watts"
+    ],
+    "cast": [
+      {
+        "name": "Tom Holland",
+        "character": "Peter Parker / Spider-Man"
+      },
+      {
+        "name": "Jake Gyllenhaal",
+        "character": "Quentin Beck / Mysterio"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Marisa Tomei",
+        "character": "May Parker"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Happy Hogan"
+      },
+      {
+        "name": "Zendaya",
+        "character": "MJ"
+      }
+    ],
+    "imdbId": "tt6320628",
+    "tmdbUrl": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home",
+    "chronoOrder": 810,
+    "chronoGroup": "2024",
+    "releaseOrder": 89
+  },
+  {
+    "key": "new-mutants-2020",
+    "tmdbId": 340102,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "Fox X-Men",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The New Mutants",
+      "fa": "جهش یافتگان جدید",
+      "original": "The New Mutants"
+    },
+    "overview": {
+      "en": "Five young mutants, just discovering their abilities while held in a secret facility against their will, fight to escape their past sins and save themselves.",
+      "fa": "این فیلم داستان گروهی از قهرمانان جهش یافته را روایت میکند که باید از توانایی هایشان برای محافظت از خودشان استفاده کنند. به همین دلیل یک تیم را تشکیل میدهند تا مانند مردان ایکس به یکدیگر کمک کنند و به اهدافشان برسند ولی دشمنانی قصد دارند این جهش یافتگان را نابود کنند تا در آینده سد راهشان قرار نگیرن ..."
+    },
+    "releaseDate": "2020-08-26",
+    "year": 2020,
+    "tagline": "There is something new to fear.",
+    "poster": "assets/images/posters/new-mutants-2020.jpg",
+    "backdrop": "assets/images/backdrops/new-mutants-2020.jpg",
+    "ratings": {
+      "tmdb": 6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3913
+    },
+    "runtime": 94,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "directors": [
+      "Josh Boone"
+    ],
+    "cast": [
+      {
+        "name": "Blu Hunt",
+        "character": "Dani Moonstar"
+      },
+      {
+        "name": "Charlie Heaton",
+        "character": "Samuel Guthrie"
+      },
+      {
+        "name": "Maisie Williams",
+        "character": "Rahne Sinclair"
+      },
+      {
+        "name": "Henrique Zaga",
+        "character": "Roberto da Costa"
+      },
+      {
+        "name": "Anya Taylor-Joy",
+        "character": "Illyana Rasputin"
+      },
+      {
+        "name": "Alice Braga",
+        "character": "Dr. Reyes"
+      }
+    ],
+    "imdbId": "tt4682266",
+    "tmdbUrl": "https://www.themoviedb.org/movie/340102-the-new-mutants",
+    "chronoOrder": 2109,
+    "chronoGroup": "2020s",
+    "releaseOrder": 90
+  },
+  {
+    "key": "black-widow-2021",
+    "tmdbId": 497698,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Black Widow",
+      "fa": "بیوه سیاه",
+      "original": "Black Widow"
+    },
+    "overview": {
+      "en": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+      "fa": "ناتاشا رومانوف یا همان بیوه ی سیاه با بخش های تاریک گذشته ی خود مواجه می شود. توطئه ای خطرناک به پا شده است که به گذشته ی او مربوط است."
+    },
+    "releaseDate": "2021-07-07",
+    "year": 2021,
+    "tagline": "Her world. Her secrets. Her legacy.",
+    "poster": "assets/images/posters/black-widow-2021.jpg",
+    "backdrop": "assets/images/backdrops/black-widow-2021.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11948
+    },
+    "runtime": 134,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Cate Shortland"
+    ],
+    "cast": [
+      {
+        "name": "Scarlett Johansson",
+        "character": "Natasha Romanoff / Black Widow"
+      },
+      {
+        "name": "Florence Pugh",
+        "character": "Yelena Belova"
+      },
+      {
+        "name": "Rachel Weisz",
+        "character": "Melina"
+      },
+      {
+        "name": "David Harbour",
+        "character": "Alexei"
+      },
+      {
+        "name": "Ray Winstone",
+        "character": "Dreykov"
+      },
+      {
+        "name": "Ever Anderson",
+        "character": "Young Natasha"
+      }
+    ],
+    "imdbId": "tt3480822",
+    "tmdbUrl": "https://www.themoviedb.org/movie/497698-black-widow",
+    "chronoOrder": 601,
+    "chronoGroup": "2016",
+    "releaseOrder": 95
+  },
+  {
+    "key": "shang-chi-2021",
+    "tmdbId": 566525,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Shang-Chi and the Legend of the Ten Rings",
+      "fa": "شانگ چی و افسانه ده حلقه",
+      "original": "Shang-Chi and the Legend of the Ten Rings"
+    },
+    "overview": {
+      "en": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+      "fa": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization."
+    },
+    "releaseDate": "2021-09-01",
+    "year": 2021,
+    "tagline": "You can't outrun your destiny.",
+    "poster": "assets/images/posters/shang-chi-2021.jpg",
+    "backdrop": "assets/images/backdrops/shang-chi-2021.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11103
+    },
+    "runtime": 132,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "directors": [
+      "Destin Daniel Cretton"
+    ],
+    "cast": [
+      {
+        "name": "Simu Liu",
+        "character": "Shaun / Shang-Chi"
+      },
+      {
+        "name": "Tony Leung Chiu-wai",
+        "character": "Xu Wenwu"
+      },
+      {
+        "name": "Awkwafina",
+        "character": "Katy"
+      },
+      {
+        "name": "Ben Kingsley",
+        "character": "Trevor Slattery"
+      },
+      {
+        "name": "Zhang Meng'er",
+        "character": "Xialing"
+      },
+      {
+        "name": "Fala Chen",
+        "character": "Li"
+      }
+    ],
+    "imdbId": "tt9376612",
+    "tmdbUrl": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings",
+    "chronoOrder": 820,
+    "chronoGroup": "2024",
+    "releaseOrder": 98
+  },
+  {
+    "key": "venom-let-there-be-carnage-2021",
+    "tmdbId": 580489,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Venom: Let There Be Carnage",
+      "fa": "ونوم: بگذارید کارنیج بیاید",
+      "original": "Venom: Let There Be Carnage"
+    },
+    "overview": {
+      "en": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.",
+      "fa": "در فیلم ونوم 2 بگذارید کارنیج بیاید : ادی براک تلاش می کند تا با زندگی جدید و توانایی ابرانسانی که توسط یک موجود بیگانه در اختیارش قرار گرفته، سازگار شود و در عین حال هم بتواند به خوبی از آن استفاده کند. براک سعی می کند با قاتل زنجیره ای کلتوس کاسدی مصاحبه کند، اما او پس از یک اعدام ناموفق از زندان فرار می کند، دوباره دست به کشتار می زند ..."
+    },
+    "releaseDate": "2021-09-30",
+    "year": 2021,
+    "tagline": "You are what you eat.",
+    "poster": "assets/images/posters/venom-let-there-be-carnage-2021.jpg",
+    "backdrop": "assets/images/backdrops/venom-let-there-be-carnage-2021.jpg",
+    "ratings": {
+      "tmdb": 6.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11657
+    },
+    "runtime": 97,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Andy Serkis"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hardy",
+        "character": "Eddie Brock / Venom"
+      },
+      {
+        "name": "Woody Harrelson",
+        "character": "Cletus Kasady / Carnage"
+      },
+      {
+        "name": "Michelle Williams",
+        "character": "Anne Weying"
+      },
+      {
+        "name": "Naomie Harris",
+        "character": "Frances Louise Barrison / Shriek"
+      },
+      {
+        "name": "Reid Scott",
+        "character": "Dr. Dan Lewis"
+      },
+      {
+        "name": "Stephen Graham",
+        "character": "Detective Mulligan"
+      }
+    ],
+    "imdbId": "tt7097896",
+    "tmdbUrl": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage",
+    "chronoOrder": 3202,
+    "chronoGroup": "2021",
+    "releaseOrder": 99
+  },
+  {
+    "key": "eternals-2021",
+    "tmdbId": 524434,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Eternals",
+      "fa": "جاودانگان",
+      "original": "Eternals"
+    },
+    "overview": {
+      "en": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.",
+      "fa": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants."
+    },
+    "releaseDate": "2021-11-03",
+    "year": 2021,
+    "tagline": "In the beginning...",
+    "poster": "assets/images/posters/eternals-2021.jpg",
+    "backdrop": "assets/images/backdrops/eternals-2021.jpg",
+    "ratings": {
+      "tmdb": 6.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 9673
+    },
+    "runtime": 156,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Chloé Zhao"
+    ],
+    "cast": [
+      {
+        "name": "Gemma Chan",
+        "character": "Sersi"
+      },
+      {
+        "name": "Richard Madden",
+        "character": "Ikaris"
+      },
+      {
+        "name": "Angelina Jolie",
+        "character": "Thena"
+      },
+      {
+        "name": "Salma Hayek Pinault",
+        "character": "Ajak"
+      },
+      {
+        "name": "Kumail Nanjiani",
+        "character": "Kingo"
+      },
+      {
+        "name": "Lia McHugh",
+        "character": "Sprite"
+      }
+    ],
+    "imdbId": "tt9032400",
+    "tmdbUrl": "https://www.themoviedb.org/movie/524434-eternals",
+    "chronoOrder": 830,
+    "chronoGroup": "2024",
+    "releaseOrder": 100
+  },
+  {
+    "key": "spider-man-no-way-home-2021",
+    "tmdbId": 634649,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": true,
+    "title": {
+      "en": "Spider-Man: No Way Home",
+      "fa": "مرد عنکبوتی: راهی به خانه نیست",
+      "original": "Spider-Man: No Way Home"
+    },
+    "overview": {
+      "en": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+      "fa": "«پیتر پارکر» با بازی «تام هالند» به دنبال وقایع «دور از خانه» به قتل «میستریو» با بازی «جیک جیلنهال» متهم است و هویت محرمانه‌اش توسط «جی. جونا جیمسون» با بازی «جی.کی. سیمونز» در روزنامه «دیلی باگل» فاش شده است. «پیتر پارکر» برای طلب یاری نزد «دکتر استرنج» با بازی «بندیکت کامبربچ» می‌رود تا بخواهد با طلسمی اجرا کند که مردم به جز نزدیکانش فراموش کنند او «مرد عنکبوتی» است و «میستریو» را از بین برده."
+    },
+    "releaseDate": "2021-12-15",
+    "year": 2021,
+    "tagline": "Enter the Multiverse.",
+    "poster": "assets/images/posters/spider-man-no-way-home-2021.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-no-way-home-2021.jpg",
+    "ratings": {
+      "tmdb": 7.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 23767
+    },
+    "runtime": 148,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jon Watts"
+    ],
+    "cast": [
+      {
+        "name": "Tom Holland",
+        "character": "Peter Parker / Spider-Man"
+      },
+      {
+        "name": "Zendaya",
+        "character": "MJ"
+      },
+      {
+        "name": "Benedict Cumberbatch",
+        "character": "Doctor Strange"
+      },
+      {
+        "name": "Jacob Batalon",
+        "character": "Ned Leeds"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Happy Hogan"
+      },
+      {
+        "name": "Jamie Foxx",
+        "character": "Max Dillon / Electro"
+      }
+    ],
+    "imdbId": "tt10872600",
+    "tmdbUrl": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home",
+    "chronoOrder": 850,
+    "chronoGroup": "2024",
+    "releaseOrder": 103
+  },
+  {
+    "key": "morbius-2022",
+    "tmdbId": 526896,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Morbius",
+      "fa": "موربیوس",
+      "original": "Morbius"
+    },
+    "overview": {
+      "en": "Dangerously ill with a rare blood disorder, and determined to save others suffering his same fate, Dr. Michael Morbius attempts a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease.",
+      "fa": "Dangerously ill with a rare blood disorder, and determined to save others suffering his same fate, Dr. Michael Morbius attempts a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease."
+    },
+    "releaseDate": "2022-03-30",
+    "year": 2022,
+    "tagline": "A new Marvel legend arrives.",
+    "poster": "assets/images/posters/morbius-2022.jpg",
+    "backdrop": "assets/images/backdrops/morbius-2022.jpg",
+    "ratings": {
+      "tmdb": 5.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 5118
+    },
+    "runtime": 105,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Fantasy"
+    ],
+    "directors": [
+      "Daniel Espinosa"
+    ],
+    "cast": [
+      {
+        "name": "Jared Leto",
+        "character": "Dr. Michael Morbius"
+      },
+      {
+        "name": "Matt Smith",
+        "character": "Milo"
+      },
+      {
+        "name": "Adria Arjona",
+        "character": "Martine Bancroft"
+      },
+      {
+        "name": "Jared Harris",
+        "character": "Dr. Emil Nicholas"
+      },
+      {
+        "name": "Tyrese Gibson",
+        "character": "Agent Simon Stroud"
+      },
+      {
+        "name": "Al Madrigal",
+        "character": "Agent Rodriguez"
+      }
+    ],
+    "imdbId": "tt5108870",
+    "tmdbUrl": "https://www.themoviedb.org/movie/526896-morbius",
+    "chronoOrder": 3203,
+    "chronoGroup": "2022",
+    "releaseOrder": 105
+  },
+  {
+    "key": "doctor-strange-multiverse-2022",
+    "tmdbId": 453395,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Doctor Strange in the Multiverse of Madness",
+      "fa": "دکتر استرنج در چندجهانی دیوانگی",
+      "original": "Doctor Strange in the Multiverse of Madness"
+    },
+    "overview": {
+      "en": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
+      "fa": "دکتر استرنج، با کمک متحدان عرفانی قدیمی و جدید، از واقعیت‌های بسیار پیچیده و خطرناک چند‌جهانی عبور می‌کند تا با یک دشمن مرموز جدید روبرو شود."
+    },
+    "releaseDate": "2022-05-04",
+    "year": 2022,
+    "tagline": "Enter a new dimension of Strange.",
+    "poster": "assets/images/posters/doctor-strange-multiverse-2022.jpg",
+    "backdrop": "assets/images/backdrops/doctor-strange-multiverse-2022.jpg",
+    "ratings": {
+      "tmdb": 7.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 11298
+    },
+    "runtime": 126,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Sam Raimi"
+    ],
+    "cast": [
+      {
+        "name": "Benedict Cumberbatch",
+        "character": "Doctor Stephen Strange"
+      },
+      {
+        "name": "Xochitl Gomez",
+        "character": "America Chavez"
+      },
+      {
+        "name": "Elizabeth Olsen",
+        "character": "Wanda Maximoff / The Scarlet Witch"
+      },
+      {
+        "name": "Chiwetel Ejiofor",
+        "character": "Baron Mordo"
+      },
+      {
+        "name": "Benedict Wong",
+        "character": "Wong"
+      },
+      {
+        "name": "Rachel McAdams",
+        "character": "Dr. Christine Palmer"
+      }
+    ],
+    "imdbId": "tt9419884",
+    "tmdbUrl": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness",
+    "chronoOrder": 855,
+    "chronoGroup": "2024–2025",
+    "releaseOrder": 106
+  },
+  {
+    "key": "thor-love-thunder-2022",
+    "tmdbId": 616037,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Thor: Love and Thunder",
+      "fa": "ثور: عشق و تندر",
+      "original": "Thor: Love and Thunder"
+    },
+    "overview": {
+      "en": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor. Together they embark upon a harrowing cosmic adventure to uncover the mystery of the God Butcher’s vengeance and stop him before it’s too late.",
+      "fa": "پس از اینکه بازنشستگی او توسط گور قصاب خدایان، یک قاتل کهکشانی که به‌دنبال انقراض خدایان است، متوقف می‌شود؛ ثور اودینسون از پادشاه والکری، کورگ و دوست دختر سابقش جین فاستر، که اکنون میولنیر را به‌عنوان ثور توانا در اختیار دارد، کمک می‌گیرد. آنها با هم وارد یک ماجراجویی کیهانی وحشتناک می‌شوند تا راز انتقام قصاب خدایان را کشف کنند و قبل از اینکه دیر شود جلوی او را بگیرند."
+    },
+    "releaseDate": "2022-07-06",
+    "year": 2022,
+    "tagline": "The one is not the only.",
+    "poster": "assets/images/posters/thor-love-thunder-2022.jpg",
+    "backdrop": "assets/images/backdrops/thor-love-thunder-2022.jpg",
+    "ratings": {
+      "tmdb": 6.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 9283
+    },
+    "runtime": 119,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Comedy"
+    ],
+    "directors": [
+      "Taika Waititi"
+    ],
+    "cast": [
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Natalie Portman",
+        "character": "Jane Foster / The Mighty Thor"
+      },
+      {
+        "name": "Christian Bale",
+        "character": "Gorr"
+      },
+      {
+        "name": "Tessa Thompson",
+        "character": "King Valkyrie"
+      },
+      {
+        "name": "Taika Waititi",
+        "character": "Korg / Old Kronan God (voice)"
+      },
+      {
+        "name": "Russell Crowe",
+        "character": "Zeus"
+      }
+    ],
+    "imdbId": "tt10648342",
+    "tmdbUrl": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder",
+    "chronoOrder": 910,
+    "chronoGroup": "2025",
+    "releaseOrder": 108
+  },
+  {
+    "key": "werewolf-by-night-2022",
+    "tmdbId": 894205,
+    "type": "movie",
+    "format": "special",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Werewolf by Night",
+      "fa": "گرگینه در شب",
+      "original": "Werewolf by Night"
+    },
+    "overview": {
+      "en": "On a dark and somber night, a secret cabal of monster hunters emerge from the shadows and gather at the foreboding Bloodstone Temple following the death of their leader. In a strange and macabre memorial to the leader’s life, the attendees are thrust into a mysterious and deadly competition for a powerful relic—a hunt that will ultimately bring them face to face with a dangerous monster.",
+      "fa": "On a dark and somber night, a secret cabal of monster hunters emerge from the shadows and gather at the foreboding Bloodstone Temple following the death of their leader. In a strange and macabre memorial to the leader’s life, the attendees are thrust into a mysterious and deadly competition for a powerful relic—a hunt that will ultimately bring them face to face with a dangerous monster."
+    },
+    "releaseDate": "2022-09-25",
+    "year": 2022,
+    "tagline": "There's no escaping the night.",
+    "poster": "assets/images/posters/werewolf-by-night-2022.jpg",
+    "backdrop": "assets/images/backdrops/werewolf-by-night-2022.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1676
+    },
+    "runtime": 55,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
+    "directors": [
+      "Michael Giacchino"
+    ],
+    "cast": [
+      {
+        "name": "Gael García Bernal",
+        "character": "Jack Russell"
+      },
+      {
+        "name": "Laura Donnelly",
+        "character": "Elsa Bloodstone"
+      },
+      {
+        "name": "Harriet Sansom Harris",
+        "character": "Verussa Bloodstone"
+      },
+      {
+        "name": "Kirk R. Thatcher",
+        "character": "Jovan"
+      },
+      {
+        "name": "Eugenie Bondurant",
+        "character": "Azarel"
+      },
+      {
+        "name": "Leonardo Nam",
+        "character": "Liorn"
+      }
+    ],
+    "imdbId": "tt15318872",
+    "tmdbUrl": "https://www.themoviedb.org/movie/894205-werewolf-by-night",
+    "chronoOrder": 912,
+    "chronoGroup": "2025",
+    "releaseOrder": 111
+  },
+  {
+    "key": "black-panther-wakanda-forever-2022",
+    "tmdbId": 505642,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Black Panther: Wakanda Forever",
+      "fa": "پلنگ سیاه: واکاندا برای همیشه",
+      "original": "Black Panther: Wakanda Forever"
+    },
+    "overview": {
+      "en": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death. As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
+      "fa": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death. As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda."
+    },
+    "releaseDate": "2022-11-09",
+    "year": 2022,
+    "tagline": "Forever.",
+    "poster": "assets/images/posters/black-panther-wakanda-forever-2022.jpg",
+    "backdrop": "assets/images/backdrops/black-panther-wakanda-forever-2022.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 8068
+    },
+    "runtime": 162,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Ryan Coogler"
+    ],
+    "cast": [
+      {
+        "name": "Letitia Wright",
+        "character": "Shuri"
+      },
+      {
+        "name": "Tenoch Huerta Mejía",
+        "character": "Namor"
+      },
+      {
+        "name": "Lupita Nyong'o",
+        "character": "Nakia"
+      },
+      {
+        "name": "Danai Gurira",
+        "character": "Okoye"
+      },
+      {
+        "name": "Winston Duke",
+        "character": "M'Baku"
+      },
+      {
+        "name": "Angela Bassett",
+        "character": "Ramonda"
+      }
+    ],
+    "imdbId": "tt9114286",
+    "tmdbUrl": "https://www.themoviedb.org/movie/505642-black-panther-wakanda-forever",
+    "chronoOrder": 915,
+    "chronoGroup": "2025",
+    "releaseOrder": 112
+  },
+  {
+    "key": "gotg-holiday-special-2022",
+    "tmdbId": 774752,
+    "type": "movie",
+    "format": "special",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "The Guardians of the Galaxy Holiday Special",
+      "fa": "نگهبانان کهکشان ویژه تعطیلات",
+      "original": "The Guardians of the Galaxy Holiday Special"
+    },
+    "overview": {
+      "en": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
+      "fa": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present."
+    },
+    "releaseDate": "2022-11-18",
+    "year": 2022,
+    "tagline": "The perfect present is a galaxy away.",
+    "poster": "assets/images/posters/gotg-holiday-special-2022.jpg",
+    "backdrop": "assets/images/backdrops/gotg-holiday-special-2022.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2579
+    },
+    "runtime": 45,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Comedy",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "James Gunn"
+    ],
+    "cast": [
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Nebula"
+      },
+      {
+        "name": "Pom Klementieff",
+        "character": "Mantis"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Groot (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      }
+    ],
+    "imdbId": "tt13623136",
+    "tmdbUrl": "https://www.themoviedb.org/movie/774752-the-guardians-of-the-galaxy-holiday-special",
+    "chronoOrder": 913,
+    "chronoGroup": "2025",
+    "releaseOrder": 113
+  },
+  {
+    "key": "ant-man-quantumania-2023",
+    "tmdbId": 640146,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Ant-Man and the Wasp: Quantumania",
+      "fa": "مرد مورچه‌ای و زنبورک: شیدایی کوانتومی",
+      "original": "Ant-Man and the Wasp: Quantumania"
+    },
+    "overview": {
+      "en": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
+      "fa": "شرکای فوق العاده قهرمان اسکات لانگ و هوپ ون داین ، به همراه والدین هوپ، جانت ون دی و هنک پیم و دختر اسکات کاسی لنگ ، خود را در حال کاوش در قلمرو کوانتومی ، تعامل با موجودات جدید عجیب و غریب و سوار شدن به ماجراجویی می دانند که آنها را فراتر از حد آنچه ممکن است فکر می کند ، خواهد بود."
+    },
+    "releaseDate": "2023-02-15",
+    "year": 2023,
+    "tagline": "Witness the beginning of a new dynasty.",
+    "poster": "assets/images/posters/ant-man-quantumania-2023.jpg",
+    "backdrop": "assets/images/backdrops/ant-man-quantumania-2023.jpg",
+    "ratings": {
+      "tmdb": 6.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 6360
+    },
+    "runtime": 125,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Peyton Reed"
+    ],
+    "cast": [
+      {
+        "name": "Paul Rudd",
+        "character": "Scott Lang / Ant-Man"
+      },
+      {
+        "name": "Evangeline Lilly",
+        "character": "Hope Van Dyne / The Wasp"
+      },
+      {
+        "name": "Michael Douglas",
+        "character": "Dr. Hank Pym"
+      },
+      {
+        "name": "Michelle Pfeiffer",
+        "character": "Janet Van Dyne"
+      },
+      {
+        "name": "Jonathan Majors",
+        "character": "Kang the Conqueror"
+      },
+      {
+        "name": "Kathryn Newton",
+        "character": "Cassie Lang"
+      }
+    ],
+    "imdbId": "tt10954600",
+    "tmdbUrl": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania",
+    "chronoOrder": 1000,
+    "chronoGroup": "2026",
+    "releaseOrder": 115
+  },
+  {
+    "key": "guardians-galaxy-vol-3-2023",
+    "tmdbId": 447365,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Guardians of the Galaxy Vol. 3",
+      "fa": "نگهبانان کهکشان بخش ۳",
+      "original": "Guardians of the Galaxy Vol. 3"
+    },
+    "overview": {
+      "en": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
+      "fa": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them."
+    },
+    "releaseDate": "2023-05-03",
+    "year": 2023,
+    "tagline": "Once more with feeling.",
+    "poster": "assets/images/posters/guardians-galaxy-vol-3-2023.jpg",
+    "backdrop": "assets/images/backdrops/guardians-galaxy-vol-3-2023.jpg",
+    "ratings": {
+      "tmdb": 7.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 9270
+    },
+    "runtime": 150,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "James Gunn"
+    ],
+    "cast": [
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Gamora"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Nebula"
+      },
+      {
+        "name": "Pom Klementieff",
+        "character": "Mantis"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Groot (voice)"
+      }
+    ],
+    "imdbId": "tt6791350",
+    "tmdbUrl": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3",
+    "chronoOrder": 1030,
+    "chronoGroup": "2026",
+    "releaseOrder": 116
+  },
+  {
+    "key": "the-marvels-2023",
+    "tmdbId": 609681,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "The Marvels",
+      "fa": "مارول‌ها",
+      "original": "The Marvels"
+    },
+    "overview": {
+      "en": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
+      "fa": "کارول دانورز، با نام مستعار کاپیتان مارول، هویت خود را از کری خودکامه باز پس گرفته و از هوش برتر (Supreme Intelligence) انتقام گرفته است. اما عواقب ناخواسته باعث می‌شود که کارول مسئولیت یک جهان بی‌ثبات را به دوش بکشد. وقتی وظایفش او را به یک کرم‌چاله غیرعادی مربوط به یک انقلابی کری می‌فرستد، قدرت او با کامالا خان، طرفدار فوق‌العاده جرسی سیتی، با نام مستعار خانم مارول و خواهرزاده قطع رابطه کرده کارول و فضانورد کنونی سفینه فضایی S.A.B.E.R، کاپیتان مونیکا رمبو پیوند می‌خورد. این سه شخصیت دور از انتظار بایدمتحد شده و یاد بگیرند که با هم برای نجات جهان کار کنند."
+    },
+    "releaseDate": "2023-11-08",
+    "year": 2023,
+    "tagline": "Higher. Further. Faster. Together.",
+    "poster": "assets/images/posters/the-marvels-2023.jpg",
+    "backdrop": "assets/images/backdrops/the-marvels-2023.jpg",
+    "ratings": {
+      "tmdb": 5.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3830
+    },
+    "runtime": 105,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "Nia DaCosta"
+    ],
+    "cast": [
+      {
+        "name": "Brie Larson",
+        "character": "Carol Danvers / Captain Marvel"
+      },
+      {
+        "name": "Teyonah Parris",
+        "character": "Monica Rambeau"
+      },
+      {
+        "name": "Iman Vellani",
+        "character": "Kamala Khan / Ms. Marvel"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Zawe Ashton",
+        "character": "Dar-Benn"
+      },
+      {
+        "name": "Gary Lewis",
+        "character": "Emperor Dro'ge"
+      }
+    ],
+    "imdbId": "tt10676048",
+    "tmdbUrl": "https://www.themoviedb.org/movie/609681-the-marvels",
+    "chronoOrder": 1040,
+    "chronoGroup": "2026",
+    "releaseOrder": 119
+  },
+  {
+    "key": "madame-web-2024",
+    "tmdbId": 634492,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Madame Web",
+      "fa": "خانم وب",
+      "original": "Madame Web"
+    },
+    "overview": {
+      "en": "Forced to confront revelations about her past, paramedic Cassandra Webb forges a relationship with three young women destined for powerful futures...if they can all survive a deadly present.",
+      "fa": "کاساندرا وب یک پرستار جوان است که به طور اتفاقی متوجه قدرت ماورایی خود می شود و مجبور می شود با گذشته پنهانی اش روبرو شود. او باید از سه زن در برابر یک دشمن مرموز محافظت کند و..."
+    },
+    "releaseDate": "2024-02-14",
+    "year": 2024,
+    "tagline": "Her web connects them all.",
+    "poster": "assets/images/posters/madame-web-2024.jpg",
+    "backdrop": "assets/images/backdrops/madame-web-2024.jpg",
+    "ratings": {
+      "tmdb": 5.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2802
+    },
+    "runtime": 117,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "directors": [
+      "SJ Clarkson"
+    ],
+    "cast": [
+      {
+        "name": "Dakota Johnson",
+        "character": "Cassandra Webb"
+      },
+      {
+        "name": "Sydney Sweeney",
+        "character": "Julia Cornwall"
+      },
+      {
+        "name": "Isabela Merced",
+        "character": "Anya Corazón"
+      },
+      {
+        "name": "Celeste O'Connor",
+        "character": "Mattie Franklin"
+      },
+      {
+        "name": "Tahar Rahim",
+        "character": "Ezekiel Sims"
+      },
+      {
+        "name": "Mike Epps",
+        "character": "O'Neil"
+      }
+    ],
+    "imdbId": "tt11057302",
+    "tmdbUrl": "https://www.themoviedb.org/movie/634492-madame-web",
+    "chronoOrder": 3200,
+    "chronoGroup": "2003",
+    "releaseOrder": 121
+  },
+  {
+    "key": "deadpool-wolverine-2024",
+    "tmdbId": 533535,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": true,
+    "title": {
+      "en": "Deadpool & Wolverine",
+      "fa": "ددپول و وولورین",
+      "original": "Deadpool & Wolverine"
+    },
+    "overview": {
+      "en": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+      "fa": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
+    },
+    "releaseDate": "2024-07-24",
+    "year": 2024,
+    "tagline": "Come together.",
+    "poster": "assets/images/posters/deadpool-wolverine-2024.jpg",
+    "backdrop": "assets/images/backdrops/deadpool-wolverine-2024.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 10010
+    },
+    "runtime": 128,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Shawn Levy"
+    ],
+    "cast": [
+      {
+        "name": "Ryan Reynolds",
+        "character": "Wade Wilson / Deadpool / Nicepool"
+      },
+      {
+        "name": "Hugh Jackman",
+        "character": "Logan / Wolverine"
+      },
+      {
+        "name": "Emma Corrin",
+        "character": "Cassandra Nova"
+      },
+      {
+        "name": "Matthew Macfadyen",
+        "character": "Mr. Paradox"
+      },
+      {
+        "name": "Dafne Keen",
+        "character": "Laura / X-23"
+      },
+      {
+        "name": "Jon Favreau",
+        "character": "Happy Hogan"
+      }
+    ],
+    "imdbId": "tt6263850",
+    "tmdbUrl": "https://www.themoviedb.org/movie/533535-deadpool-wolverine",
+    "chronoOrder": 1060,
+    "chronoGroup": "2024 / 2026",
+    "releaseOrder": 123
+  },
+  {
+    "key": "venom-the-last-dance-2024",
+    "tmdbId": 912649,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Venom: The Last Dance",
+      "fa": "ونوم ۳ : آخرین رقص",
+      "original": "Venom: The Last Dance"
+    },
+    "overview": {
+      "en": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
+      "fa": "ادی براک پس از پشت سر گذاشتن ماجراجویی‌های پرزد و خورد با ونوم و همچنین باقی گذاشتن تکه‌ای از این موجود بیگانه، حال بازگشته تا با تهدیدی بسیار وحشتناک دست و پنجه نرم کند. تهدیدی که این بار ساکنین مرگبار سیاره ونوم را بر سرش خراب کرده است. تهدیدی بسیار خطرناک و غیرقابل تصور که به نظر می‌رسد پایان کار او و ونوم را رقم خواهد زد…"
+    },
+    "releaseDate": "2024-10-22",
+    "year": 2024,
+    "tagline": "'Til death do they part.",
+    "poster": "assets/images/posters/venom-the-last-dance-2024.jpg",
+    "backdrop": "assets/images/backdrops/venom-the-last-dance-2024.jpg",
+    "ratings": {
+      "tmdb": 6.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4745
+    },
+    "runtime": 109,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "directors": [
+      "Kelly Marcel"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hardy",
+        "character": "Eddie Brock / Venom"
+      },
+      {
+        "name": "Chiwetel Ejiofor",
+        "character": "Strickland"
+      },
+      {
+        "name": "Juno Temple",
+        "character": "Dr. Teddy Paine"
+      },
+      {
+        "name": "Rhys Ifans",
+        "character": "Martin"
+      },
+      {
+        "name": "Stephen Graham",
+        "character": "Detective Mulligan"
+      },
+      {
+        "name": "Peggy Lu",
+        "character": "Mrs. Chen"
+      }
+    ],
+    "imdbId": "tt16366836",
+    "tmdbUrl": "https://www.themoviedb.org/movie/912649-venom-the-last-dance",
+    "chronoOrder": 3205,
+    "chronoGroup": "2024",
+    "releaseOrder": 125
+  },
+  {
+    "key": "kraven-the-hunter-2024",
+    "tmdbId": 539972,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "Sony Spider-Man Universe",
+    "universe": "Sony's Spider-Man Universe",
+    "franchise": "Sony's Spider-Man Universe",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Kraven the Hunter",
+      "fa": "کریون شکارچی",
+      "original": "Kraven the Hunter"
+    },
+    "overview": {
+      "en": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
+      "fa": "رابطه پیچیده کریون کراوینوف با پدر بی‌رحمش نیکولای، او را در مسیر انتقام‌جویی با پیامدهای وحشیانه قرار می‌دهد و به او انگیزه می‌دهد تا نه تنها به بزرگترین بلکه به یکی از ترسناک‌ترین شکارچیان جهان تبدیل شود و…"
+    },
+    "releaseDate": "2024-12-11",
+    "year": 2024,
+    "tagline": "Villains aren't born. They're made.",
+    "poster": "assets/images/posters/kraven-the-hunter-2024.jpg",
+    "backdrop": "assets/images/backdrops/kraven-the-hunter-2024.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2638
+    },
+    "runtime": 127,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "directors": [
+      "J.C. Chandor"
+    ],
+    "cast": [
+      {
+        "name": "Aaron Taylor-Johnson",
+        "character": "Sergei Kravinoff / Kraven the Hunter"
+      },
+      {
+        "name": "Ariana DeBose",
+        "character": "Calypso Ezili"
+      },
+      {
+        "name": "Fred Hechinger",
+        "character": "Dmitri Kravinoff"
+      },
+      {
+        "name": "Alessandro Nivola",
+        "character": "Aleksei Sytsevich"
+      },
+      {
+        "name": "Christopher Abbott",
+        "character": "The Foreigner"
+      },
+      {
+        "name": "Russell Crowe",
+        "character": "Nikolai Kravinoff"
+      }
+    ],
+    "imdbId": "tt8790086",
+    "tmdbUrl": "https://www.themoviedb.org/movie/539972-kraven-the-hunter",
+    "chronoOrder": 3204,
+    "chronoGroup": "2024",
+    "releaseOrder": 126
+  },
+  {
+    "key": "captain-america-brave-new-world-2025",
+    "tmdbId": 822119,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Captain America: Brave New World",
+      "fa": "کاپیتان آمریکا : دنیای شگفت انگیز نو",
+      "original": "Captain America: Brave New World"
+    },
+    "overview": {
+      "en": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red.",
+      "fa": "یک قاتل سابق که به خاطر قتل خانواده‌اش به دروغ محکوم و به حال خود رها شده، برای انتقام از «شیاطین» نقابداری که شهرش را تصرف کرده‌اند، از هیچ تلاشی فروگذار نخواهد کرد."
+    },
+    "releaseDate": "2025-02-12",
+    "year": 2025,
+    "tagline": "The future favors the brave.",
+    "poster": "assets/images/posters/captain-america-brave-new-world-2025.jpg",
+    "backdrop": "assets/images/backdrops/captain-america-brave-new-world-2025.jpg",
+    "ratings": {
+      "tmdb": 5.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3723
+    },
+    "runtime": 119,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Julius Onah"
+    ],
+    "cast": [
+      {
+        "name": "Anthony Mackie",
+        "character": "Sam Wilson / Captain America"
+      },
+      {
+        "name": "Harrison Ford",
+        "character": "President Thaddeus Ross"
+      },
+      {
+        "name": "Danny Ramirez",
+        "character": "Joaquin Torres"
+      },
+      {
+        "name": "Shira Haas",
+        "character": "Ruth Bat-Seraph"
+      },
+      {
+        "name": "Tim Blake Nelson",
+        "character": "Samuel Sterns"
+      },
+      {
+        "name": "Carl Lumbly",
+        "character": "Isaiah Bradley"
+      }
+    ],
+    "imdbId": "tt14513804",
+    "tmdbUrl": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world",
+    "chronoOrder": 1070,
+    "chronoGroup": "2027",
+    "releaseOrder": 128
+  },
+  {
+    "key": "thunderbolts-2025",
+    "tmdbId": 986056,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Thunderbolts*",
+      "fa": "آذرخش ها",
+      "original": "Thunderbolts*"
+    },
+    "overview": {
+      "en": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "fa": "یلنا بلووا، قاتل افسرده، با گروهی از ناجورترین افراد دنیای سینمایی مارول که کمتر کسی انتظارش را دارد، متحد می‌شود."
+    },
+    "releaseDate": "2025-04-30",
+    "year": 2025,
+    "tagline": "Everyone deserves a second shot.",
+    "poster": "assets/images/posters/thunderbolts-2025.jpg",
+    "backdrop": "assets/images/backdrops/thunderbolts-2025.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4464
+    },
+    "runtime": 127,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "Jake Schreier"
+    ],
+    "cast": [
+      {
+        "name": "Florence Pugh",
+        "character": "Yelena Belova"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Bucky Barnes"
+      },
+      {
+        "name": "Julia Louis-Dreyfus",
+        "character": "Valentina Allegra de Fontaine"
+      },
+      {
+        "name": "Lewis Pullman",
+        "character": "Robert Reynolds"
+      },
+      {
+        "name": "David Harbour",
+        "character": "Alexei Shostakov"
+      },
+      {
+        "name": "Wyatt Russell",
+        "character": "John Walker"
+      }
+    ],
+    "imdbId": "tt20969586",
+    "tmdbUrl": "https://www.themoviedb.org/movie/986056-thunderbolts",
+    "chronoOrder": 1080,
+    "chronoGroup": "2027",
+    "releaseOrder": 130
+  },
+  {
+    "key": "fantastic-four-first-steps-2025",
+    "tmdbId": 617126,
+    "type": "movie",
+    "format": "movie",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 6,
+    "saga": "The Multiverse Saga",
+    "featured": true,
+    "title": {
+      "en": "The Fantastic Four: First Steps",
+      "fa": "چهار شگفت‌انگیز: گام‌های نخست",
+      "original": "The Fantastic Four: First Steps"
+    },
+    "overview": {
+      "en": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+      "fa": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
+    },
+    "releaseDate": "2025-07-23",
+    "year": 2025,
+    "tagline": "Welcome to the family.",
+    "poster": "assets/images/posters/fantastic-four-first-steps-2025.jpg",
+    "backdrop": "assets/images/backdrops/fantastic-four-first-steps-2025.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4312
+    },
+    "runtime": 115,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "Matt Shakman"
+    ],
+    "cast": [
+      {
+        "name": "Pedro Pascal",
+        "character": "Reed Richards / Mister Fantastic"
+      },
+      {
+        "name": "Vanessa Kirby",
+        "character": "Sue Storm / Invisible Woman"
+      },
+      {
+        "name": "Ebon Moss-Bachrach",
+        "character": "Ben Grimm / The Thing"
+      },
+      {
+        "name": "Joseph Quinn",
+        "character": "Johnny Storm / Human Torch"
+      },
+      {
+        "name": "Ralph Ineson",
+        "character": "Galactus"
+      },
+      {
+        "name": "Julia Garner",
+        "character": "Shalla-Bal / Silver Surfer"
+      }
+    ],
+    "imdbId": "tt10676052",
+    "tmdbUrl": "https://www.themoviedb.org/movie/617126",
+    "chronoOrder": 1100,
+    "chronoGroup": "1960s · Earth-828",
+    "releaseOrder": 132
+  }
+]

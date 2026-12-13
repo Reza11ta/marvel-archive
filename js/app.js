@@ -228,8 +228,8 @@ function syncControls() {
 function filteredRecords() {
   const tokens = normalizeText(state.query).split(' ').filter(Boolean);
   return state.records.filter((record) => {
-    if (state.type === 'movie' && record.type !== 'movie') return false;
-    if (state.type === 'tv' && record.type !== 'tv') return false;
+    if (state.type === 'movie' && (record.type !== 'movie' || record.animation)) return false;
+    if (state.type === 'tv' && (record.type !== 'tv' || record.animation)) return false;
     if (state.type === 'animation' && !record.animation) return false;
     if (state.universe !== 'all' && record.universe !== state.universe) return false;
     if (state.phase !== 'all' && String(record.phase) !== String(state.phase)) return false;

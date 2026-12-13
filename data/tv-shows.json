@@ -1,0 +1,2005 @@
+[
+  {
+    "key": "blade-the-series-2006",
+    "tmdbId": 4619,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "Other Marvel Adaptations",
+    "universe": "Blade",
+    "franchise": "Blade",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Blade: The Series",
+      "fa": "Blade: The Series",
+      "original": "Blade: The Series"
+    },
+    "overview": {
+      "en": "Blade is a half-man, half-vampire who employs his extraordinary powers in a crusade to save mankind from the demonic creatures who walk the night. Set in Detroit, Blade investigates the vampire house of Chthon. Along the way he forms an uneasy alliance with Krista Starr, a former military veteran who becomes entrenched in the world of vampires while investigating the murder of her twin brother.",
+      "fa": "Blade is a half-man, half-vampire who employs his extraordinary powers in a crusade to save mankind from the demonic creatures who walk the night. Set in Detroit, Blade investigates the vampire house of Chthon. Along the way he forms an uneasy alliance with Krista Starr, a former military veteran who becomes entrenched in the world of vampires while investigating the murder of her twin brother."
+    },
+    "releaseDate": "2006-06-28",
+    "year": 2006,
+    "tagline": "Death is only the beginning.",
+    "poster": "assets/images/posters/blade-the-series-2006.jpg",
+    "backdrop": "assets/images/backdrops/blade-the-series-2006.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 93
+    },
+    "runtime": null,
+    "episodeRuntime": 45,
+    "seasons": 1,
+    "episodes": 12,
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Drama",
+      "Mystery"
+    ],
+    "directors": [
+      "David S. Goyer"
+    ],
+    "cast": [
+      {
+        "name": "Sticky Fingaz",
+        "character": "Blade"
+      },
+      {
+        "name": "Jill Wagner",
+        "character": "Krista Starr"
+      },
+      {
+        "name": "Nelson Lee",
+        "character": "Shen"
+      },
+      {
+        "name": "Jessica Gower",
+        "character": "Chase"
+      },
+      {
+        "name": "Neil Jackson",
+        "character": "Marcus Van Sciver"
+      },
+      {
+        "name": "Larry Poindexter",
+        "character": ""
+      }
+    ],
+    "imdbId": "tt0823333",
+    "tmdbUrl": "https://www.themoviedb.org/tv/4619-blade-the-series",
+    "chronoOrder": null,
+    "chronoGroup": "2006",
+    "releaseOrder": 17
+  },
+  {
+    "key": "agents-of-shield-2013",
+    "tmdbId": 1403,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Agents of S.H.I.E.L.D.",
+      "fa": "ماموران ش.ی.ل.د",
+      "original": "Marvel's Agents of S.H.I.E.L.D."
+    },
+    "overview": {
+      "en": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary.",
+      "fa": "مامور فیل کولسن افرادی را از سراسر جهان برای حضور در گروهی ویژه بنام ش.ی.ل.د جمع اوری می‌کند . این گروه در مورد نیرو‌های ناشناس ، تاریک و فراطبیعی تحقیق می‌کند و همچنین از مردم عادی در برابر غیر عادی‌ها حفاظت می‌کند . گروه ماموران فیل کولسن شامل افرادی مانند مامور گرنت وارد بطور ویژه اموزش دیده در زمینه‌های جاسوسی و رزمی ، مامور ملیندا می خلبان متخصص و هنرمند رزمی ، مامور لیو فیتز یک مهندس به تمام معنا و در اخر مامور جِما سیمونز یک نابغه در زمینه های شیمی و زیست شناسی ، می‌باشند . در این گروه نابغه ها و بهترین‌ها یه همکار جدید نیز بنام اسکای هم حضور دارد که وظیفه‌ی هکری و مدیریت کامپیوتر ها را برعهده دارد."
+    },
+    "releaseDate": "2013-09-24",
+    "year": 2013,
+    "tagline": "Not all heroes are super.",
+    "poster": "assets/images/posters/agents-of-shield-2013.jpg",
+    "backdrop": "assets/images/backdrops/agents-of-shield-2013.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3982
+    },
+    "runtime": null,
+    "episodeRuntime": 43,
+    "seasons": 7,
+    "episodes": 136,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Joss Whedon",
+      "Jed Whedon",
+      "Maurissa Tancharoen"
+    ],
+    "cast": [
+      {
+        "name": "Clark Gregg",
+        "character": "Phil Coulson, Sarge"
+      },
+      {
+        "name": "Chloe Bennet",
+        "character": "Daisy 'Skye' Johnson / Quake"
+      },
+      {
+        "name": "Elizabeth Henstridge",
+        "character": "Jemma Simmons"
+      },
+      {
+        "name": "Ming-Na Wen",
+        "character": "Melinda May"
+      },
+      {
+        "name": "Iain De Caestecker",
+        "character": "Leo Fitz"
+      },
+      {
+        "name": "Henry Simmons",
+        "character": "Alphonso 'Mack' Mackenzie"
+      }
+    ],
+    "imdbId": "tt2364582",
+    "tmdbUrl": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d",
+    "chronoOrder": 450,
+    "chronoGroup": "2013–2020",
+    "releaseOrder": 47
+  },
+  {
+    "key": "agent-carter-2015",
+    "tmdbId": 61550,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Agent Carter",
+      "fa": "مأمور کارتر مارول",
+      "original": "Marvel's Agent Carter"
+    },
+    "overview": {
+      "en": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers.",
+      "fa": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
+    },
+    "releaseDate": "2015-01-06",
+    "year": 2015,
+    "tagline": "",
+    "poster": "assets/images/posters/agent-carter-2015.jpg",
+    "backdrop": "assets/images/backdrops/agent-carter-2015.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2103
+    },
+    "runtime": null,
+    "episodeRuntime": 43,
+    "seasons": 2,
+    "episodes": 18,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Stephen McFeely",
+      "Christopher Markus"
+    ],
+    "cast": [
+      {
+        "name": "Hayley Atwell",
+        "character": "Peggy Carter"
+      },
+      {
+        "name": "James D'Arcy",
+        "character": "Edwin Jarvis"
+      },
+      {
+        "name": "Enver Gjokaj",
+        "character": "Daniel Sousa"
+      },
+      {
+        "name": "Chad Michael Murray",
+        "character": "Jack Thompson"
+      },
+      {
+        "name": "Bridget Regan",
+        "character": "Dottie Underwood"
+      },
+      {
+        "name": "Wynn Everett",
+        "character": "Whitney Frost"
+      }
+    ],
+    "imdbId": "tt3475734",
+    "tmdbUrl": "https://www.themoviedb.org/tv/61550-marvel-s-agent-carter",
+    "chronoOrder": 110,
+    "chronoGroup": "1946–1947",
+    "releaseOrder": 54
+  },
+  {
+    "key": "daredevil-2015",
+    "tmdbId": 61889,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": true,
+    "title": {
+      "en": "Marvel's Daredevil",
+      "fa": "بی باک",
+      "original": "Marvel's Daredevil"
+    },
+    "overview": {
+      "en": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
+      "fa": "‫حادثه‌ای عجیب اتفاق می‌افتد، پسرکی جوان جان پیرمردی را در حادثه تصادف نجات می‌دهد اما نجات جانش بهایی گذاف به همراه دارت و آن نابینایی پسرک است. به کم استاد نابینایش توانست قابلیت‌های ادراکی خود را به حد بی‌نهایت برساند. و اینک مت مرداک در روز وکیل و در شب قهرمانی نقاب برچهره به دنبال عدالت است."
+    },
+    "releaseDate": "2015-04-10",
+    "year": 2015,
+    "tagline": "Do not fear the dark. Become it.",
+    "poster": "assets/images/posters/daredevil-2015.jpg",
+    "backdrop": "assets/images/backdrops/daredevil-2015.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 5564
+    },
+    "runtime": null,
+    "episodeRuntime": 54,
+    "seasons": 3,
+    "episodes": 39,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Drew Goddard"
+    ],
+    "cast": [
+      {
+        "name": "Charlie Cox",
+        "character": "Matt Murdock / Daredevil"
+      },
+      {
+        "name": "Deborah Ann Woll",
+        "character": "Karen Page"
+      },
+      {
+        "name": "Elden Henson",
+        "character": "Foggy Nelson"
+      },
+      {
+        "name": "Vincent D'Onofrio",
+        "character": "Wilson Fisk / Kingpin"
+      },
+      {
+        "name": "Royce Johnson",
+        "character": "Sgt. Brett Mahoney"
+      },
+      {
+        "name": "Geoffrey Cantor",
+        "character": "Mitchell Ellison"
+      }
+    ],
+    "imdbId": "tt3322312",
+    "tmdbUrl": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil",
+    "chronoOrder": 500,
+    "chronoGroup": "2015–2018",
+    "releaseOrder": 55
+  },
+  {
+    "key": "jessica-jones-2015",
+    "tmdbId": 38472,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Jessica Jones",
+      "fa": "جسیکا جونز",
+      "original": "Marvel's Jessica Jones"
+    },
+    "overview": {
+      "en": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City.",
+      "fa": "جسیکا جونز از بیماری اختلال روانی و استرس رنج می‌برد و این مسئله باعث می‌شود تا لباس ابرقهرمانی خود را کنار بگذارد و به جای آن تبدیل به یک کارآگاه خصوصی شود و..."
+    },
+    "releaseDate": "2015-11-20",
+    "year": 2015,
+    "tagline": "Your powers can't save you.",
+    "poster": "assets/images/posters/jessica-jones-2015.jpg",
+    "backdrop": "assets/images/backdrops/jessica-jones-2015.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2808
+    },
+    "runtime": null,
+    "episodeRuntime": 54,
+    "seasons": 3,
+    "episodes": 39,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "directors": [
+      "Melissa Rosenberg"
+    ],
+    "cast": [
+      {
+        "name": "Krysten Ritter",
+        "character": "Jessica Jones"
+      },
+      {
+        "name": "Rachael Taylor",
+        "character": "Patricia 'Trish' Walker"
+      },
+      {
+        "name": "Eka Darville",
+        "character": "Malcolm Ducasse"
+      },
+      {
+        "name": "Carrie-Anne Moss",
+        "character": "Jeryn 'Jeri' Hogarth"
+      },
+      {
+        "name": "David Tennant",
+        "character": "Kilgrave, Kilgrave (voice)"
+      },
+      {
+        "name": "J.R. Ramirez",
+        "character": "Oscar Arocho"
+      }
+    ],
+    "imdbId": "tt2357547",
+    "tmdbUrl": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones",
+    "chronoOrder": 502,
+    "chronoGroup": "2015–2018",
+    "releaseOrder": 60
+  },
+  {
+    "key": "luke-cage-2016",
+    "tmdbId": 62126,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Luke Cage",
+      "fa": "لوک کیج",
+      "original": "Marvel's Luke Cage"
+    },
+    "overview": {
+      "en": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire.",
+      "fa": "مردی که به اشتباه متهم شده و در یک آزمایش خرابکارانه به او قدرت و دوام فوق‌العاده‌ای داده شده، از زندان فرار می‌کند تا به یک ابرقهرمان استخدامی تبدیل شود."
+    },
+    "releaseDate": "2016-09-30",
+    "year": 2016,
+    "tagline": "Hero is your word, not mine.",
+    "poster": "assets/images/posters/luke-cage-2016.jpg",
+    "backdrop": "assets/images/backdrops/luke-cage-2016.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2159
+    },
+    "runtime": null,
+    "episodeRuntime": 52,
+    "seasons": 2,
+    "episodes": 26,
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crime"
+    ],
+    "directors": [
+      "Cheo Hodari Coker"
+    ],
+    "cast": [
+      {
+        "name": "Mike Colter",
+        "character": "Luke Cage"
+      },
+      {
+        "name": "Alfre Woodard",
+        "character": "Mariah Dillard"
+      },
+      {
+        "name": "Simone Missick",
+        "character": "Misty Knight"
+      },
+      {
+        "name": "Theo Rossi",
+        "character": "Hernan ‘Shades’ Alvarez"
+      },
+      {
+        "name": "Justin Swain",
+        "character": "Detective Mark Bailey"
+      },
+      {
+        "name": "Sean Ringgold",
+        "character": "Sugar"
+      }
+    ],
+    "imdbId": "tt3322314",
+    "tmdbUrl": "https://www.themoviedb.org/tv/62126-marvel-s-luke-cage",
+    "chronoOrder": 602,
+    "chronoGroup": "2016–2018",
+    "releaseOrder": 64
+  },
+  {
+    "key": "legion-2017",
+    "tmdbId": 67195,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "X-Men Television",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Legion",
+      "fa": "لژیون",
+      "original": "Legion"
+    },
+    "overview": {
+      "en": "David Haller, AKA Legion, is a troubled young man who may be more than human. Diagnosed as schizophrenic, David has been in and out of psychiatric hospitals for years. But after a strange encounter with a fellow patient, he’s confronted with the possibility that the voices he hears and the visions he sees might be real.",
+      "fa": "این سریال که بر اساس کمیک های مارول ساخته شده و بخشی از دنیای سینمایی مجموعه X-Men می باشد، بر روی شخصیت \"دیوید هالر\" تمرکز دارد که به عنوان یک بیمار اسکیزوفرنی تشخیص داده شده است که تظاهر می‌کند بیماری روانی دارد، اما واضح است که او چیزی فراتر از انسان است و در حال گسترش و نیرومند کردن قدرت تخیل اش می باشد..."
+    },
+    "releaseDate": "2017-02-08",
+    "year": 2017,
+    "tagline": "Open your third eye.",
+    "poster": "assets/images/posters/legion-2017.jpg",
+    "backdrop": "assets/images/backdrops/legion-2017.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1647
+    },
+    "runtime": null,
+    "episodeRuntime": 49,
+    "seasons": 3,
+    "episodes": 27,
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "directors": [
+      "Noah Hawley"
+    ],
+    "cast": [
+      {
+        "name": "Dan Stevens",
+        "character": "David Haller / Legion"
+      },
+      {
+        "name": "Rachel Keller",
+        "character": "Sydney ‘Syd’ Barrett"
+      },
+      {
+        "name": "Aubrey Plaza",
+        "character": "Lenny Busker"
+      },
+      {
+        "name": "Jeremie Harris",
+        "character": "Ptonomy Wallace"
+      },
+      {
+        "name": "Amber Midthunder",
+        "character": "Kerry Loudermilk"
+      },
+      {
+        "name": "Bill Irwin",
+        "character": "Cary Loudermilk"
+      }
+    ],
+    "imdbId": "tt5114356",
+    "tmdbUrl": "https://www.themoviedb.org/tv/67195-legion",
+    "chronoOrder": null,
+    "chronoGroup": "2017",
+    "releaseOrder": 66
+  },
+  {
+    "key": "iron-fist-2017",
+    "tmdbId": 62127,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Iron Fist",
+      "fa": "آیرون فیست",
+      "original": "Marvel's Iron Fist"
+    },
+    "overview": {
+      "en": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny.",
+      "fa": "دنی رند ۱۵ سال پس از آنکه گمان می‌رفت مرده است، دوباره ظاهر می‌شود. اکنون، با قدرت مشت آهنین، او به دنبال بازپس‌گیری گذشته و تحقق سرنوشت خود است."
+    },
+    "releaseDate": "2017-03-17",
+    "year": 2017,
+    "tagline": "",
+    "poster": "assets/images/posters/iron-fist-2017.jpg",
+    "backdrop": "assets/images/backdrops/iron-fist-2017.jpg",
+    "ratings": {
+      "tmdb": 6.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2815
+    },
+    "runtime": null,
+    "episodeRuntime": 55,
+    "seasons": 2,
+    "episodes": 23,
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Scott Buck"
+    ],
+    "cast": [
+      {
+        "name": "Finn Jones",
+        "character": "Danny Rand"
+      },
+      {
+        "name": "Jessica Henwick",
+        "character": "Colleen Wing"
+      },
+      {
+        "name": "Jessica Stroup",
+        "character": "Joy Meachum"
+      },
+      {
+        "name": "Tom Pelphrey",
+        "character": "Ward Meachum"
+      },
+      {
+        "name": "Sacha Dhawan",
+        "character": "Davos"
+      },
+      {
+        "name": "David Wenham",
+        "character": "Harold Meachum"
+      }
+    ],
+    "imdbId": "tt3322310",
+    "tmdbUrl": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist",
+    "chronoOrder": 604,
+    "chronoGroup": "2016–2018",
+    "releaseOrder": 68
+  },
+  {
+    "key": "the-defenders-2017",
+    "tmdbId": 62285,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's The Defenders",
+      "fa": "مدافعان",
+      "original": "Marvel's The Defenders"
+    },
+    "overview": {
+      "en": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces to take on common enemies as a sinister conspiracy threatens New York City.",
+      "fa": "دردویل، جسیکا جونز، لوک کیج و آیرون فیست با هم متحد می‌شوند تا در حالی که توطئه‌ای شوم شهر نیویورک را تهدید می‌کند، با دشمنان مشترک خود مقابله کنند."
+    },
+    "releaseDate": "2017-08-18",
+    "year": 2017,
+    "tagline": "The devil of Hell's Kitchen, the smart-ass detective, the hero of Harlem & the kid with the glowing fist.",
+    "poster": "assets/images/posters/the-defenders-2017.jpg",
+    "backdrop": "assets/images/backdrops/the-defenders-2017.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1790
+    },
+    "runtime": null,
+    "episodeRuntime": 51,
+    "seasons": 1,
+    "episodes": 8,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Crime"
+    ],
+    "directors": [
+      "Doug Petrie",
+      "Marco Ramirez"
+    ],
+    "cast": [
+      {
+        "name": "Charlie Cox",
+        "character": "Matt Murdock / Daredevil"
+      },
+      {
+        "name": "Krysten Ritter",
+        "character": "Jessica Jones"
+      },
+      {
+        "name": "Mike Colter",
+        "character": "Luke Cage"
+      },
+      {
+        "name": "Finn Jones",
+        "character": "Danny Rand / Iron Fist"
+      },
+      {
+        "name": "Élodie Yung",
+        "character": "Elektra Natchios"
+      },
+      {
+        "name": "Wai Ching Ho",
+        "character": "Madame Gao"
+      }
+    ],
+    "imdbId": "tt4230076",
+    "tmdbUrl": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders",
+    "chronoOrder": 606,
+    "chronoGroup": "2016",
+    "releaseOrder": 71
+  },
+  {
+    "key": "inhumans-2017",
+    "tmdbId": 68716,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Inhumans",
+      "fa": "ناانسان‌های مارول",
+      "original": "Marvel's Inhumans"
+    },
+    "overview": {
+      "en": "After the Royal Family of Inhumans is splintered by a military coup, they barely escape to Hawaii where their surprising interactions with the lush world and humanity around them may prove to not only save them, but Earth itself.",
+      "fa": "After the Royal Family of Inhumans is splintered by a military coup, they barely escape to Hawaii where their surprising interactions with the lush world and humanity around them may prove to not only save them, but Earth itself."
+    },
+    "releaseDate": "2017-09-29",
+    "year": 2017,
+    "tagline": "",
+    "poster": "assets/images/posters/inhumans-2017.jpg",
+    "backdrop": "assets/images/backdrops/inhumans-2017.jpg",
+    "ratings": {
+      "tmdb": 5.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 820
+    },
+    "runtime": null,
+    "episodeRuntime": 42,
+    "seasons": 1,
+    "episodes": 8,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Scott Buck"
+    ],
+    "cast": [
+      {
+        "name": "Anson Mount",
+        "character": "Blackagar Boltagon / Black Bolt"
+      },
+      {
+        "name": "Serinda Swan",
+        "character": "Medusalith Amaquelin / Medusa"
+      },
+      {
+        "name": "Iwan Rheon",
+        "character": "Maximus Boltagon"
+      },
+      {
+        "name": "Isabelle Cornish",
+        "character": "Crystalia Amaquelin / Crystal"
+      },
+      {
+        "name": "Ken Leung",
+        "character": "Karnak Mander-Azur / Karnak"
+      },
+      {
+        "name": "Eme Ikwuakor",
+        "character": "Gorgon Petragon / Gorgon"
+      }
+    ],
+    "imdbId": "tt4154858",
+    "tmdbUrl": "https://www.themoviedb.org/tv/68716-marvel-s-inhumans",
+    "chronoOrder": 640,
+    "chronoGroup": "2017",
+    "releaseOrder": 73
+  },
+  {
+    "key": "the-gifted-2017",
+    "tmdbId": 69629,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "X-Men Universe",
+    "universe": "X-Men Universe",
+    "franchise": "X-Men Television",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Gifted",
+      "fa": "بااستعداد",
+      "original": "The Gifted"
+    },
+    "overview": {
+      "en": "A suburban couple's ordinary lives are rocked by the sudden discovery that their children possess mutant powers. Forced to go on the run from a hostile government, the family joins up with an underground network of mutants and must fight to survive.",
+      "fa": "A suburban couple's ordinary lives are rocked by the sudden discovery that their children possess mutant powers. Forced to go on the run from a hostile government, the family joins up with an underground network of mutants and must fight to survive."
+    },
+    "releaseDate": "2017-10-02",
+    "year": 2017,
+    "tagline": "Pick a side. Take a stand.",
+    "poster": "assets/images/posters/the-gifted-2017.jpg",
+    "backdrop": "assets/images/backdrops/the-gifted-2017.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1631
+    },
+    "runtime": null,
+    "episodeRuntime": 45,
+    "seasons": 2,
+    "episodes": 29,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "directors": [
+      "Matt Nix"
+    ],
+    "cast": [
+      {
+        "name": "Stephen Moyer",
+        "character": "Reed Strucker"
+      },
+      {
+        "name": "Amy Acker",
+        "character": "Caitlin Strucker"
+      },
+      {
+        "name": "Natalie Alyn Lind",
+        "character": "Lauren Strucker"
+      },
+      {
+        "name": "Percy Hynes White",
+        "character": "Andy Strucker"
+      },
+      {
+        "name": "Sean Teale",
+        "character": "Marcos Diaz / Eclipse"
+      },
+      {
+        "name": "Blair Redford",
+        "character": "John Proudstar / Thunderbird"
+      }
+    ],
+    "imdbId": "tt4396630",
+    "tmdbUrl": "https://www.themoviedb.org/tv/69629-the-gifted",
+    "chronoOrder": null,
+    "chronoGroup": "2017",
+    "releaseOrder": 74
+  },
+  {
+    "key": "the-punisher-2017",
+    "tmdbId": 67178,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's The Punisher",
+      "fa": "مجازات گر",
+      "original": "Marvel's The Punisher"
+    },
+    "overview": {
+      "en": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "fa": "فرانک هنگام رانندگی در ایالت میشیگان، برای خرید نوشیدنی وارد رستورانی می‌شود که کنار جاده قرار دارد. اما از آنجایی که دوری کردن از دردسر، هرگز برای او آسان نبوده‌است. هنگامیکه یک دشمن خطرناک درصدد به دام انداختن فرانک و ریچل برمی‌آید، آنها تصمیم به فرار می‌گیرند. از سوی دیگر، مدنی سرزده به سراغ روسو می‌رود و…"
+    },
+    "releaseDate": "2017-11-17",
+    "year": 2017,
+    "tagline": "The truth must be taken.",
+    "poster": "assets/images/posters/the-punisher-2017.jpg",
+    "backdrop": "assets/images/backdrops/the-punisher-2017.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3485
+    },
+    "runtime": null,
+    "episodeRuntime": 54,
+    "seasons": 2,
+    "episodes": 26,
+    "genres": [
+      "Action & Adventure",
+      "Crime",
+      "Drama"
+    ],
+    "directors": [
+      "Steve Lightfoot"
+    ],
+    "cast": [
+      {
+        "name": "Jon Bernthal",
+        "character": "Frank Castle / Punisher"
+      },
+      {
+        "name": "Ben Barnes",
+        "character": "Billy Russo"
+      },
+      {
+        "name": "Amber Rose Revah",
+        "character": "Dinah Madani"
+      },
+      {
+        "name": "Jason R. Moore",
+        "character": "Curtis Hoyle"
+      },
+      {
+        "name": "Ebon Moss-Bachrach",
+        "character": "David Lieberman / Micro"
+      },
+      {
+        "name": "Daniel Webber",
+        "character": "Lewis Wilson"
+      }
+    ],
+    "imdbId": "tt5675620",
+    "tmdbUrl": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher",
+    "chronoOrder": 608,
+    "chronoGroup": "2016–2018",
+    "releaseOrder": 76
+  },
+  {
+    "key": "runaways-2017",
+    "tmdbId": 67466,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Runaways",
+      "fa": "فراری‌های مارول",
+      "original": "Marvel's Runaways"
+    },
+    "overview": {
+      "en": "Every teenager thinks their parents are evil. What if you found out they actually were? Six diverse teenagers who can barely stand each other must unite against a common foe – their parents.",
+      "fa": "Every teenager thinks their parents are evil. What if you found out they actually were? Six diverse teenagers who can barely stand each other must unite against a common foe – their parents."
+    },
+    "releaseDate": "2017-11-21",
+    "year": 2017,
+    "tagline": "Dark days ahead.",
+    "poster": "assets/images/posters/runaways-2017.jpg",
+    "backdrop": "assets/images/backdrops/runaways-2017.jpg",
+    "ratings": {
+      "tmdb": 7.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1020
+    },
+    "runtime": null,
+    "episodeRuntime": 51,
+    "seasons": 3,
+    "episodes": 33,
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Josh Schwartz",
+      "Stephanie Savage"
+    ],
+    "cast": [
+      {
+        "name": "Rhenzy Feliz",
+        "character": "Alex Wilder"
+      },
+      {
+        "name": "Lyrica Okano",
+        "character": "Nico Minoru"
+      },
+      {
+        "name": "Virginia Gardner",
+        "character": "Karolina Dean"
+      },
+      {
+        "name": "Ariela Barer",
+        "character": "Gert Yorkes"
+      },
+      {
+        "name": "Gregg Sulkin",
+        "character": "Chase Stein"
+      },
+      {
+        "name": "Allegra Acosta",
+        "character": "Molly Hernandez"
+      }
+    ],
+    "imdbId": "tt1236246",
+    "tmdbUrl": "https://www.themoviedb.org/tv/67466-marvel-s-runaways",
+    "chronoOrder": 650,
+    "chronoGroup": "2017–2018",
+    "releaseOrder": 77
+  },
+  {
+    "key": "cloak-and-dagger-2018",
+    "tmdbId": 66190,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "Marvel Television",
+    "franchise": "Marvel Television",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Cloak & Dagger",
+      "fa": "شنل و خنجر مارول",
+      "original": "Marvel's Cloak & Dagger"
+    },
+    "overview": {
+      "en": "Two teenagers from very different backgrounds awaken to newly acquired superpowers which mysteriously link them to one another.",
+      "fa": "Two teenagers from very different backgrounds awaken to newly acquired superpowers which mysteriously link them to one another."
+    },
+    "releaseDate": "2018-06-07",
+    "year": 2018,
+    "tagline": "",
+    "poster": "assets/images/posters/cloak-and-dagger-2018.jpg",
+    "backdrop": "assets/images/backdrops/cloak-and-dagger-2018.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 704
+    },
+    "runtime": null,
+    "episodeRuntime": 42,
+    "seasons": 2,
+    "episodes": 20,
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Joe Pokaski"
+    ],
+    "cast": [
+      {
+        "name": "Aubrey Joseph",
+        "character": "Tyrone Johnson / Cloak"
+      },
+      {
+        "name": "Olivia Holt",
+        "character": "Tandy Bowen / Dagger"
+      },
+      {
+        "name": "Gloria Reuben",
+        "character": "Adina Johnson"
+      },
+      {
+        "name": "Andrea Roth",
+        "character": "Melissa Bowen"
+      },
+      {
+        "name": "J.D. Evermore",
+        "character": "Detective Connors"
+      },
+      {
+        "name": "Emma Lahana",
+        "character": "Brigid O'Reilly / Mayhem"
+      }
+    ],
+    "imdbId": "tt5614844",
+    "tmdbUrl": "https://www.themoviedb.org/tv/66190-marvel-s-cloak-dagger",
+    "chronoOrder": 660,
+    "chronoGroup": "2018",
+    "releaseOrder": 81
+  },
+  {
+    "key": "wandavision-2021",
+    "tmdbId": 85271,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": true,
+    "title": {
+      "en": "WandaVision",
+      "fa": "وانداویژن",
+      "original": "WandaVision"
+    },
+    "overview": {
+      "en": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
+      "fa": "سریال سبک کامیک های کلاسیک را با مدرن ترکیب می کند که در آن واندا ماکسیمف و ویژن دو موجود فوق العاده قدرتمند که در ایده آل های خود زندگی می کنند ..."
+    },
+    "releaseDate": "2021-01-15",
+    "year": 2021,
+    "tagline": "Experience a new vision of reality.",
+    "poster": "assets/images/posters/wandavision-2021.jpg",
+    "backdrop": "assets/images/backdrops/wandavision-2021.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 13115
+    },
+    "runtime": null,
+    "episodeRuntime": 39,
+    "seasons": 1,
+    "episodes": 9,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Mystery",
+      "Drama"
+    ],
+    "directors": [
+      "Jac Schaeffer"
+    ],
+    "cast": [
+      {
+        "name": "Elizabeth Olsen",
+        "character": "Wanda Maximoff / Scarlet Witch"
+      },
+      {
+        "name": "Paul Bettany",
+        "character": "Vision / The Vision"
+      },
+      {
+        "name": "Kathryn Hahn",
+        "character": "Agnes / Agatha Harkness"
+      },
+      {
+        "name": "Teyonah Parris",
+        "character": "Monica Rambeau / Geraldine"
+      },
+      {
+        "name": "Randall Park",
+        "character": "Jimmy Woo"
+      },
+      {
+        "name": "Kat Dennings",
+        "character": "Darcy Lewis / The Escape Artist"
+      }
+    ],
+    "imdbId": "tt9140560",
+    "tmdbUrl": "https://www.themoviedb.org/tv/85271-wandavision",
+    "chronoOrder": 800,
+    "chronoGroup": "2023",
+    "releaseOrder": 91
+  },
+  {
+    "key": "falcon-winter-soldier-2021",
+    "tmdbId": 88396,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "The Falcon and the Winter Soldier",
+      "fa": "فالکون و سرباز زمستان",
+      "original": "The Falcon and the Winter Soldier"
+    },
+    "overview": {
+      "en": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
+      "fa": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience."
+    },
+    "releaseDate": "2021-03-19",
+    "year": 2021,
+    "tagline": "Honor the shield.",
+    "poster": "assets/images/posters/falcon-winter-soldier-2021.jpg",
+    "backdrop": "assets/images/backdrops/falcon-winter-soldier-2021.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 9127
+    },
+    "runtime": null,
+    "episodeRuntime": 54,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "directors": [
+      "Malcolm Spellman"
+    ],
+    "cast": [
+      {
+        "name": "Anthony Mackie",
+        "character": "Sam Wilson / Falcon"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      },
+      {
+        "name": "Wyatt Russell",
+        "character": "John Walker"
+      },
+      {
+        "name": "Erin Kellyman",
+        "character": "Karli Morgenthau"
+      },
+      {
+        "name": "Daniel Brühl",
+        "character": "Baron Zemo"
+      },
+      {
+        "name": "Emily VanCamp",
+        "character": "Sharon Carter"
+      }
+    ],
+    "imdbId": "tt9208876",
+    "tmdbUrl": "https://www.themoviedb.org/tv/88396-the-falcon-and-the-winter-soldier",
+    "chronoOrder": 805,
+    "chronoGroup": "2024",
+    "releaseOrder": 92
+  },
+  {
+    "key": "loki-2021",
+    "tmdbId": 84958,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Loki",
+      "fa": "لوکی",
+      "original": "Loki"
+    },
+    "overview": {
+      "en": "After stealing the Tesseract during the events of “Avengers: Endgame,” an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a “time variant” or help fix the timeline and stop a greater threat.",
+      "fa": "پس از دزدیده شدن مکعب کیهانی، لوکی به یک سازمان شرور و اسرارآمیز می پیوندد. او توسط یک دریچه تغییر زمان، دست به کارهای تبهکارانه و خطرناک می زند و..."
+    },
+    "releaseDate": "2021-06-09",
+    "year": 2021,
+    "tagline": "Loki's time has come.",
+    "poster": "assets/images/posters/loki-2021.jpg",
+    "backdrop": "assets/images/backdrops/loki-2021.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 12995
+    },
+    "runtime": null,
+    "episodeRuntime": 51,
+    "seasons": 2,
+    "episodes": 12,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Michael Waldron"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hiddleston",
+        "character": "Loki"
+      },
+      {
+        "name": "Sophia Di Martino",
+        "character": "The Variant"
+      },
+      {
+        "name": "Wunmi Mosaku",
+        "character": "Hunter B-15"
+      },
+      {
+        "name": "Owen Wilson",
+        "character": "Mobius"
+      },
+      {
+        "name": "Gugu Mbatha-Raw",
+        "character": "Judge Renslayer"
+      },
+      {
+        "name": "Tara Strong",
+        "character": "Miss Minutes (voice)"
+      }
+    ],
+    "imdbId": "tt9140554",
+    "tmdbUrl": "https://www.themoviedb.org/tv/84958-loki",
+    "chronoOrder": 790,
+    "chronoGroup": "TVA / Outside Time",
+    "releaseOrder": 94
+  },
+  {
+    "key": "hawkeye-2021",
+    "tmdbId": 88329,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Hawkeye",
+      "fa": "هاکای",
+      "original": "Hawkeye"
+    },
+    "overview": {
+      "en": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
+      "fa": "انتقامجوی سابق کلینت بارتون، مأموریت به ظاهر ساده‌ای دارد: برگشتن پیش خانواده‌اش برای کریسمس. امکان پذیر است؟ شایدبه کمک کیت بیشاپ، کماندار ۲۲ ساله‌ای که رویای قهرمان شدن دارد."
+    },
+    "releaseDate": "2021-11-24",
+    "year": 2021,
+    "tagline": "This holiday season, the best gifts come with a bow.",
+    "poster": "assets/images/posters/hawkeye-2021.jpg",
+    "backdrop": "assets/images/backdrops/hawkeye-2021.jpg",
+    "ratings": {
+      "tmdb": 7.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3958
+    },
+    "runtime": null,
+    "episodeRuntime": 46,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Jonathan Igla"
+    ],
+    "cast": [
+      {
+        "name": "Jeremy Renner",
+        "character": "Clint Barton / Hawkeye"
+      },
+      {
+        "name": "Hailee Steinfeld",
+        "character": "Kate Bishop"
+      },
+      {
+        "name": "Tony Dalton",
+        "character": "Jack Duquesne"
+      },
+      {
+        "name": "Alaqua Cox",
+        "character": "Maya Lopez"
+      },
+      {
+        "name": "Fra Fee",
+        "character": "Kazimierz 'Kazi' Kazimierczak"
+      },
+      {
+        "name": "Aleks Paunovic",
+        "character": "Ivan"
+      }
+    ],
+    "imdbId": "tt10160804",
+    "tmdbUrl": "https://www.themoviedb.org/tv/88329-hawkeye",
+    "chronoOrder": 840,
+    "chronoGroup": "2024",
+    "releaseOrder": 102
+  },
+  {
+    "key": "moon-knight-2022",
+    "tmdbId": 92749,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Moon Knight",
+      "fa": "شوالیه ماه",
+      "original": "Moon Knight"
+    },
+    "overview": {
+      "en": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt.",
+      "fa": "هنگامی که استیون گرانت، کارمند خوش‌اخلاق‌ مغازه کادو فروشی، گرفتار از حال رفتن‌ها و خاطرات یک زندگی دیگر می‌شود، متوجه می‌شود که دچار اختلال چند‌هویتی شده و یک بدن را با مارک اسپکتور مزدور به اشتراک می‌گذارد. هنگامی که دشمنان استیون/مارک به آن‌ها نزدیک می‌شوند، آن‌ها باید از پس هویت‌های پیچیده خود را بر بیایند و در عین حال در میان خدایان قدرتمند مصر در یک راز مرگبار پیش می‌روند."
+    },
+    "releaseDate": "2022-03-30",
+    "year": 2022,
+    "tagline": "Embrace the chaos.",
+    "poster": "assets/images/posters/moon-knight-2022.jpg",
+    "backdrop": "assets/images/backdrops/moon-knight-2022.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 3846
+    },
+    "runtime": null,
+    "episodeRuntime": 53,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Mystery",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Jeremy Slater"
+    ],
+    "cast": [
+      {
+        "name": "Oscar Isaac",
+        "character": "Marc Spector / Steven Grant / Moon Knight / Mr. Knight"
+      },
+      {
+        "name": "Ethan Hawke",
+        "character": "Arthur Harrow"
+      },
+      {
+        "name": "May Calamawy",
+        "character": "Layla El-Faouly"
+      },
+      {
+        "name": "Ann Akinjirin",
+        "character": "Bobbi"
+      },
+      {
+        "name": "David Ganly",
+        "character": "Billy"
+      },
+      {
+        "name": "Karim El Hakim",
+        "character": "Khonshu Performer"
+      }
+    ],
+    "imdbId": "tt10234724",
+    "tmdbUrl": "https://www.themoviedb.org/tv/92749-moon-knight",
+    "chronoOrder": 900,
+    "chronoGroup": "2025",
+    "releaseOrder": 104
+  },
+  {
+    "key": "ms-marvel-2022",
+    "tmdbId": 92782,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Ms. Marvel",
+      "fa": "خانم مارول",
+      "original": "Ms. Marvel"
+    },
+    "overview": {
+      "en": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?",
+      "fa": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?"
+    },
+    "releaseDate": "2022-06-08",
+    "year": 2022,
+    "tagline": "The future is in her hands.",
+    "poster": "assets/images/posters/ms-marvel-2022.jpg",
+    "backdrop": "assets/images/backdrops/ms-marvel-2022.jpg",
+    "ratings": {
+      "tmdb": 6.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1587
+    },
+    "runtime": null,
+    "episodeRuntime": 50,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Comedy"
+    ],
+    "directors": [
+      "Bisha K. Ali"
+    ],
+    "cast": [
+      {
+        "name": "Iman Vellani",
+        "character": "Kamala Khan"
+      },
+      {
+        "name": "Matt Lintz",
+        "character": "Bruno"
+      },
+      {
+        "name": "Yasmeen Fletcher",
+        "character": "Nakia"
+      },
+      {
+        "name": "Zenobia Shroff",
+        "character": "Muneeba"
+      },
+      {
+        "name": "Mohan Kapur",
+        "character": "Yusuf"
+      },
+      {
+        "name": "Saagar Shaikh",
+        "character": "Aamir"
+      }
+    ],
+    "imdbId": "tt10857164",
+    "tmdbUrl": "https://www.themoviedb.org/tv/92782-ms-marvel",
+    "chronoOrder": 905,
+    "chronoGroup": "2025",
+    "releaseOrder": 107
+  },
+  {
+    "key": "she-hulk-2022",
+    "tmdbId": 92783,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 4,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "She-Hulk: Attorney at Law",
+      "fa": "شی هالک‌ : وکیل دادگستری",
+      "original": "She-Hulk: Attorney at Law"
+    },
+    "overview": {
+      "en": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
+      "fa": "جنیفر والترز وکیل جوانی است که در میانه سی سالگی خود، ویژگی های ابر قهرمانی هالک شگفت انگیز را به دست می آورد و..."
+    },
+    "releaseDate": "2022-08-18",
+    "year": 2022,
+    "tagline": "You'll like her when she's angry.",
+    "poster": "assets/images/posters/she-hulk-2022.jpg",
+    "backdrop": "assets/images/backdrops/she-hulk-2022.jpg",
+    "ratings": {
+      "tmdb": 6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 2676
+    },
+    "runtime": null,
+    "episodeRuntime": 35,
+    "seasons": 1,
+    "episodes": 9,
+    "genres": [
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Jessica Gao"
+    ],
+    "cast": [
+      {
+        "name": "Tatiana Maslany",
+        "character": "Jennifer Walters / She-Hulk"
+      },
+      {
+        "name": "Ginger Gonzaga",
+        "character": "Nikki Ramos"
+      },
+      {
+        "name": "Jameela Jamil",
+        "character": "Mary MacPherran / Titania"
+      },
+      {
+        "name": "Renée Elise Goldsberry",
+        "character": "Mallory Book"
+      },
+      {
+        "name": "Josh Segarra",
+        "character": "Augustus 'Pug' Pugliese"
+      },
+      {
+        "name": "Maliah Arrayah",
+        "character": "On-Set She-Hulk Reference"
+      }
+    ],
+    "imdbId": "tt10857160",
+    "tmdbUrl": "https://www.themoviedb.org/tv/92783-she-hulk-attorney-at-law",
+    "chronoOrder": 920,
+    "chronoGroup": "2025",
+    "releaseOrder": 110
+  },
+  {
+    "key": "secret-invasion-2023",
+    "tmdbId": 114472,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Secret Invasion",
+      "fa": "تهاجم مخفی",
+      "original": "Secret Invasion"
+    },
+    "overview": {
+      "en": "Nick Fury and Talos discover a faction of shapeshifting Skrulls who have been infiltrating Earth for years.",
+      "fa": "شاهد بازگشت نیک فیوری هستیم که حالا وارد ماموریتی می‌شود که تصمیم ندارد در آن از کسی کمک بگیرد. درواقع نیک فیوری در تلاش است تا دوباره هویت خود را باز پس بگیرد و نژاد اسکرال به‌دنبال متوقف کردن او هستند."
+    },
+    "releaseDate": "2023-06-21",
+    "year": 2023,
+    "tagline": "Who do you trust?",
+    "poster": "assets/images/posters/secret-invasion-2023.jpg",
+    "backdrop": "assets/images/backdrops/secret-invasion-2023.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1528
+    },
+    "runtime": null,
+    "episodeRuntime": 42,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Kyle Bradstreet"
+    ],
+    "cast": [
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Ben Mendelsohn",
+        "character": "Talos"
+      },
+      {
+        "name": "Kingsley Ben-Adir",
+        "character": "Gravik"
+      },
+      {
+        "name": "Killian Scott",
+        "character": "Pagon"
+      },
+      {
+        "name": "Samuel Adewunmi",
+        "character": "Beto"
+      },
+      {
+        "name": "Dermot Mulroney",
+        "character": "President Ritson"
+      }
+    ],
+    "imdbId": "tt13157618",
+    "tmdbUrl": "https://www.themoviedb.org/tv/114472-secret-invasion",
+    "chronoOrder": 1010,
+    "chronoGroup": "2026",
+    "releaseOrder": 118
+  },
+  {
+    "key": "echo-2024",
+    "tmdbId": 122226,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Echo",
+      "fa": "اکو",
+      "original": "Echo"
+    },
+    "overview": {
+      "en": "Pursued by Wilson Fisk's criminal empire, Maya's journey brings her home and she must confront her own family and legacy.",
+      "fa": "تحت تعقیب امپراتوری جنایتکار ویلسون فیسک، سفر مایا او را به خانه می‌کشاند و او باید با خانواده و میراث خود روبرو شود."
+    },
+    "releaseDate": "2024-01-09",
+    "year": 2024,
+    "tagline": "No bad deed goes unpunished.",
+    "poster": "assets/images/posters/echo-2024.jpg",
+    "backdrop": "assets/images/backdrops/echo-2024.jpg",
+    "ratings": {
+      "tmdb": 6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 702
+    },
+    "runtime": null,
+    "episodeRuntime": 41,
+    "seasons": 1,
+    "episodes": 5,
+    "genres": [
+      "Action & Adventure",
+      "Crime",
+      "Drama"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Alaqua Cox",
+        "character": "Maya Lopez / Echo"
+      },
+      {
+        "name": "Chaske Spencer",
+        "character": "Henry 'Black Crow' Lopez"
+      },
+      {
+        "name": "Tantoo Cardinal",
+        "character": "Chula Battiest"
+      },
+      {
+        "name": "Devery Jacobs",
+        "character": "Bonnie"
+      },
+      {
+        "name": "Cody Lightning",
+        "character": "Biscuits"
+      },
+      {
+        "name": "Graham Greene",
+        "character": "Skully"
+      }
+    ],
+    "imdbId": "tt13966962",
+    "tmdbUrl": "https://www.themoviedb.org/tv/122226-echo",
+    "chronoOrder": 1050,
+    "chronoGroup": "2026",
+    "releaseOrder": 120
+  },
+  {
+    "key": "agatha-all-along-2024",
+    "tmdbId": 138501,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Agatha All Along",
+      "fa": "آگاتا تمام مدت",
+      "original": "Agatha All Along"
+    },
+    "overview": {
+      "en": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+      "fa": "آگاتا جادوگر شرور، به کمک تین از افسون واندا آزاد می شود و تصمیم می گیرد با کمک گروهی از زنان جادوگر، به جاده جادوگرها، تنها جایی که می تواند قدرت از دست رفته جادوگران را بازگرداند، برود..."
+    },
+    "releaseDate": "2024-09-18",
+    "year": 2024,
+    "tagline": "Revenge is a witch.",
+    "poster": "assets/images/posters/agatha-all-along-2024.jpg",
+    "backdrop": "assets/images/backdrops/agatha-all-along-2024.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1134
+    },
+    "runtime": null,
+    "episodeRuntime": 42,
+    "seasons": 1,
+    "episodes": 9,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Mystery"
+    ],
+    "directors": [
+      "Jac Schaeffer"
+    ],
+    "cast": [
+      {
+        "name": "Kathryn Hahn",
+        "character": "Agnes O'Connor / Agatha Harkness"
+      },
+      {
+        "name": "Joe Locke",
+        "character": "Teen"
+      },
+      {
+        "name": "Sasheer Zamata",
+        "character": "Jennifer Kale"
+      },
+      {
+        "name": "Ali Ahn",
+        "character": "Alice Wu-Gulliver"
+      },
+      {
+        "name": "Debra Jo Rupp",
+        "character": "Mrs. Hart"
+      },
+      {
+        "name": "Patti LuPone",
+        "character": "Lilia Calderu"
+      }
+    ],
+    "imdbId": "tt15571732",
+    "tmdbUrl": "https://www.themoviedb.org/tv/138501-agatha",
+    "chronoOrder": 1055,
+    "chronoGroup": "2026",
+    "releaseOrder": 124
+  },
+  {
+    "key": "daredevil-born-again-2025",
+    "tmdbId": 202555,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Daredevil: Born Again",
+      "fa": "دردویل:  دوباره متولد می شود",
+      "original": "Daredevil: Born Again"
+    },
+    "overview": {
+      "en": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+      "fa": "مت مرداک، یک وکیل نابینا با توانایی‌های فراانسانی، در حال مبارزه برای عدالت از طریق دفتر حقوقی شلوغش است، در حالی که ویلسون فیسک، رئیس سابق مافیا، به دنبال تلاش‌های سیاسی خود در نیویورک است. زمانی که هویت‌های گذشته هر دو نفر شروع به ظهور می‌کند، هر دو مرد خود را در یک مسیر برخورد اجتناب‌ناپذیر می‌یابند."
+    },
+    "releaseDate": "2025-03-04",
+    "year": 2025,
+    "tagline": "All hell breaks loose.",
+    "poster": "assets/images/posters/daredevil-born-again-2025.jpg",
+    "backdrop": "assets/images/backdrops/daredevil-born-again-2025.jpg",
+    "ratings": {
+      "tmdb": 8.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1206
+    },
+    "runtime": null,
+    "episodeRuntime": 47,
+    "seasons": 2,
+    "episodes": 17,
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crime"
+    ],
+    "directors": [
+      "Dario Scardapane",
+      "Chris Ord",
+      "Matt Corman"
+    ],
+    "cast": [
+      {
+        "name": "Charlie Cox",
+        "character": "Matt Murdock / Daredevil"
+      },
+      {
+        "name": "Vincent D'Onofrio",
+        "character": "Wilson Fisk"
+      },
+      {
+        "name": "Margarita Levieva",
+        "character": "Heather Glenn"
+      },
+      {
+        "name": "Michael Gandolfini",
+        "character": "Daniel Blake"
+      },
+      {
+        "name": "Nikki M. James",
+        "character": "Kirsten Mcduffie"
+      },
+      {
+        "name": "Arty Froushan",
+        "character": "Buck Cashman"
+      }
+    ],
+    "imdbId": "tt18923754",
+    "tmdbUrl": "https://www.themoviedb.org/tv/202555-daredevil-born-again",
+    "chronoOrder": 1090,
+    "chronoGroup": "2027",
+    "releaseOrder": 129
+  },
+  {
+    "key": "ironheart-2025",
+    "tmdbId": 114471,
+    "type": "tv",
+    "format": "series",
+    "animation": false,
+    "category": "MCU",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": 5,
+    "saga": "The Multiverse Saga",
+    "featured": false,
+    "title": {
+      "en": "Ironheart",
+      "fa": "قلب آهنین",
+      "original": "Ironheart"
+    },
+    "overview": {
+      "en": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
+      "fa": "ریری ویلیامز، نابغه‌ای جوان و سازنده‌ی زرهی پیشرفته، پس از بازگشت به شیکاگو درگیر نبردی مرموز میان علم و جادو می‌شود. حالا او باید با تهدیدی جادویی روبه‌رو شود که آینده‌اش را برای همیشه تغییر خواهد داد."
+    },
+    "releaseDate": "2025-06-24",
+    "year": 2025,
+    "tagline": "Every dream has a cost.",
+    "poster": "assets/images/posters/ironheart-2025.jpg",
+    "backdrop": "assets/images/backdrops/ironheart-2025.jpg",
+    "ratings": {
+      "tmdb": 5.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 538
+    },
+    "runtime": null,
+    "episodeRuntime": 50,
+    "seasons": 1,
+    "episodes": 6,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Crime",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Chinaka Hodge"
+    ],
+    "cast": [
+      {
+        "name": "Dominique Thorne",
+        "character": "Riri Williams"
+      },
+      {
+        "name": "Lyric Ross",
+        "character": "N.A.T.A.L.I.E."
+      },
+      {
+        "name": "Manny Montana",
+        "character": "Cousin John"
+      },
+      {
+        "name": "Matthew Elam",
+        "character": "Xavier"
+      },
+      {
+        "name": "Anji White",
+        "character": "Ronnie Williams"
+      },
+      {
+        "name": "Eric André",
+        "character": "Rampage"
+      }
+    ],
+    "imdbId": "tt13623126",
+    "tmdbUrl": "https://www.themoviedb.org/tv/114471-ironheart",
+    "chronoOrder": 1095,
+    "chronoGroup": "2027",
+    "releaseOrder": 131
+  }
+]

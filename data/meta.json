@@ -1,0 +1,339 @@
+{
+  "generatedAt": "2026-12-13T16:05:38.608Z",
+  "source": "TMDB",
+  "collectionMode": "TMDB website (network fallback)",
+  "attribution": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "total": 133,
+  "movies": 76,
+  "shows": 26,
+  "animations": 31,
+  "mcu": 66,
+  "phases": [
+    {
+      "phase": 1,
+      "saga": "The Infinity Saga",
+      "count": 6,
+      "keys": [
+        "iron-man-2008",
+        "incredible-hulk-2008",
+        "iron-man-2-2010",
+        "thor-2011",
+        "captain-america-first-avenger-2011",
+        "avengers-2012"
+      ]
+    },
+    {
+      "phase": 2,
+      "saga": "The Infinity Saga",
+      "count": 6,
+      "keys": [
+        "iron-man-3-2013",
+        "thor-dark-world-2013",
+        "captain-america-winter-soldier-2014",
+        "guardians-galaxy-2014",
+        "avengers-age-of-ultron-2015",
+        "ant-man-2015"
+      ]
+    },
+    {
+      "phase": 3,
+      "saga": "The Infinity Saga",
+      "count": 11,
+      "keys": [
+        "captain-america-civil-war-2016",
+        "doctor-strange-2016",
+        "guardians-galaxy-vol-2-2017",
+        "spider-man-homecoming-2017",
+        "thor-ragnarok-2017",
+        "black-panther-2018",
+        "avengers-infinity-war-2018",
+        "ant-man-and-the-wasp-2018",
+        "captain-marvel-2019",
+        "avengers-endgame-2019",
+        "spider-man-far-from-home-2019"
+      ]
+    },
+    {
+      "phase": 4,
+      "saga": "The Multiverse Saga",
+      "count": 16,
+      "keys": [
+        "wandavision-2021",
+        "falcon-winter-soldier-2021",
+        "loki-2021",
+        "black-widow-2021",
+        "shang-chi-2021",
+        "eternals-2021",
+        "hawkeye-2021",
+        "spider-man-no-way-home-2021",
+        "moon-knight-2022",
+        "doctor-strange-multiverse-2022",
+        "ms-marvel-2022",
+        "thor-love-thunder-2022",
+        "she-hulk-2022",
+        "werewolf-by-night-2022",
+        "black-panther-wakanda-forever-2022",
+        "gotg-holiday-special-2022"
+      ]
+    },
+    {
+      "phase": 5,
+      "saga": "The Multiverse Saga",
+      "count": 11,
+      "keys": [
+        "ant-man-quantumania-2023",
+        "guardians-galaxy-vol-3-2023",
+        "secret-invasion-2023",
+        "the-marvels-2023",
+        "echo-2024",
+        "deadpool-wolverine-2024",
+        "agatha-all-along-2024",
+        "captain-america-brave-new-world-2025",
+        "daredevil-born-again-2025",
+        "thunderbolts-2025",
+        "ironheart-2025"
+      ]
+    },
+    {
+      "phase": 6,
+      "saga": "The Multiverse Saga",
+      "count": 1,
+      "keys": [
+        "fantastic-four-first-steps-2025"
+      ]
+    }
+  ],
+  "universes": [
+    {
+      "id": "MCU",
+      "count": 55,
+      "keys": [
+        "iron-man-2008",
+        "incredible-hulk-2008",
+        "iron-man-2-2010",
+        "thor-2011",
+        "captain-america-first-avenger-2011",
+        "avengers-2012",
+        "iron-man-3-2013",
+        "thor-dark-world-2013",
+        "captain-america-winter-soldier-2014",
+        "guardians-galaxy-2014",
+        "avengers-age-of-ultron-2015",
+        "ant-man-2015",
+        "captain-america-civil-war-2016",
+        "doctor-strange-2016",
+        "guardians-galaxy-vol-2-2017",
+        "spider-man-homecoming-2017",
+        "thor-ragnarok-2017",
+        "black-panther-2018",
+        "avengers-infinity-war-2018",
+        "ant-man-and-the-wasp-2018",
+        "captain-marvel-2019",
+        "avengers-endgame-2019",
+        "spider-man-far-from-home-2019",
+        "wandavision-2021",
+        "falcon-winter-soldier-2021",
+        "loki-2021",
+        "black-widow-2021",
+        "what-if-2021",
+        "shang-chi-2021",
+        "eternals-2021",
+        "hawkeye-2021",
+        "spider-man-no-way-home-2021",
+        "moon-knight-2022",
+        "doctor-strange-multiverse-2022",
+        "ms-marvel-2022",
+        "thor-love-thunder-2022",
+        "i-am-groot-2022",
+        "she-hulk-2022",
+        "werewolf-by-night-2022",
+        "black-panther-wakanda-forever-2022",
+        "gotg-holiday-special-2022",
+        "ant-man-quantumania-2023",
+        "guardians-galaxy-vol-3-2023",
+        "secret-invasion-2023",
+        "the-marvels-2023",
+        "echo-2024",
+        "deadpool-wolverine-2024",
+        "agatha-all-along-2024",
+        "friendly-neighborhood-spider-man-2025",
+        "captain-america-brave-new-world-2025",
+        "daredevil-born-again-2025",
+        "thunderbolts-2025",
+        "ironheart-2025",
+        "fantastic-four-first-steps-2025",
+        "marvel-zombies-2025"
+      ]
+    },
+    {
+      "id": "Marvel Animation",
+      "count": 22,
+      "keys": [
+        "spider-man-new-animated-series-2003",
+        "ultimate-avengers-2006",
+        "ultimate-avengers-2-2006",
+        "doctor-strange-sorcerer-supreme-2007",
+        "spectacular-spider-man-2008",
+        "next-avengers-2008",
+        "hulk-vs-2009",
+        "iron-man-armored-adventures-2009",
+        "planet-hulk-2010",
+        "avengers-earths-mightiest-heroes-2010",
+        "thor-tales-of-asgard-2011",
+        "ultimate-spider-man-2012",
+        "avengers-assemble-2013",
+        "hulk-agents-of-smash-2013",
+        "big-hero-6-2014",
+        "guardians-galaxy-animated-2015",
+        "marvels-spider-man-2017",
+        "marvel-rising-secret-warriors-2018",
+        "modok-2021",
+        "spidey-amazing-friends-2021",
+        "hit-monkey-2021",
+        "moon-girl-devil-dinosaur-2023"
+      ]
+    },
+    {
+      "id": "X-Men Universe",
+      "count": 18,
+      "keys": [
+        "x-men-2000",
+        "x-men-evolution-2000",
+        "x2-2003",
+        "x-men-last-stand-2006",
+        "wolverine-and-the-x-men-2009",
+        "x-men-origins-wolverine-2009",
+        "x-men-first-class-2011",
+        "the-wolverine-2013",
+        "x-men-days-of-future-past-2014",
+        "deadpool-2016",
+        "x-men-apocalypse-2016",
+        "legion-2017",
+        "logan-2017",
+        "the-gifted-2017",
+        "deadpool-2-2018",
+        "dark-phoenix-2019",
+        "new-mutants-2020",
+        "x-men-97-2024"
+      ]
+    },
+    {
+      "id": "Marvel Television",
+      "count": 11,
+      "keys": [
+        "agents-of-shield-2013",
+        "agent-carter-2015",
+        "daredevil-2015",
+        "jessica-jones-2015",
+        "luke-cage-2016",
+        "iron-fist-2017",
+        "the-defenders-2017",
+        "inhumans-2017",
+        "the-punisher-2017",
+        "runaways-2017",
+        "cloak-and-dagger-2018"
+      ]
+    },
+    {
+      "id": "Sony's Spider-Man Universe",
+      "count": 6,
+      "keys": [
+        "venom-2018",
+        "venom-let-there-be-carnage-2021",
+        "morbius-2022",
+        "madame-web-2024",
+        "venom-the-last-dance-2024",
+        "kraven-the-hunter-2024"
+      ]
+    },
+    {
+      "id": "Blade",
+      "count": 4,
+      "keys": [
+        "blade-1998",
+        "blade-2-2002",
+        "blade-trinity-2004",
+        "blade-the-series-2006"
+      ]
+    },
+    {
+      "id": "Marvel Knights",
+      "count": 4,
+      "keys": [
+        "daredevil-2003",
+        "the-punisher-2004",
+        "elektra-2005",
+        "punisher-war-zone-2008"
+      ]
+    },
+    {
+      "id": "Fantastic Four",
+      "count": 3,
+      "keys": [
+        "fantastic-four-2005",
+        "fantastic-four-silver-surfer-2007",
+        "fantastic-four-2015"
+      ]
+    },
+    {
+      "id": "Other Marvel Adaptations",
+      "count": 3,
+      "keys": [
+        "hulk-2003",
+        "ghost-rider-2007",
+        "ghost-rider-spirit-of-vengeance-2011"
+      ]
+    },
+    {
+      "id": "Raimi Spider-Man Trilogy",
+      "count": 3,
+      "keys": [
+        "spider-man-2002",
+        "spider-man-2-2004",
+        "spider-man-3-2007"
+      ]
+    },
+    {
+      "id": "Spider-Verse",
+      "count": 2,
+      "keys": [
+        "spider-man-into-the-spider-verse-2018",
+        "spider-man-across-the-spider-verse-2023"
+      ]
+    },
+    {
+      "id": "The Amazing Spider-Man",
+      "count": 2,
+      "keys": [
+        "amazing-spider-man-2012",
+        "amazing-spider-man-2-2014"
+      ]
+    }
+  ],
+  "years": {
+    "min": 1998,
+    "max": 2025
+  },
+  "featured": [
+    "daredevil-2015",
+    "logan-2017",
+    "avengers-infinity-war-2018",
+    "spider-man-into-the-spider-verse-2018",
+    "avengers-endgame-2019",
+    "wandavision-2021",
+    "spider-man-no-way-home-2021",
+    "x-men-97-2024",
+    "deadpool-wolverine-2024",
+    "fantastic-four-first-steps-2025"
+  ],
+  "missing": {
+    "poster": 0,
+    "backdrop": 0,
+    "persianTitle": 19,
+    "persianOverview": 41,
+    "imdb": 133
+  },
+  "requests": 0,
+  "cacheHits": 4,
+  "imdbRatingsAvailable": false
+}

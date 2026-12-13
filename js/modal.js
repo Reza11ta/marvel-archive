@@ -12,6 +12,8 @@ import {
   universeLabel,
   phaseLabel,
   genreLabel,
+  franchiseLabel,
+  chronoLabel,
 } from './i18n.js';
 import { escapeHtml } from './render.js';
 
@@ -82,7 +84,7 @@ function populate(record) {
   }
 
   if (record.posterPath) {
-    posterWrap.innerHTML = `<img class="modal-poster" src="${escapeHtml(record.posterPath)}" alt="" width="500" height="750" loading="eager" decoding="async">`;
+    posterWrap.innerHTML = `<img id="modal-poster" class="modal-poster" src="${escapeHtml(record.posterPath)}" alt="" width="500" height="750" loading="eager" decoding="async">`;
   } else {
     posterWrap.innerHTML = `<div class="modal-missing">${escapeHtml(title)}</div>`;
   }
@@ -130,9 +132,9 @@ function populate(record) {
     facts.push(fact(t('modal.episodes'), record.episodes ? formatNumber(record.episodes) : '—'));
     if (record.episodeRuntime) facts.push(fact(t('modal.episodeRuntime'), formatRuntime(record.episodeRuntime)));
   }
-  if (record.chronoGroup) facts.push(fact(t('modal.timeline'), record.chronoGroup));
+  if (record.chronoGroup) facts.push(fact(t('modal.timeline'), chronoLabel(record.chronoGroup)));
   facts.push(fact(t('modal.universe'), universe));
-  if (record.franchise && record.franchise !== record.universe && record.franchise !== 'Marvel Cinematic Universe') facts.push(fact(t('modal.franchise'), record.franchise));
+  if (record.franchise && record.franchise !== record.universe && record.franchise !== 'Marvel Cinematic Universe') facts.push(fact(t('modal.franchise'), franchiseLabel(record.franchise)));
   if (record.phase) facts.push(fact(t('modal.phase'), phaseLabel(record.phase)));
   fields.facts.innerHTML = facts.join('');
 
@@ -172,4 +174,6 @@ export function refreshModal(byKey) {
   const record = byKey?.get(dialog.dataset.key);
   if (record) populate(record);
 }
+
+
 

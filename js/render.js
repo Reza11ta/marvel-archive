@@ -37,7 +37,7 @@ export function cardMarkup(record, { index = 0, wide = false } = {}) {
   const year = formatYear(record.year);
   const type = recordTypeLabel(record);
   const universe = universeLabel(record.universe);
-  const wideClass = wide || WIDE_FEATURED.has(record.key) ? ' card--wide' : '';
+  const wideClass = wide ? ' card--wide' : '';
   const delay = Math.min(280, index * 12);
   const poster = record.posterPath
     ? `<img src="${escapeHtml(record.posterPath)}" alt="" width="500" height="750" loading="lazy" decoding="async">`
@@ -68,7 +68,7 @@ export function renderGrid(container, records) {
     container.innerHTML = '';
     return;
   }
-  container.innerHTML = records.map((record, index) => cardMarkup(record, { index })).join('');
+  container.innerHTML = records.map((record, index) => cardMarkup(record, { index, wide: WIDE_FEATURED.has(record.key) })).join('');
 }
 
 function pickPosters(records, count = 4) {
@@ -97,10 +97,11 @@ export function renderPhases(container, collections, records) {
       const items = (phase.keys || []).map((key) => byKey.get(key)).filter(Boolean);
       const percent = Math.round(((phase.count || 0) / maxCount) * 100);
       const saga = phase.phase <= 3 ? t('phases.infinity') : t('phases.multiverse');
-      return `<button type="button" class="phase-card" data-phase="${phase.phase}" aria-label="${escapeHtml(`${phaseLabel(phase.phase)} — ${phase.count} ${t('phases.titles', { count: '' }).trim()}`)}">
+      const countLabel = phase.count === 1 ? t('phases.titleOne') : t('phases.titles', { count: formatNumber(phase.count || 0) });
+      return `<button type="button" class="phase-card" data-phase="${phase.phase}" aria-label="${escapeHtml(`${phaseLabel(phase.phase)} — ${countLabel}`)}">
         <span class="phase-top">
           <span class="phase-number">${escapeHtml(String(phase.phase).padStart(2, '0'))}</span>
-          <span class="phase-count">${escapeHtml(t('phases.titles', { count: formatNumber(phase.count || 0) }))}</span>
+          <span class="phase-count">${escapeHtml(countLabel)}</span>
         </span>
         <span class="phase-name">${escapeHtml(t('phases.cardName', { n: formatNumber(phase.phase) }))}</span>
         <span class="phase-saga">${escapeHtml(saga)}</span>

@@ -46,8 +46,8 @@ for (const record of records) {
 
 const stats = {
   records: records.length,
-  movies: records.filter((r) => r.type === 'movie').length,
-  shows: records.filter((r) => r.type === 'tv').length,
+  movies: records.filter((r) => r.type === 'movie' && !r.animation).length,
+  shows: records.filter((r) => r.type === 'tv' && !r.animation).length,
   animation: records.filter((r) => r.animation).length,
   mcu: records.filter((r) => r.mcu).length,
   phases: records.filter((r) => r.phase).length,

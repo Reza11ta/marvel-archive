@@ -1,0 +1,2424 @@
+[
+  {
+    "key": "x-men-evolution-2000",
+    "tmdbId": 668,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "X-Men Universe",
+    "franchise": "X-Men Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "X-Men: Evolution",
+      "fa": "X-Men: Evolution",
+      "original": "X-Men: Evolution"
+    },
+    "overview": {
+      "en": "Teenagers Cyclops, Jean Grey, Rogue, Nightcrawler, Shadowcat, and Spike fight for a world that fears and hates them.",
+      "fa": "Teenagers Cyclops, Jean Grey, Rogue, Nightcrawler, Shadowcat, and Spike fight for a world that fears and hates them."
+    },
+    "releaseDate": "2000-11-04",
+    "year": 2000,
+    "tagline": "",
+    "poster": "assets/images/posters/x-men-evolution-2000.jpg",
+    "backdrop": "assets/images/backdrops/x-men-evolution-2000.jpg",
+    "ratings": {
+      "tmdb": 8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 558
+    },
+    "runtime": null,
+    "episodeRuntime": 20,
+    "seasons": 4,
+    "episodes": 52,
+    "genres": [
+      "Kids",
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "directors": [
+      "Robert N. Skir",
+      "Marty Isenberg",
+      "David Wise"
+    ],
+    "cast": [
+      {
+        "name": "Kirby Morrow",
+        "character": "Cyclops (voice)"
+      },
+      {
+        "name": "Venus Terzo",
+        "character": "Jean Grey (voice)"
+      },
+      {
+        "name": "David Kaye",
+        "character": "Professor X (voice)"
+      },
+      {
+        "name": "Brad Swaile",
+        "character": "Nightcrawler (voice)"
+      },
+      {
+        "name": "Maggie O'Hara",
+        "character": "Shadowcat (voice)"
+      },
+      {
+        "name": "Meghan Black",
+        "character": "Rogue (voice)"
+      }
+    ],
+    "imdbId": "tt0247827",
+    "tmdbUrl": "https://www.themoviedb.org/tv/668-x-men-evolution",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 3
+  },
+  {
+    "key": "spider-man-new-animated-series-2003",
+    "tmdbId": 1664,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Spider-Man Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spider-Man: The New Animated Series",
+      "fa": "Spider-Man: The New Animated Series",
+      "original": "Spider-Man: The New Animated Series"
+    },
+    "overview": {
+      "en": "Bitten by an irradiated spider, teenager Peter Parker gains arachnid-like powers that make him both a hero to those in need and a vigilante wanted by the police.",
+      "fa": "Bitten by an irradiated spider, teenager Peter Parker gains arachnid-like powers that make him both a hero to those in need and a vigilante wanted by the police."
+    },
+    "releaseDate": "2003-07-11",
+    "year": 2003,
+    "tagline": "Get ready to go vertical.",
+    "poster": "assets/images/posters/spider-man-new-animated-series-2003.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-new-animated-series-2003.jpg",
+    "ratings": {
+      "tmdb": 7.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 400
+    },
+    "runtime": null,
+    "episodeRuntime": null,
+    "seasons": 1,
+    "episodes": 13,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Family"
+    ],
+    "directors": [
+      "Marsha Griffin",
+      "Morgan Gendel",
+      "Brian Michael Bendis"
+    ],
+    "cast": [
+      {
+        "name": "Neil Patrick Harris",
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "name": "Lisa Loeb",
+        "character": "Mary Jane Watson (voice)"
+      },
+      {
+        "name": "Ian Ziering",
+        "character": "Harry Osborn (voice)"
+      },
+      {
+        "name": "SuChin Pak",
+        "character": "Alison Tomita (voice)"
+      },
+      {
+        "name": "Angelle Brooks",
+        "character": "Indira 'Indy' Daimonji (voice)"
+      },
+      {
+        "name": "Ed Asner",
+        "character": "Officer Barr (voice)"
+      }
+    ],
+    "imdbId": "tt0290983",
+    "tmdbUrl": "https://www.themoviedb.org/tv/1664-spider-man-the-new-animated-series",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 9
+  },
+  {
+    "key": "ultimate-avengers-2006",
+    "tmdbId": 14609,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Ultimate Avengers: The Movie",
+      "fa": "Ultimate Avengers: The Movie",
+      "original": "Ultimate Avengers: The Movie"
+    },
+    "overview": {
+      "en": "When a nuclear missile was fired at Washington in 1945, Captain America managed to detonate it in the upper atmosphere. But then he fell miles into the icy depths of the North Atlantic, where he remained lost for over sixty years. But now, with the world facing the very same evil, Captain America must rise again as our last hope for survival.",
+      "fa": "When a nuclear missile was fired at Washington in 1945, Captain America managed to detonate it in the upper atmosphere. But then he fell miles into the icy depths of the North Atlantic, where he remained lost for over sixty years. But now, with the world facing the very same evil, Captain America must rise again as our last hope for survival."
+    },
+    "releaseDate": "2006-02-21",
+    "year": 2006,
+    "tagline": "Saving the world, one enemy at a time.",
+    "poster": "assets/images/posters/ultimate-avengers-2006.jpg",
+    "backdrop": "assets/images/backdrops/ultimate-avengers-2006.jpg",
+    "ratings": {
+      "tmdb": 6.9,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 420
+    },
+    "runtime": 72,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Animation",
+      "Family",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Curt Geda",
+      "Steven E. Gordon",
+      "Bob Richardson"
+    ],
+    "cast": [
+      {
+        "name": "Justin Gross",
+        "character": "Steve Rogers / Captain America (voice)"
+      },
+      {
+        "name": "Grey DeLisle",
+        "character": "Janet Pym / The Wasp (voice)"
+      },
+      {
+        "name": "Nolan North",
+        "character": "Hank Pym / Giant Man (voice)"
+      },
+      {
+        "name": "Olivia D'Abo",
+        "character": "Natalia Romanoff / Black Widow (voice)"
+      },
+      {
+        "name": "Marc Worden",
+        "character": "Tony Stark / Iron Man (voice)"
+      },
+      {
+        "name": "Michael Massee",
+        "character": "Bruce Banner (voice)"
+      }
+    ],
+    "imdbId": "tt0491703",
+    "tmdbUrl": "https://www.themoviedb.org/movie/14609",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 15
+  },
+  {
+    "key": "ultimate-avengers-2-2006",
+    "tmdbId": 14611,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Ultimate Avengers 2",
+      "fa": "Ultimate Avengers 2",
+      "original": "Ultimate Avengers 2"
+    },
+    "overview": {
+      "en": "Mysterious Wakanda lies in the darkest heart of Africa, unknown to most of the world. An isolated land hidden behind closed borders, fiercely protected by its young king: Black Panther. But when brutal alien invaders attack, the threat leaves Black Panther with no option but to go against the sacred decrees of his people and ask for help from outsiders.",
+      "fa": "Mysterious Wakanda lies in the darkest heart of Africa, unknown to most of the world. An isolated land hidden behind closed borders, fiercely protected by its young king: Black Panther. But when brutal alien invaders attack, the threat leaves Black Panther with no option but to go against the sacred decrees of his people and ask for help from outsiders."
+    },
+    "releaseDate": "2006-08-08",
+    "year": 2006,
+    "tagline": "To save humanity, the Earth's mightiest heroes must reunite for a rematch of heroic proportions.",
+    "poster": "assets/images/posters/ultimate-avengers-2-2006.jpg",
+    "backdrop": "assets/images/backdrops/ultimate-avengers-2-2006.jpg",
+    "ratings": {
+      "tmdb": 6.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 338
+    },
+    "runtime": 73,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Will Meugniot",
+      "Dick Sebast",
+      "Bob Richardson"
+    ],
+    "cast": [
+      {
+        "name": "Justin Gross",
+        "character": "Steve Rogers / Captain America (voice)"
+      },
+      {
+        "name": "Jeffrey D. Sams",
+        "character": "T'Challa / Black Panther (voice)"
+      },
+      {
+        "name": "Grey DeLisle",
+        "character": "Janet Pym / Wasp (voice)"
+      },
+      {
+        "name": "Nolan North",
+        "character": "Hank Pym / Giant Man (voice)"
+      },
+      {
+        "name": "Olivia D'Abo",
+        "character": "Natalia Romanoff / Black Widow (voice)"
+      },
+      {
+        "name": "Marc Worden",
+        "character": "Tony Stark / Iron Man(voice)"
+      }
+    ],
+    "imdbId": "tt0803093",
+    "tmdbUrl": "https://www.themoviedb.org/movie/14611",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 18
+  },
+  {
+    "key": "doctor-strange-sorcerer-supreme-2007",
+    "tmdbId": 14830,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Doctor Strange",
+      "fa": "Doctor Strange",
+      "original": "Doctor Strange"
+    },
+    "overview": {
+      "en": "Dr. Stephen Strange embarks on a wondrous journey to the heights of a Tibetan mountain, where he seeks healing at the feet of the mysterious Ancient One.",
+      "fa": "Dr. Stephen Strange embarks on a wondrous journey to the heights of a Tibetan mountain, where he seeks healing at the feet of the mysterious Ancient One."
+    },
+    "releaseDate": "2007-08-14",
+    "year": 2007,
+    "tagline": "The Sorcerer Supreme.",
+    "poster": "assets/images/posters/doctor-strange-sorcerer-supreme-2007.jpg",
+    "backdrop": "assets/images/backdrops/doctor-strange-sorcerer-supreme-2007.jpg",
+    "ratings": {
+      "tmdb": 6.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 363
+    },
+    "runtime": 76,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Animation",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jay Oliva",
+      "Dick Sebast",
+      "Patrick Archibald"
+    ],
+    "cast": [
+      {
+        "name": "Bryce Johnson",
+        "character": "Doctor Strange (voice)"
+      },
+      {
+        "name": "Paul Nakauchi",
+        "character": "Wong (voice)"
+      },
+      {
+        "name": "Kevin Michael Richardson",
+        "character": "Mordo (voice)"
+      },
+      {
+        "name": "Michael Yama",
+        "character": "Ancient One (voice)"
+      },
+      {
+        "name": "Susan Spano",
+        "character": "Dr. Gina Atwater (voice)"
+      },
+      {
+        "name": "Jonathan Adams",
+        "character": "Dormammu (voice)"
+      }
+    ],
+    "imdbId": "tt0910865",
+    "tmdbUrl": "https://www.themoviedb.org/movie/14830-doctor-strange",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 22
+  },
+  {
+    "key": "spectacular-spider-man-2008",
+    "tmdbId": 3854,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Spider-Man Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Spectacular Spider-Man",
+      "fa": "The Spectacular Spider-Man",
+      "original": "The Spectacular Spider-Man"
+    },
+    "overview": {
+      "en": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school.",
+      "fa": "Having spent the summer engaging common criminals with his new-found powers, not so typical 16-year-old Peter Parker must conceal his secret identity and battle super-villains in the real world as he enters his junior year of high school."
+    },
+    "releaseDate": "2008-03-08",
+    "year": 2008,
+    "tagline": "Living on the edge, fighting crime, spinning webs.",
+    "poster": "assets/images/posters/spectacular-spider-man-2008.jpg",
+    "backdrop": "assets/images/backdrops/spectacular-spider-man-2008.jpg",
+    "ratings": {
+      "tmdb": 8.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 962
+    },
+    "runtime": null,
+    "episodeRuntime": 22,
+    "seasons": 2,
+    "episodes": 26,
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Kids",
+      "Family"
+    ],
+    "directors": [
+      "Stan Lee",
+      "Steve Ditko"
+    ],
+    "cast": [
+      {
+        "name": "Josh Keaton",
+        "character": "Peter Parker / Spider Man (voice)"
+      },
+      {
+        "name": "Lacey Chabert",
+        "character": "Gwen Stacy (voice)"
+      },
+      {
+        "name": "Joshua LeBar",
+        "character": "Flash Thompson (voice), Flash Thompson / Car Thief #1 (voice)"
+      },
+      {
+        "name": "Grey DeLisle",
+        "character": "Sally Avril (voice), Betty Brant (voice), Sally Avril / Betty Brant (voice), Sally Avril / Coffee Clerk (voice) and 6 more..."
+      },
+      {
+        "name": "Alanna Ubach",
+        "character": "Liz Allan (voice), Liz Allan / Trina (voice), Liz Allan / Helena (voice)"
+      },
+      {
+        "name": "Vanessa Marshall",
+        "character": "Mary Jane Watson (voice), Mary Jane Watson / Rosie Thompson (voice), Mary Jane Watson / Hermia (voice)"
+      }
+    ],
+    "imdbId": "tt0976192",
+    "tmdbUrl": "https://www.themoviedb.org/tv/3854-the-spectacular-spider-man",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 23
+  },
+  {
+    "key": "next-avengers-2008",
+    "tmdbId": 14613,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Next Avengers: Heroes of Tomorrow",
+      "fa": "انتقامجویان بعدی: قهرمانان فردا",
+      "original": "Next Avengers: Heroes of Tomorrow"
+    },
+    "overview": {
+      "en": "The children of the Avengers hone their powers and go head to head with the very enemy responsible for their parents' demise.",
+      "fa": "چهار قهرمان کوچک می‌خواهند با استفاده از قدرت اجداد پدریشان که انتقام جویان اصلی می‌باشند، موجودی پلید بنام \"اولترون\" را سرنگون سازند..."
+    },
+    "releaseDate": "2008-09-02",
+    "year": 2008,
+    "tagline": "The children of heroes past are our only hope for the future!",
+    "poster": "assets/images/posters/next-avengers-2008.jpg",
+    "backdrop": "assets/images/backdrops/next-avengers-2008.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 323
+    },
+    "runtime": 78,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Animation",
+      "Family",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Jay Oliva"
+    ],
+    "cast": [
+      {
+        "name": "Noah Crawford",
+        "character": "James Rogers (voice)"
+      },
+      {
+        "name": "Brenna O'Brien",
+        "character": "Torunn (voice)"
+      },
+      {
+        "name": "Aidan Drummond",
+        "character": "Pym (voice)"
+      },
+      {
+        "name": "Dempsey Pappion",
+        "character": "Azari (voice)"
+      },
+      {
+        "name": "Tom Kane",
+        "character": "Tony Stark / Iron Man / Ultron (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Hulk (voice)"
+      }
+    ],
+    "imdbId": "tt1259998",
+    "tmdbUrl": "https://www.themoviedb.org/movie/14613-next-avengers-heroes-of-tomorrow",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 26
+  },
+  {
+    "key": "wolverine-and-the-x-men-2009",
+    "tmdbId": 6549,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "X-Men Universe",
+    "franchise": "X-Men Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Wolverine and the X-Men",
+      "fa": "Wolverine and the X-Men",
+      "original": "Wolverine and the X-Men"
+    },
+    "overview": {
+      "en": "Wolverine and the X-Men must join together again to not only battle the increasingly powerful Mutant Response Division, but also to prevent a catastrophic future that Xavier has warned Wolverine must never come to pass.",
+      "fa": "Wolverine and the X-Men must join together again to not only battle the increasingly powerful Mutant Response Division, but also to prevent a catastrophic future that Xavier has warned Wolverine must never come to pass."
+    },
+    "releaseDate": "2009-01-23",
+    "year": 2009,
+    "tagline": "",
+    "poster": "assets/images/posters/wolverine-and-the-x-men-2009.jpg",
+    "backdrop": "assets/images/backdrops/wolverine-and-the-x-men-2009.jpg",
+    "ratings": {
+      "tmdb": 7.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 319
+    },
+    "runtime": null,
+    "episodeRuntime": 23,
+    "seasons": 1,
+    "episodes": 26,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Craig Kyle",
+      "Greg Johnson"
+    ],
+    "cast": [
+      {
+        "name": "Steve Blum",
+        "character": "Logan (voice)"
+      },
+      {
+        "name": "Jim Ward",
+        "character": "Professor Charles Xavier (voice)"
+      },
+      {
+        "name": "Nolan North",
+        "character": "Cyclops (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Beast (voice)"
+      },
+      {
+        "name": "Kari Wahlgren",
+        "character": "Emma Frost (voice)"
+      },
+      {
+        "name": "Danielle Judovits",
+        "character": "Kitty Pryde (voice)"
+      }
+    ],
+    "imdbId": "tt0772145",
+    "tmdbUrl": "https://www.themoviedb.org/tv/6549-wolverine-and-the-x-men",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 28
+  },
+  {
+    "key": "hulk-vs-2009",
+    "tmdbId": 394355,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Hulk Vs.",
+      "fa": "Hulk Vs.",
+      "original": "Hulk Vs."
+    },
+    "overview": {
+      "en": "Two stories featuring Marvel's anti-hero: .................. For ages, Odin has protected his kingdom of Asgard. But every winter, the All-Father must rest and regain his strength for one week. During this time, all of Asgard's foes try to claim the realm for their own, but they are always stopped by the mighty Thor. Loki, god of mischief, has kidnapped Dr. Bruce Banner and brought him to Asgard with the help of Amora the Enchantress. .................. Department H sends in Wolverine to track down a mysterious beast known by the US Military as the Hulk, who is rampaging across the Canadian wilderness. Surveying the extent of the damage to a destroyed town, Wolverine notices a toxic scent as well as the smell of gunpowder. He is then deployed to the wilderness to resume tracking the creature.",
+      "fa": "Two stories featuring Marvel's anti-hero: .................. For ages, Odin has protected his kingdom of Asgard. But every winter, the All-Father must rest and regain his strength for one week. During this time, all of Asgard's foes try to claim the realm for their own, but they are always stopped by the mighty Thor. Loki, god of mischief, has kidnapped Dr. Bruce Banner and brought him to Asgard with the help of Amora the Enchantress. .................. Department H sends in Wolverine to track down a mysterious beast known by the US Military as the Hulk, who is rampaging across the Canadian wilderness. Surveying the extent of the damage to a destroyed town, Wolverine notices a toxic scent as well as the smell of gunpowder. He is then deployed to the wilderness to resume tracking the creature."
+    },
+    "releaseDate": "2009-01-27",
+    "year": 2009,
+    "tagline": "",
+    "poster": "assets/images/posters/hulk-vs-2009.jpg",
+    "backdrop": "assets/images/backdrops/hulk-vs-2009.jpg",
+    "ratings": {
+      "tmdb": 6.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 251
+    },
+    "runtime": 78,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Animation",
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "directors": [
+      "Frank Paur",
+      "Sam Liu"
+    ],
+    "cast": [
+      {
+        "name": "Fred Tatasciore",
+        "character": "Hulk (voice) (archive footage)"
+      },
+      {
+        "name": "Matthew Wolf",
+        "character": "Thor (voice) (archive footage)"
+      },
+      {
+        "name": "Grey DeLisle",
+        "character": "Sif (voice) (archive footage)"
+      },
+      {
+        "name": "Kari Wahlgren",
+        "character": "Amora (voice) (archive footage)"
+      },
+      {
+        "name": "Steve Blum",
+        "character": "Wolverine (voice) (archive footage)"
+      },
+      {
+        "name": "Bryce Johnson",
+        "character": "Bruce Banner (voice) (archive footage)"
+      }
+    ],
+    "imdbId": "tt1325753",
+    "tmdbUrl": "https://www.themoviedb.org/movie/394355-hulk-vs",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 29
+  },
+  {
+    "key": "iron-man-armored-adventures-2009",
+    "tmdbId": 7330,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Iron Man: Armored Adventures",
+      "fa": "Iron Man: Armored Adventures",
+      "original": "Iron Man: Armored Adventures"
+    },
+    "overview": {
+      "en": "As Iron Man, teenage child prodigy Tony Stark uses his technological inventions to fight various similarly technologically advanced threats. His friends, James \"Rhodey\" Rhodes and Pepper Potts, help him on his courageous and dangerous adventures.",
+      "fa": "As Iron Man, teenage child prodigy Tony Stark uses his technological inventions to fight various similarly technologically advanced threats. His friends, James \"Rhodey\" Rhodes and Pepper Potts, help him on his courageous and dangerous adventures."
+    },
+    "releaseDate": "2009-04-24",
+    "year": 2009,
+    "tagline": "",
+    "poster": "assets/images/posters/iron-man-armored-adventures-2009.jpg",
+    "backdrop": "assets/images/backdrops/iron-man-armored-adventures-2009.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 168
+    },
+    "runtime": null,
+    "episodeRuntime": 22,
+    "seasons": 2,
+    "episodes": 52,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Family"
+    ],
+    "directors": [
+      "Christopher L. Yost",
+      "Romain Van Liemt",
+      "Alexandre de La Patellière",
+      "Craig Kyle"
+    ],
+    "cast": [
+      {
+        "name": "Adrian Petriw",
+        "character": "Tony Stark (voice)"
+      },
+      {
+        "name": "Anna Cummer",
+        "character": "Pepper Potts (voice)"
+      },
+      {
+        "name": "Daniel Bacon",
+        "character": "James Rhodey Rhodes (voice)"
+      },
+      {
+        "name": "Vincent Tong",
+        "character": ""
+      },
+      {
+        "name": "Mackenzie Gray",
+        "character": ""
+      },
+      {
+        "name": "Kristie Marsden",
+        "character": ""
+      }
+    ],
+    "imdbId": "tt0837143",
+    "tmdbUrl": "https://www.themoviedb.org/tv/7330-iron-man-armored-adventures",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 30
+  },
+  {
+    "key": "planet-hulk-2010",
+    "tmdbId": 30675,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Planet Hulk",
+      "fa": "سیاره هالک",
+      "original": "Planet Hulk"
+    },
+    "overview": {
+      "en": "When the Hulk's presence on Earth becomes too great a risk, the Illuminati trick him to board a shuttle destined for a planet where he will be able to live in peace, and launch it into space. The Hulk's struggle to escape causes the shuttle to malfunction and crash land on the planet Sakaar, however, where he is sold into slavery and trained as a gladiator.",
+      "fa": "هالک شگفت انگیز توسط فضاپیمایی از زمین خارج می‌شود و در سیاره‌ای که توسط تایرانت رهبری می‌شود سقوط می‌کند. او هالک را مجبور می‌کند در مسابقاتی در مقابل دیگر موجودات قدرتمند مبارزه کند که..."
+    },
+    "releaseDate": "2010-02-02",
+    "year": 2010,
+    "tagline": "Will he save their world... or destroy it?",
+    "poster": "assets/images/posters/planet-hulk-2010.jpg",
+    "backdrop": "assets/images/backdrops/planet-hulk-2010.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 581
+    },
+    "runtime": 81,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Science Fiction",
+      "Animation",
+      "Action"
+    ],
+    "directors": [
+      "Sam Liu"
+    ],
+    "cast": [
+      {
+        "name": "Rick D. Wasserman",
+        "character": "Hulk (voice)"
+      },
+      {
+        "name": "Lisa Ann Beley",
+        "character": "Caiera (voice)"
+      },
+      {
+        "name": "Mark Hildreth",
+        "character": "Red King (voice)"
+      },
+      {
+        "name": "Liam O'Brien",
+        "character": "Hiroim (voice)"
+      },
+      {
+        "name": "Kevin Michael Richardson",
+        "character": "Korg (voice)"
+      },
+      {
+        "name": "Sam Vincent",
+        "character": "Miek (voice)"
+      }
+    ],
+    "imdbId": "tt1483025",
+    "tmdbUrl": "https://www.themoviedb.org/movie/30675-planet-hulk",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 32
+  },
+  {
+    "key": "avengers-earths-mightiest-heroes-2010",
+    "tmdbId": 33623,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "The Avengers: Earth's Mightiest Heroes",
+      "fa": "The Avengers: Earth's Mightiest Heroes",
+      "original": "The Avengers: Earth's Mightiest Heroes"
+    },
+    "overview": {
+      "en": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger.",
+      "fa": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger."
+    },
+    "releaseDate": "2010-10-20",
+    "year": 2010,
+    "tagline": "",
+    "poster": "assets/images/posters/avengers-earths-mightiest-heroes-2010.jpg",
+    "backdrop": "assets/images/backdrops/avengers-earths-mightiest-heroes-2010.jpg",
+    "ratings": {
+      "tmdb": 8.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 809
+    },
+    "runtime": null,
+    "episodeRuntime": 25,
+    "seasons": 2,
+    "episodes": 52,
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Family"
+    ],
+    "directors": [
+      "Joshua Fine",
+      "Ciro Nieli",
+      "Christopher L. Yost"
+    ],
+    "cast": [
+      {
+        "name": "Eric Loomis",
+        "character": "Iron Man (voice)"
+      },
+      {
+        "name": "Brian Bloom",
+        "character": "Captain America (voice)"
+      },
+      {
+        "name": "Rick D. Wasserman",
+        "character": "Thor (voice)"
+      },
+      {
+        "name": "Colleen O'Shaughnessey",
+        "character": "Wasp (voice)"
+      },
+      {
+        "name": "Chris Cox",
+        "character": "Hawkeye (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Hulk (voice)"
+      }
+    ],
+    "imdbId": "tt1626038",
+    "tmdbUrl": "https://www.themoviedb.org/tv/33623-the-avengers-earth-s-mightiest-heroes",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 34
+  },
+  {
+    "key": "thor-tales-of-asgard-2011",
+    "tmdbId": 63686,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Thor: Tales of Asgard",
+      "fa": "ثور: افسانه آزگارد",
+      "original": "Thor: Tales of Asgard"
+    },
+    "overview": {
+      "en": "Hungry for adventure, Thor secretly embarks on the journey of a lifetime, joined by his loyal brother Loki, whose budding sorcery equips him with just enough magic to conjure up trouble, along with the Warriors Three - a band of boastful travelers reluctant to set sail on any adventure that might actually be dangerous. But what starts out as a harmless treasure hunt quickly turns deadly, and Thor must now prove himself worthy of the destiny he covets by saving Asgard itself.",
+      "fa": "داستان «ثور: افسانه آزگارد» درباره جنگ‌جویی جوان و قدرتمند و مغرور به نام ثور می‌باشد که در مقابله با برادر شرورش «لوکی» برای بدست آوردن شمشیر جادویی عازم زمین می‌باشد…"
+    },
+    "releaseDate": "2011-05-16",
+    "year": 2011,
+    "tagline": "Before the hammer ... came the sword.",
+    "poster": "assets/images/posters/thor-tales-of-asgard-2011.jpg",
+    "backdrop": "assets/images/backdrops/thor-tales-of-asgard-2011.jpg",
+    "ratings": {
+      "tmdb": 6.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 200
+    },
+    "runtime": 77,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Action"
+    ],
+    "directors": [
+      "Sam Liu"
+    ],
+    "cast": [
+      {
+        "name": "Matthew Wolf",
+        "character": "Thor (voice)"
+      },
+      {
+        "name": "Rick Gomez",
+        "character": "Loki (voice)"
+      },
+      {
+        "name": "Alistair Abell",
+        "character": "Fandral (voice)"
+      },
+      {
+        "name": "Tara Strong",
+        "character": "Sif (voice)"
+      },
+      {
+        "name": "Paul Dobson",
+        "character": "Hogun (voice)"
+      },
+      {
+        "name": "Chris Britton",
+        "character": "Odin (voice)"
+      }
+    ],
+    "imdbId": "tt1667903",
+    "tmdbUrl": "https://www.themoviedb.org/movie/63686-thor-tales-of-asgard",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 36
+  },
+  {
+    "key": "ultimate-spider-man-2012",
+    "tmdbId": 34391,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Spider-Man Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Ultimate Spider-Man",
+      "fa": "Marvel's Ultimate Spider-Man",
+      "original": "Marvel's Ultimate Spider-Man"
+    },
+    "overview": {
+      "en": "While being trained by S.H.I.E.L.D., Spider-Man battles evil with a new team of teen colleagues.",
+      "fa": "While being trained by S.H.I.E.L.D., Spider-Man battles evil with a new team of teen colleagues."
+    },
+    "releaseDate": "2012-04-01",
+    "year": 2012,
+    "tagline": "",
+    "poster": "assets/images/posters/ultimate-spider-man-2012.jpg",
+    "backdrop": "assets/images/backdrops/ultimate-spider-man-2012.jpg",
+    "ratings": {
+      "tmdb": 7.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 1072
+    },
+    "runtime": null,
+    "episodeRuntime": 22,
+    "seasons": 4,
+    "episodes": 103,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Drake Bell",
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "name": "Misty Lee",
+        "character": "Aunt May Parker (voice)"
+      },
+      {
+        "name": "J.K. Simmons",
+        "character": "J. Jonah Jameson (voice)"
+      },
+      {
+        "name": "Ogie Banks",
+        "character": "Luke Cage / Power Man (voice)"
+      },
+      {
+        "name": "Chi McBride",
+        "character": "Nick Fury (voice)"
+      },
+      {
+        "name": "Clancy Brown",
+        "character": "Taskmaster (voice)"
+      }
+    ],
+    "imdbId": "tt1722512",
+    "tmdbUrl": "https://www.themoviedb.org/tv/34391-marvel-s-ultimate-spider-man",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 40
+  },
+  {
+    "key": "avengers-assemble-2013",
+    "tmdbId": 59427,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Avengers Assemble",
+      "fa": "Marvel's Avengers",
+      "original": "Marvel's Avengers Assemble"
+    },
+    "overview": {
+      "en": "The further adventures of the Marvel Universe's mightiest general membership superhero team. With an all-star roster consisting of Iron Man, Captain America, Thor, Hulk, Hawkeye, Falcon and, occasionally--when she feels like it and only when she feels like it--Black Widow, the Avengers are a team in the truest sense. The Avengers save the world from the biggest threats imaginable--threats no single super hero could withstand.",
+      "fa": "The further adventures of the Marvel Universe's mightiest general membership superhero team. With an all-star roster consisting of Iron Man, Captain America, Thor, Hulk, Hawkeye, Falcon and, occasionally--when she feels like it and only when she feels like it--Black Widow, the Avengers are a team in the truest sense. The Avengers save the world from the biggest threats imaginable--threats no single super hero could withstand."
+    },
+    "releaseDate": "2013-05-26",
+    "year": 2013,
+    "tagline": "",
+    "poster": "assets/images/posters/avengers-assemble-2013.jpg",
+    "backdrop": "assets/images/backdrops/avengers-assemble-2013.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 702
+    },
+    "runtime": null,
+    "episodeRuntime": 22,
+    "seasons": 5,
+    "episodes": 126,
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Joe Casey",
+      "Duncan Rouleau",
+      "Steven T. Seagle",
+      "Joe Kelly"
+    ],
+    "cast": [
+      {
+        "name": "Roger Craig Smith",
+        "character": "Captain America / Steve Rogers (voice), Council Member #1 (voice), Joey (voice), Steve Rogers '42 (voice) and 9 more..."
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Hulk / Bruce Banner (voice), Hydra Soldier (voice), Thunderball (voice), Crossbones / Guardsman #2 (voice) and 2 more..."
+      },
+      {
+        "name": "Laura Bailey",
+        "character": "Black Widow / Natasha Romanoff (voice), Woman / Kid (voice), S.H.I.E.L.D. Agent (voice), Black Widow (voice)"
+      },
+      {
+        "name": "Travis Willingham",
+        "character": "Thor (voice), Construction Worker (voice), Bulldozer (voice), Narrator (voice) and 2 more..."
+      },
+      {
+        "name": "Troy Baker",
+        "character": "Hawkeye / Clint Barton (voice), Loki (voice), Newscaster (voice), MP Sergeant (voice) and 4 more..."
+      },
+      {
+        "name": "Bumper Robinson",
+        "character": "Falcon / Sam Wilson (voice), Dock Worker (voice)"
+      }
+    ],
+    "imdbId": "tt2455546",
+    "tmdbUrl": "https://www.themoviedb.org/tv/59427",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 44
+  },
+  {
+    "key": "hulk-agents-of-smash-2013",
+    "tmdbId": 40044,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+      "fa": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+      "original": "Marvel's Hulk and the Agents of S.M.A.S.H."
+    },
+    "overview": {
+      "en": "Joined by the Agents of S.M.A.S.H., a humorously dysfunctional group of teammates who double as family, Hulk tackles threats that are too enormous for any other heroes to handle.",
+      "fa": "Joined by the Agents of S.M.A.S.H., a humorously dysfunctional group of teammates who double as family, Hulk tackles threats that are too enormous for any other heroes to handle."
+    },
+    "releaseDate": "2013-08-11",
+    "year": 2013,
+    "tagline": "And you thought YOUR family was big.",
+    "poster": "assets/images/posters/hulk-agents-of-smash-2013.jpg",
+    "backdrop": "assets/images/backdrops/hulk-agents-of-smash-2013.jpg",
+    "ratings": {
+      "tmdb": 6.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 88
+    },
+    "runtime": null,
+    "episodeRuntime": 24,
+    "seasons": 2,
+    "episodes": 52,
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Fred Tatasciore",
+        "character": "Hulk (voice)"
+      },
+      {
+        "name": "Clancy Brown",
+        "character": "Red Hulk (voice)"
+      },
+      {
+        "name": "Ben Diskin",
+        "character": "Skaar (voice)"
+      },
+      {
+        "name": "Eliza Dushku",
+        "character": "She-Hulk (voice)"
+      },
+      {
+        "name": "Seth Green",
+        "character": "A-Bomb (voice)"
+      },
+      {
+        "name": "Stan Lee",
+        "character": "Mayor Stan (voice)"
+      }
+    ],
+    "imdbId": "tt2455514",
+    "tmdbUrl": "https://www.themoviedb.org/tv/40044-marvel-s-hulk-and-the-agents-of-s-m-a-s-h",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 46
+  },
+  {
+    "key": "big-hero-6-2014",
+    "tmdbId": 177572,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Big Hero 6",
+      "fa": "شش قهرمان بزرگ",
+      "original": "Big Hero 6"
+    },
+    "overview": {
+      "en": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+      "fa": "یک طراح ربات نابغه بنام هیرو هامادا خود را در مقابل یک تهدید شرورانه برای از بین بردن شهری که در آن زندگی می کند، می بیند. به کمک یکی از بهترین ربات هایش بنام بی‌مکس او به مبارزه با این توطئه می پردازد..."
+    },
+    "releaseDate": "2014-10-24",
+    "year": 2014,
+    "tagline": "Drop everything. Save the world.",
+    "poster": "assets/images/posters/big-hero-6-2014.jpg",
+    "backdrop": "assets/images/backdrops/big-hero-6-2014.jpg",
+    "ratings": {
+      "tmdb": 7.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 17214
+    },
+    "runtime": 102,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation",
+      "Action",
+      "Comedy"
+    ],
+    "directors": [
+      "Don Hall",
+      "Chris Williams"
+    ],
+    "cast": [
+      {
+        "name": "Scott Adsit",
+        "character": "Baymax (voice)"
+      },
+      {
+        "name": "Ryan Potter",
+        "character": "Hiro Hamada (voice)"
+      },
+      {
+        "name": "Daniel Henney",
+        "character": "Tadashi Hamada (voice)"
+      },
+      {
+        "name": "T.J. Miller",
+        "character": "Fred (voice)"
+      },
+      {
+        "name": "Jamie Chung",
+        "character": "GoGo Tomago (voice)"
+      },
+      {
+        "name": "Damon Wayans Jr.",
+        "character": "Wasabi (voice)"
+      }
+    ],
+    "imdbId": "tt2245084",
+    "tmdbUrl": "https://www.themoviedb.org/movie/177572-big-hero-6",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 53
+  },
+  {
+    "key": "guardians-galaxy-animated-2015",
+    "tmdbId": 63181,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Guardians of the Galaxy",
+      "fa": "Marvel's Guardians of the Galaxy",
+      "original": "Marvel's Guardians of the Galaxy"
+    },
+    "overview": {
+      "en": "Peter Quill is Star-Lord, the brash adventurer who, to save the universe from its greatest threats, joins forces with a quartet of disparate misfits — fan-favorite Rocket Raccoon, a tree-like humanoid named Groot, the enigmatic, expert fighter Gamora and the rough edged warrior Drax the Destroyer.",
+      "fa": "Peter Quill is Star-Lord, the brash adventurer who, to save the universe from its greatest threats, joins forces with a quartet of disparate misfits — fan-favorite Rocket Raccoon, a tree-like humanoid named Groot, the enigmatic, expert fighter Gamora and the rough edged warrior Drax the Destroyer."
+    },
+    "releaseDate": "2015-09-05",
+    "year": 2015,
+    "tagline": "We're back. You're welcome.",
+    "poster": "assets/images/posters/guardians-galaxy-animated-2015.jpg",
+    "backdrop": "assets/images/backdrops/guardians-galaxy-animated-2015.jpg",
+    "ratings": {
+      "tmdb": 7.2,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 100
+    },
+    "runtime": null,
+    "episodeRuntime": 22,
+    "seasons": 3,
+    "episodes": 77,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Will Friedle",
+        "character": "Peter Quill / Star-Lord (voice)"
+      },
+      {
+        "name": "Trevor Devall",
+        "character": "Rocket Raccoon (voice)"
+      },
+      {
+        "name": "Vanessa Marshall",
+        "character": "Gamora (voice)"
+      },
+      {
+        "name": "David Sobolov",
+        "character": "Drax the Destroyer (voice)"
+      },
+      {
+        "name": "Jeff Bennett",
+        "character": "Rhomann Dey (voice)"
+      },
+      {
+        "name": "Jonathan Adams",
+        "character": "Ronan the Accuser (voice)"
+      }
+    ],
+    "imdbId": "tt4176370",
+    "tmdbUrl": "https://www.themoviedb.org/tv/63181-marvel-s-guardians-of-the-galaxy",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 59
+  },
+  {
+    "key": "marvels-spider-man-2017",
+    "tmdbId": 72705,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Spider-Man Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Spider-Man",
+      "fa": "Marvel's Spider-Man",
+      "original": "Marvel's Spider-Man"
+    },
+    "overview": {
+      "en": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life.",
+      "fa": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life."
+    },
+    "releaseDate": "2017-08-19",
+    "year": 2017,
+    "tagline": "",
+    "poster": "assets/images/posters/marvels-spider-man-2017.jpg",
+    "backdrop": "assets/images/backdrops/marvels-spider-man-2017.jpg",
+    "ratings": {
+      "tmdb": 7.5,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 403
+    },
+    "runtime": null,
+    "episodeRuntime": 25,
+    "seasons": 3,
+    "episodes": 57,
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Comedy",
+      "Family"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Patton Oswalt",
+        "character": "Uncle Ben (voice)"
+      },
+      {
+        "name": "Jim Cummings",
+        "character": "Hammerhead (voice)"
+      },
+      {
+        "name": "Nadji Jeter",
+        "character": "Miles Morales (voice), Security Robot (voice)"
+      },
+      {
+        "name": "Alastair Duncan",
+        "character": "Adrian Toomes (voice), Thug #3 (voice)"
+      },
+      {
+        "name": "Robbie Daymond",
+        "character": "Peter Parker / Spider-Man (voice), Bully #1 / Hot Dog Announcer / Ticket Taker (voice), Cop #1 (voice)"
+      },
+      {
+        "name": "John DiMaggio",
+        "character": "Raymond Warren (voice), Security Guard/Customer (voice), Policeman (voice)"
+      }
+    ],
+    "imdbId": "tt6135682",
+    "tmdbUrl": "https://www.themoviedb.org/tv/72705-marvel-s-spider-man",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 72
+  },
+  {
+    "key": "marvel-rising-secret-warriors-2018",
+    "tmdbId": 491633,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel Rising: Secret Warriors",
+      "fa": "Marvel Rising: Secret Warriors",
+      "original": "Marvel Rising: Secret Warriors"
+    },
+    "overview": {
+      "en": "When a threat no one could have expected bears down on the Marvel Universe, this ragtag, untrained band of teens have no choice but to rise together and prove to the world that sometimes the difference between a 'hero' and 'misfit' is just in the name.",
+      "fa": "When a threat no one could have expected bears down on the Marvel Universe, this ragtag, untrained band of teens have no choice but to rise together and prove to the world that sometimes the difference between a 'hero' and 'misfit' is just in the name."
+    },
+    "releaseDate": "2018-09-30",
+    "year": 2018,
+    "tagline": "",
+    "poster": "assets/images/posters/marvel-rising-secret-warriors-2018.jpg",
+    "backdrop": "assets/images/backdrops/marvel-rising-secret-warriors-2018.jpg",
+    "ratings": {
+      "tmdb": 6.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 130
+    },
+    "runtime": 80,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Family",
+      "Animation",
+      "Action",
+      "Comedy",
+      "Science Fiction",
+      "TV Movie",
+      "Adventure"
+    ],
+    "directors": [
+      "Alfred Gimeno"
+    ],
+    "cast": [
+      {
+        "name": "Kim Raver",
+        "character": "Carol Danvers / Captain Marvel (voice)"
+      },
+      {
+        "name": "Chloe Bennet",
+        "character": "Daisy Johnson / Quake (voice)"
+      },
+      {
+        "name": "Milana Vayntrub",
+        "character": "Doreen Green / Squirrel Girl (voice)"
+      },
+      {
+        "name": "Kathreen Khavari",
+        "character": "Kamala Khan / Ms. Marvel (voice)"
+      },
+      {
+        "name": "Cierra Ramirez",
+        "character": "America Chavez (voice)"
+      },
+      {
+        "name": "Ming-Na Wen",
+        "character": "Hala the Accuser (voice)"
+      }
+    ],
+    "imdbId": "tt7728344",
+    "tmdbUrl": "https://www.themoviedb.org/movie/491633-marvel-rising-secret-warriors",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 84
+  },
+  {
+    "key": "spider-man-into-the-spider-verse-2018",
+    "tmdbId": 324857,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Spider-Verse",
+    "universe": "Spider-Verse",
+    "franchise": "Spider-Verse",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": true,
+    "title": {
+      "en": "Spider-Man: Into the Spider-Verse",
+      "fa": "مرد عنکبوتی: به درون دنیای عنکبوتی",
+      "original": "Spider-Man: Into the Spider-Verse"
+    },
+    "overview": {
+      "en": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+      "fa": "در این انیمیشن با شخصیت «مایلز مورالز» آشنا می‌شویم که یک نوجوان اهل محله بروکلین نیویورک است. «پیتر پارکر» در دنیای «مایلز» از دنیا رفته ولی مایلز به‌سرعت متوجه می‌شود که پیتر پارکر دیگری در یک بُعد دیگر وجود دارد و از او درخواست می‌کند تا به او آموزش دهد که چگونه به مرد عنکبوتی تبدیل شود…"
+    },
+    "releaseDate": "2018-12-06",
+    "year": 2018,
+    "tagline": "Enter a universe where more than one wears the mask.",
+    "poster": "assets/images/posters/spider-man-into-the-spider-verse-2018.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-into-the-spider-verse-2018.jpg",
+    "ratings": {
+      "tmdb": 8.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 18429
+    },
+    "runtime": 117,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Rodney Rothman",
+      "Bob Persichetti",
+      "Peter Ramsey"
+    ],
+    "cast": [
+      {
+        "name": "Shameik Moore",
+        "character": "Miles Morales (voice)"
+      },
+      {
+        "name": "Jake Johnson",
+        "character": "Peter B. Parker (voice)"
+      },
+      {
+        "name": "Hailee Steinfeld",
+        "character": "Gwen Stacy (voice)"
+      },
+      {
+        "name": "Mahershala Ali",
+        "character": "Uncle Aaron (voice)"
+      },
+      {
+        "name": "Brian Tyree Henry",
+        "character": "Jefferson Davis (voice)"
+      },
+      {
+        "name": "Lily Tomlin",
+        "character": "Aunt May (voice)"
+      }
+    ],
+    "imdbId": "tt4633694",
+    "tmdbUrl": "https://www.themoviedb.org/movie/324857-spider-man-into-the-spider-verse",
+    "chronoOrder": 3301,
+    "chronoGroup": "2018",
+    "releaseOrder": 85
+  },
+  {
+    "key": "modok-2021",
+    "tmdbId": 111312,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's M.O.D.O.K.",
+      "fa": "Marvel's M.O.D.O.K.",
+      "original": "Marvel's M.O.D.O.K."
+    },
+    "overview": {
+      "en": "The megalomaniacal supervillain M.O.D.O.K. has long pursued his dream of one day conquering the world. But after years of setbacks and failures fighting the Earth’s mightiest heroes, M.O.D.O.K. has run his evil organization A.I.M. into the ground. Ousted as A.I.M.’s leader, while also dealing with his crumbling marriage and family life, the Mental Organism Designed Only for Killing is set to confront his greatest challenge yet: a midlife crisis!",
+      "fa": "The megalomaniacal supervillain M.O.D.O.K. has long pursued his dream of one day conquering the world. But after years of setbacks and failures fighting the Earth’s mightiest heroes, M.O.D.O.K. has run his evil organization A.I.M. into the ground. Ousted as A.I.M.’s leader, while also dealing with his crumbling marriage and family life, the Mental Organism Designed Only for Killing is set to confront his greatest challenge yet: a midlife crisis!"
+    },
+    "releaseDate": "2021-05-21",
+    "year": 2021,
+    "tagline": "World class villain. Suburban nightmare.",
+    "poster": "assets/images/posters/modok-2021.jpg",
+    "backdrop": "assets/images/backdrops/modok-2021.jpg",
+    "ratings": {
+      "tmdb": 6.6,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 212
+    },
+    "runtime": null,
+    "episodeRuntime": 24,
+    "seasons": 1,
+    "episodes": 10,
+    "genres": [
+      "Comedy",
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [
+      "Patton Oswalt",
+      "Jordan Blum"
+    ],
+    "cast": [
+      {
+        "name": "Patton Oswalt",
+        "character": "George Tarleton / M.O.D.O.K. (voice)"
+      },
+      {
+        "name": "Melissa Fumero",
+        "character": "Melissa Tarleton (voice)"
+      },
+      {
+        "name": "Aimee Garcia",
+        "character": "Jodie Ramirez-Tarleton (voice)"
+      },
+      {
+        "name": "Ben Schwartz",
+        "character": "Louis 'Lou' Tarleton (voice)"
+      },
+      {
+        "name": "Wendi McLendon-Covey",
+        "character": "Monica Rappaccini / Scientist Supreme (voice)"
+      },
+      {
+        "name": "Beck Bennett",
+        "character": "Austin Van Der Sleet (voice)"
+      }
+    ],
+    "imdbId": "tt9811118",
+    "tmdbUrl": "https://www.themoviedb.org/tv/111312-marvel-s-m-o-d-o-k",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 93
+  },
+  {
+    "key": "spidey-amazing-friends-2021",
+    "tmdbId": 127635,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spidey and His Amazing Friends",
+      "fa": "Spidey and His Amazing Friends",
+      "original": "Spidey and His Amazing Friends"
+    },
+    "overview": {
+      "en": "Follow Peter Parker, Gwen Stacy and Miles Morales and their adventures as the young heroes team up with Hulk, Ms. Marvel and Black Panther to defeat foes like Rhino, Doc Ock and Green Goblin and learn that teamwork is the best way to save the day.",
+      "fa": "Follow Peter Parker, Gwen Stacy and Miles Morales and their adventures as the young heroes team up with Hulk, Ms. Marvel and Black Panther to defeat foes like Rhino, Doc Ock and Green Goblin and learn that teamwork is the best way to save the day."
+    },
+    "releaseDate": "2021-08-06",
+    "year": 2021,
+    "tagline": "Glow webs glow.",
+    "poster": "assets/images/posters/spidey-amazing-friends-2021.jpg",
+    "backdrop": "assets/images/backdrops/spidey-amazing-friends-2021.jpg",
+    "ratings": {
+      "tmdb": 7.1,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 268
+    },
+    "runtime": null,
+    "episodeRuntime": 11,
+    "seasons": 5,
+    "episodes": 228,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Jakari Fraser",
+        "character": "Miles Morales / Spider-Man (Spin) (voice)"
+      },
+      {
+        "name": "Audrey Bennett",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "name": "Benjamin Valic",
+        "character": "Peter Parker / Spider-Man (Spidey) (voice)"
+      },
+      {
+        "name": "Lily Sanfelippo",
+        "character": "Gwen Stacy / Ghost-Spider (voice)"
+      },
+      {
+        "name": "Alkaio Thiele",
+        "character": "Peter Parker / Spider-Man (Spidey) (voice)"
+      },
+      {
+        "name": "Carter Young",
+        "character": "Miles Morales / Spider-Man (Spin) (voice)"
+      }
+    ],
+    "imdbId": "tt10862280",
+    "tmdbUrl": "https://www.themoviedb.org/tv/127635-marvel-s-spidey-and-his-amazing-friends",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 96
+  },
+  {
+    "key": "what-if-2021",
+    "tmdbId": 91363,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "What If...?",
+      "fa": "چه می‌شود اگر...؟",
+      "original": "What If...?"
+    },
+    "overview": {
+      "en": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
+      "fa": "با الهام از کتاب‌های کمیک به همین نام، هر قسمت از این مجموعه انیمیشنی آنتولوژی، لحظه‌های کلاسیک سینمایی مارول را بازبینی می‌کند و می‌پیچد."
+    },
+    "releaseDate": "2021-08-11",
+    "year": 2021,
+    "tagline": "One question changes everything.",
+    "poster": "assets/images/posters/what-if-2021.jpg",
+    "backdrop": "assets/images/backdrops/what-if-2021.jpg",
+    "ratings": {
+      "tmdb": 8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 4799
+    },
+    "runtime": null,
+    "episodeRuntime": 36,
+    "seasons": 3,
+    "episodes": 26,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Jeffrey Wright",
+        "character": "The Watcher (voice)"
+      },
+      {
+        "name": "Terri Douglas",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Matthew Wood",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Additional Voices (voice), Groot (voice), Drax / Corvus Glaive (voice), Volstagg / Drax / Additional Voices (voice)"
+      },
+      {
+        "name": "Robin Atkin Downes",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Shelby Young",
+        "character": "Additional Voices (voice)"
+      }
+    ],
+    "imdbId": "tt10168312",
+    "tmdbUrl": "https://www.themoviedb.org/tv/91363-what-if",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 97
+  },
+  {
+    "key": "hit-monkey-2021",
+    "tmdbId": 133903,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Hit-Monkey",
+      "fa": "میمون آدمکش",
+      "original": "Marvel's Hit-Monkey"
+    },
+    "overview": {
+      "en": "After a high-profile political assassination goes sideways, an injured hitman hides out amongst a tribe of snow monkeys in the mountains of Japan.",
+      "fa": "داستان یک میمون سفید رنگ تنها، که به کمک یک روح تبهکار و بدجنس دست به کارهای خطرناکی می زند و وارد دنیای جرم و جنایت می شود و..."
+    },
+    "releaseDate": "2021-11-17",
+    "year": 2021,
+    "tagline": "Revenge was only the beginning.",
+    "poster": "assets/images/posters/hit-monkey-2021.jpg",
+    "backdrop": "assets/images/backdrops/hit-monkey-2021.jpg",
+    "ratings": {
+      "tmdb": 7.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 215
+    },
+    "runtime": null,
+    "episodeRuntime": 27,
+    "seasons": 2,
+    "episodes": 20,
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "directors": [
+      "Will Speck",
+      "Josh Gordon"
+    ],
+    "cast": [
+      {
+        "name": "Fred Tatasciore",
+        "character": "Monkey (voice)"
+      },
+      {
+        "name": "Jason Sudeikis",
+        "character": "Bryce (voice)"
+      },
+      {
+        "name": "Olivia Munn",
+        "character": "Akiko (voice)"
+      },
+      {
+        "name": "Ally Maki",
+        "character": "Haruka (voice)"
+      },
+      {
+        "name": "George Takei",
+        "character": "Shinji (voice)"
+      },
+      {
+        "name": "Nobi Nakanishi",
+        "character": "Ito (voice)"
+      }
+    ],
+    "imdbId": "tt9811316",
+    "tmdbUrl": "https://www.themoviedb.org/tv/133903-marvel-s-hit-monkey",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 101
+  },
+  {
+    "key": "i-am-groot-2022",
+    "tmdbId": 232125,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "I Am Groot",
+      "fa": "من گروت هستم",
+      "original": "I Am Groot"
+    },
+    "overview": {
+      "en": "There's no guarding the galaxy from this mischievous toddler! Get ready as Baby Groot takes center stage in his very own collection of shorts, exploring his glory days growing up and getting into trouble among the stars.",
+      "fa": "There's no guarding the galaxy from this mischievous toddler! Get ready as Baby Groot takes center stage in his very own collection of shorts, exploring his glory days growing up and getting into trouble among the stars."
+    },
+    "releaseDate": "2022-08-10",
+    "year": 2022,
+    "tagline": "A hero of few words returns.",
+    "poster": "assets/images/posters/i-am-groot-2022.jpg",
+    "backdrop": "assets/images/backdrops/i-am-groot-2022.jpg",
+    "ratings": {
+      "tmdb": 7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 577
+    },
+    "runtime": null,
+    "episodeRuntime": 6,
+    "seasons": 2,
+    "episodes": 10,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Vin Diesel",
+        "character": "Baby Groot (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Terri Douglas",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      },
+      {
+        "name": "Jeffrey Wright",
+        "character": "The Watcher (voice)"
+      },
+      {
+        "name": "Dee Bradley Baker",
+        "character": "Terma Baby Bird (voice)"
+      }
+    ],
+    "imdbId": "tt13623148",
+    "tmdbUrl": "https://www.themoviedb.org/tv/232125-i-am-groot",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 109
+  },
+  {
+    "key": "moon-girl-devil-dinosaur-2023",
+    "tmdbId": 92788,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "Marvel Animation",
+    "franchise": "Marvel Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel's Moon Girl and Devil Dinosaur",
+      "fa": "Marvel's Moon Girl and Devil Dinosaur",
+      "original": "Marvel's Moon Girl and Devil Dinosaur"
+    },
+    "overview": {
+      "en": "After 13-year-old super-genius Lunella accidentally brings ten-ton T-Rex, Devil Dinosaur into present-day New York City via a time vortex, the duo works together to protect the city's Lower East Side from danger.",
+      "fa": "After 13-year-old super-genius Lunella accidentally brings ten-ton T-Rex, Devil Dinosaur into present-day New York City via a time vortex, the duo works together to protect the city's Lower East Side from danger."
+    },
+    "releaseDate": "2023-02-10",
+    "year": 2023,
+    "tagline": "Watch me shine.",
+    "poster": "assets/images/posters/moon-girl-devil-dinosaur-2023.jpg",
+    "backdrop": "assets/images/backdrops/moon-girl-devil-dinosaur-2023.jpg",
+    "ratings": {
+      "tmdb": 7.4,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 45
+    },
+    "runtime": null,
+    "episodeRuntime": 24,
+    "seasons": 2,
+    "episodes": 40,
+    "genres": [
+      "Animation",
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Diamond White",
+        "character": "Moon Girl / Lunella (voice)"
+      },
+      {
+        "name": "Fred Tatasciore",
+        "character": "Devil Dinosaur (voice)"
+      },
+      {
+        "name": "Alfre Woodard",
+        "character": "Mimi (voice)"
+      },
+      {
+        "name": "Gary Anthony Williams",
+        "character": "Pops (voice)"
+      },
+      {
+        "name": "Sasheer Zamata",
+        "character": "Adria (voice)"
+      },
+      {
+        "name": "Jermaine Fowler",
+        "character": "James Jr. (voice)"
+      }
+    ],
+    "imdbId": "tt8041658",
+    "tmdbUrl": "https://www.themoviedb.org/tv/92788-marvel-s-moon-girl-and-devil-dinosaur",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 114
+  },
+  {
+    "key": "spider-man-across-the-spider-verse-2023",
+    "tmdbId": 569094,
+    "type": "movie",
+    "format": "movie",
+    "animation": true,
+    "category": "Spider-Verse",
+    "universe": "Spider-Verse",
+    "franchise": "Spider-Verse",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Spider-Man: Across the Spider-Verse",
+      "fa": "مرد عنکبوتی: در میان دنیای عنکبوتی",
+      "original": "Spider-Man: Across the Spider-Verse"
+    },
+    "overview": {
+      "en": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+      "fa": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+    },
+    "releaseDate": "2023-05-31",
+    "year": 2023,
+    "tagline": "It's how you wear the mask that matters.",
+    "poster": "assets/images/posters/spider-man-across-the-spider-verse-2023.jpg",
+    "backdrop": "assets/images/backdrops/spider-man-across-the-spider-verse-2023.jpg",
+    "ratings": {
+      "tmdb": 8.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 9691
+    },
+    "runtime": 140,
+    "episodeRuntime": null,
+    "seasons": null,
+    "episodes": null,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Joaquim Dos Santos",
+      "Kemp Powers",
+      "Justin K. Thompson"
+    ],
+    "cast": [
+      {
+        "name": "Shameik Moore",
+        "character": "Miles Morales (voice)"
+      },
+      {
+        "name": "Hailee Steinfeld",
+        "character": "Gwen Stacy (voice)"
+      },
+      {
+        "name": "Oscar Isaac",
+        "character": "Miguel O'Hara (voice)"
+      },
+      {
+        "name": "Brian Tyree Henry",
+        "character": "Jeff Morales (voice)"
+      },
+      {
+        "name": "Luna Lauren Vélez",
+        "character": "Rio Morales (voice)"
+      },
+      {
+        "name": "Jake Johnson",
+        "character": "Peter B. Parker (voice)"
+      }
+    ],
+    "imdbId": "tt9362722",
+    "tmdbUrl": "https://www.themoviedb.org/movie/569094-spider-man-across-the-spider-verse",
+    "chronoOrder": 3302,
+    "chronoGroup": "2023",
+    "releaseOrder": 117
+  },
+  {
+    "key": "x-men-97-2024",
+    "tmdbId": 138502,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "X-Men Universe",
+    "franchise": "X-Men Animation",
+    "mcu": false,
+    "phase": null,
+    "saga": null,
+    "featured": true,
+    "title": {
+      "en": "X-Men '97",
+      "fa": "مردان ایکس ۹۷",
+      "original": "X-Men '97"
+    },
+    "overview": {
+      "en": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
+      "fa": "گروهی از انسان ها که از توانایی و قدرت های عجیب و غریبی برخوردار هستند، مجبور می شوند از جهان در برابر خطرات محافظت کنند و با چالش های غیرمنتظره ای روبرو شوند و..."
+    },
+    "releaseDate": "2024-03-20",
+    "year": 2024,
+    "tagline": "New episodes. New era.",
+    "poster": "assets/images/posters/x-men-97-2024.jpg",
+    "backdrop": "assets/images/backdrops/x-men-97-2024.jpg",
+    "ratings": {
+      "tmdb": 8.7,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 942
+    },
+    "runtime": null,
+    "episodeRuntime": 34,
+    "seasons": 2,
+    "episodes": 19,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Terri Douglas",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Ray Chase",
+        "character": "Cyclops (voice), Cyclops / Russian Judge (voice), Cyclops / Weatherman (voice)"
+      },
+      {
+        "name": "Jennifer Hale",
+        "character": "Jean Grey (voice), Jean Grey / Madelyne (voice), Jean Grey / Wolfsbane (voice), Jean Grey / Computer (voice) and 5 more..."
+      },
+      {
+        "name": "Matthew Wood",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "George Buza",
+        "character": "Beast (voice)"
+      },
+      {
+        "name": "Ross Marquand",
+        "character": "Professor X (voice), Professor X / Apocalypse (voice), Apocalypse (voice), Professor X / Demonic Xavier (voice) and 1 more..."
+      }
+    ],
+    "imdbId": "tt16026746",
+    "tmdbUrl": "https://www.themoviedb.org/tv/138502-x-men-97",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 122
+  },
+  {
+    "key": "friendly-neighborhood-spider-man-2025",
+    "tmdbId": 138503,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Your Friendly Neighborhood Spider-Man",
+      "fa": "مرد عنکبوتی دوست خوب محله شما",
+      "original": "Your Friendly Neighborhood Spider-Man"
+    },
+    "overview": {
+      "en": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "fa": "انیمیشن سریالی «مرد عنکبوتی محله دوستانه شما» داستان پیتر پارکر را در ابتدای مسیر تبدیل‌شدن به مرد عنکبوتی روایت می‌کند. این مجموعه در یک خط زمانی موازی با دنیای سینمایی مارول (MCU) جریان دارد، جایی که نورمن آزبورن به‌جای تونی استارک نقش مربی پیتر را ایفا می‌کند."
+    },
+    "releaseDate": "2025-01-29",
+    "year": 2025,
+    "tagline": "Meet the new hero on the block.",
+    "poster": "assets/images/posters/friendly-neighborhood-spider-man-2025.jpg",
+    "backdrop": "assets/images/backdrops/friendly-neighborhood-spider-man-2025.jpg",
+    "ratings": {
+      "tmdb": 7.8,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 317
+    },
+    "runtime": null,
+    "episodeRuntime": 32,
+    "seasons": 2,
+    "episodes": 20,
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Hudson Thames",
+        "character": "Peter Parker / Spider-Man (voice)"
+      },
+      {
+        "name": "Cathy Ang",
+        "character": "Pearl Pangan (voice)"
+      },
+      {
+        "name": "Arthur Ortiz",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Diamond White",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Griffin Puatu",
+        "character": "Additional Voices (voice)"
+      },
+      {
+        "name": "Isabella Acres",
+        "character": "Additional Voices (voice)"
+      }
+    ],
+    "imdbId": "tt16027074",
+    "tmdbUrl": "https://www.themoviedb.org/tv/138503-your-friendly-neighborhood-spider-man",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 127
+  },
+  {
+    "key": "marvel-zombies-2025",
+    "tmdbId": 138505,
+    "type": "tv",
+    "format": "series",
+    "animation": true,
+    "category": "Marvel Animation",
+    "universe": "MCU",
+    "franchise": "Marvel Cinematic Universe",
+    "mcu": true,
+    "phase": null,
+    "saga": null,
+    "featured": false,
+    "title": {
+      "en": "Marvel Zombies",
+      "fa": "زامبی های مارول",
+      "original": "Marvel Zombies"
+    },
+    "overview": {
+      "en": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+      "fa": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world."
+    },
+    "releaseDate": "2025-09-24",
+    "year": 2025,
+    "tagline": "Who will save us from our heroes?",
+    "poster": "assets/images/posters/marvel-zombies-2025.jpg",
+    "backdrop": "assets/images/backdrops/marvel-zombies-2025.jpg",
+    "ratings": {
+      "tmdb": 7.3,
+      "imdb": null,
+      "imdbVotes": null,
+      "votes": 456
+    },
+    "runtime": null,
+    "episodeRuntime": 34,
+    "seasons": 1,
+    "episodes": 4,
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animation",
+      "Action & Adventure"
+    ],
+    "directors": [],
+    "cast": [
+      {
+        "name": "Iman Vellani",
+        "character": "Kamala Khan (voice)"
+      },
+      {
+        "name": "Todd Williams",
+        "character": "Blade Knight (voice)"
+      },
+      {
+        "name": "David Harbour",
+        "character": "Alexei Shostakov / Red Guardian (voice)"
+      },
+      {
+        "name": "Simu Liu",
+        "character": "Shang-Chi (voice)"
+      },
+      {
+        "name": "Awkwafina",
+        "character": "Katy Chen (voice)"
+      },
+      {
+        "name": "Elizabeth Olsen",
+        "character": "Wanda Maximoff / The Red Queen (voice)"
+      }
+    ],
+    "imdbId": "tt16027014",
+    "tmdbUrl": "https://www.themoviedb.org/tv/138505-marvel-zombies",
+    "chronoOrder": null,
+    "chronoGroup": null,
+    "releaseOrder": 133
+  }
+]

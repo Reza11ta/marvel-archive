@@ -131,8 +131,8 @@ function buildPhases(records) {
 export function buildStats(records) {
   return {
     total: records.length,
-    movies: records.filter((record) => record.type === 'movie').length,
-    shows: records.filter((record) => record.type === 'tv').length,
+    movies: records.filter((record) => record.type === 'movie' && !record.animation).length,
+    shows: records.filter((record) => record.type === 'tv' && !record.animation).length,
     animation: records.filter((record) => record.animation).length,
     mcu: records.filter((record) => record.mcu).length,
   };

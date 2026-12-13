@@ -156,17 +156,20 @@
   .modal-shell { max-height: 100dvh; }
   .modal-hero { height: 200px; }
   .modal-body {
-    grid-template-columns: 92px minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
     gap: 14px;
     padding: 0 16px 26px;
-    margin-top: -46px;
+    margin-top: -52px;
   }
+  .modal-poster-wrap { width: 112px; align-self: center; }
+  .modal-main { width: 100%; }
   .modal-poster { border-radius: 10px; }
   .modal-main h2 { font-size: 1.35rem; }
   .modal-original { font-size: 0.7rem; }
   .modal-meta { gap: 4px; }
   .meta-pill { font-size: 0.6rem; padding: 3px 7px; }
-  .modal-overview { font-size: 0.82rem; grid-column: 1 / -1; }
+  .modal-overview { font-size: 0.82rem; }
   .modal-facts { grid-template-columns: 1fr; gap: 9px; }
   .modal-cast ul { gap: 4px; }
   .modal-cast li { font-size: 0.64rem; }

@@ -108,7 +108,7 @@ const catalog = [
   mcuShow('daredevil-born-again-2025', 'Daredevil: Born Again', 2025, 5, 1090, '2027'),
   mcuShow('ironheart-2025', 'Ironheart', 2025, 5, 1095, '2027'),
 
-  mcuMovie('fantastic-four-first-steps-2025', 'The Fantastic Four: First Steps', 2025, 6, 1100, '1960s · Earth-828', { featured: true }),
+  mcuMovie('fantastic-four-first-steps-2025', 'The Fantastic Four: First Steps', 2025, 6, 1100, '1960s · Earth-828', { featured: true, tmdbId: 617126, displayTitle: 'The Fantastic Four: First Steps' }),
 
   /* ---------------- MCU · Marvel Television (legacy) ---------------- */
   legacyShow('agents-of-shield-2013', "Marvel's Agents of S.H.I.E.L.D.", 2013, 450, '2013–2020'),
@@ -181,8 +181,8 @@ const catalog = [
   other('hulk-2003', 'Hulk', 2003, 'Other Marvel Adaptations', 'Other Marvel Adaptations', { chronoOrder: 3801, chronoGroup: '2003' }),
 
   /* ---------------- Marvel Animation · films ---------------- */
-  animatedMovie('ultimate-avengers-2006', 'Ultimate Avengers', 2006),
-  animatedMovie('ultimate-avengers-2-2006', 'Ultimate Avengers 2', 2006),
+  animatedMovie('ultimate-avengers-2006', 'Ultimate Avengers', 2006, { tmdbId: 14609 }),
+  animatedMovie('ultimate-avengers-2-2006', 'Ultimate Avengers 2', 2006, { tmdbId: 14611 }),
   animatedMovie('doctor-strange-sorcerer-supreme-2007', 'Doctor Strange: The Sorcerer Supreme', 2007),
   animatedMovie('next-avengers-2008', 'Next Avengers: Heroes of Tomorrow', 2008),
   animatedMovie('hulk-vs-2009', 'Hulk Vs', 2009),
@@ -198,7 +198,7 @@ const catalog = [
   animatedShow('iron-man-armored-adventures-2009', 'Iron Man: Armored Adventures', 2009),
   animatedShow('avengers-earths-mightiest-heroes-2010', "The Avengers: Earth's Mightiest Heroes", 2010),
   animatedShow('ultimate-spider-man-2012', 'Ultimate Spider-Man', 2012, { franchise: 'Spider-Man Animation' }),
-  animatedShow('avengers-assemble-2013', 'Avengers Assemble', 2013),
+  animatedShow('avengers-assemble-2013', 'Avengers Assemble', 2013, { tmdbId: 59427, displayTitle: "Marvel's Avengers Assemble" }),
   animatedShow('hulk-agents-of-smash-2013', 'Hulk and the Agents of S.M.A.S.H.', 2013),
   animatedShow('guardians-galaxy-animated-2015', "Marvel's Guardians of the Galaxy", 2015),
   animatedShow('marvels-spider-man-2017', "Marvel's Spider-Man", 2017, { franchise: 'Spider-Man Animation' }),

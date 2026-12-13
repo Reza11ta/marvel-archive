@@ -8,7 +8,7 @@ The design takes its atmosphere from oxidised emerald, brushed metal and near-bl
 
 ## Highlights
 
-- Curated archive of 130+ Marvel productions from 1998 onward.
+- Curated archive of 133 Marvel productions from 1998 to 2025.
 - MCU phases assigned only to MCU live-action productions; animations keep their own category.
 - Separate universes: MCU, Marvel Television, Fox X-Men, Sony's Spider-Man Universe, Spider-Verse, Raimi trilogy, Amazing Spider-Man, Fantastic Four, Blade, Marvel Knights and more.
 - Search across English and Persian titles, cast, directors, genres and universes.
@@ -89,9 +89,11 @@ Create a local `.env.local` file in the project root:
 TMDB_BEARER_TOKEN=your_v4_read_access_token
 # or, as a fallback:
 TMDB_API_KEY=your_v3_api_key
+# optional, for IMDb ratings
+OMDB_API_KEY=your_omdb_key
 ```
 
-The legacy variable name `API_Read_Access_Token` in a root `.env` file is also supported.
+The legacy variable name `API_Read_Access_Token` in a root `.env` file is also supported. `OMDB_API_KEY` is optional: when present, the web collector enriches records with IMDb ratings from OMDb; without it, IMDb ratings stay `null` while TMDB ratings remain complete.
 
 Then:
 
@@ -109,7 +111,7 @@ The collector:
 - retries failed requests, handles rate limits, caches website pages, and never hardcodes credentials;
 - writes `data/*.json` plus `data/collection-report.json` with failures, warnings and missing assets.
 
-`scripts/collect.js` is the primary API path. `scripts/collect-web.js` is a resilient fallback for networks where `api.themoviedb.org` is unreachable: it reads the same official TMDB pages and writes an identical schema.
+`scripts/collect.js` is the primary API path. `scripts/collect-web.js` is a resilient fallback for networks where `api.themoviedb.org` is unreachable: it reads the same official TMDB pages through Google’s translate proxy, never sends TMDB credentials to a third party, caches pages, supports resumable checkpoints, and writes an identical schema. Use `FRESH=1 npm run collect:web` to ignore the checkpoint and rebuild from scratch.
 
 ### GitHub Actions
 
@@ -143,9 +145,9 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 - Metadata and artwork originate from [The Movie Database (TMDB)](https://www.themoviedb.org/).
 - Marvel characters, titles and artwork belong to their respective rights holders. This is a non-commercial personal portfolio project.
-- IMDb ratings are included when the collection environment can reach IMDb; otherwise the field is `null` and the report records the limitation.
+- IMDb ratings are included when an `OMDB_API_KEY` is configured; otherwise the field is `null` and `data/collection-report.json` records the limitation. TMDB ratings are always included.
 - Some Persian titles or overviews may fall back to English if TMDB has no Persian translation.
-- The archive is curated, not exhaustive.
+- The archive is curated, not exhaustive. Persian titles and overviews fall back to English when TMDB has no Persian translation.
 
 ## Credits
 

@@ -19,3 +19,6 @@ Thumbs.db
 .idea/
 # Local collector cache
 .cache/
+# Local QA screenshots
+shot-*.png
+tmp-*.png

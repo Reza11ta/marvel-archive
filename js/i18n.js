@@ -61,6 +61,7 @@ const STRINGS = {
     'phases.infinity': 'The Infinity Saga',
     'phases.multiverse': 'The Multiverse Saga',
     'phases.titles': '{count} titles',
+    'phases.titleOne': '1 title',
     'phases.explore': 'Explore phase',
     'universes.kicker': 'Beyond one timeline',
     'universes.title': 'Separate worlds, separate rules.',
@@ -177,6 +178,7 @@ const STRINGS = {
     'phases.infinity': 'ساگای بی‌نهایت',
     'phases.multiverse': 'ساگای مولتی‌ورس',
     'phases.titles': '{count} عنوان',
+    'phases.titleOne': '۱ عنوان',
     'phases.explore': 'دیدن فاز',
     'universes.kicker': 'فراتر از یک خط زمانی',
     'universes.title': 'دنیاهای جدا، قواعد جدا.',
@@ -287,6 +289,29 @@ const GENRE_LABELS = {
   'Documentary': 'مستند',
 };
 
+
+const FRANCHISE_LABELS = {
+  'Raimi Trilogy': { en: 'Raimi Trilogy', fa: 'سه‌گانه ریمی' },
+  'Amazing Spider-Man': { en: 'Amazing Spider-Man', fa: 'مرد عنکبوتی شگفت‌انگیز' },
+  'Fantastic Four': { en: 'Fantastic Four', fa: 'چهار شگفت‌انگیز' },
+  'Blade': { en: 'Blade', fa: 'بلید' },
+  'Marvel Knights': { en: 'Marvel Knights', fa: 'شوالیه‌های مارول' },
+  'Ghost Rider': { en: 'Ghost Rider', fa: 'گوست رایدر' },
+  'X-Men Television': { en: 'X-Men Television', fa: 'تلویزیون مردان ایکس' },
+  'X-Men Animation': { en: 'X-Men Animation', fa: 'انیمیشن مردان ایکس' },
+  'Spider-Man Animation': { en: 'Spider-Man Animation', fa: 'انیمیشن مرد عنکبوتی' },
+  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول' },
+  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس' },
+  "Sony's Spider-Man Universe": { en: "Sony's Spider-Man Universe", fa: 'دنیای مرد عنکبوتی سونی' },
+  'Marvel Cinematic Universe': { en: 'Marvel Cinematic Universe', fa: 'دنیای سینمایی مارول' },
+  'Marvel Television': { en: 'Marvel Television', fa: 'تلویزیون مارول' },
+  'Fox X-Men': { en: 'Fox X-Men', fa: 'مردان ایکس فاکس' },
+};
+
+const CHRONO_SPECIAL = {
+  'TVA / Outside Time': 'TVA / خارج از زمان',
+  '1960s · Earth-828': 'دهه ۱۹۶۰ · زمین ۸۲۸',
+};
 const SAGA_LABELS = {
   'The Infinity Saga': { en: 'The Infinity Saga', fa: 'ساگای بی‌نهایت' },
   'The Multiverse Saga': { en: 'The Multiverse Saga', fa: 'ساگای مولتی‌ورس' },
@@ -376,6 +401,21 @@ export function genreLabel(value, lang = currentLang) {
   return lang === 'fa' ? GENRE_LABELS[value] || value : value;
 }
 
+
+export function franchiseLabel(value, lang = currentLang) {
+  if (!value) return t('misc.noData');
+  const entry = FRANCHISE_LABELS[value] || UNIVERSE_LABELS[value];
+  return entry ? entry[lang] || entry.en : value;
+}
+
+export function chronoLabel(value, lang = currentLang) {
+  if (!value) return t('misc.noData');
+  if (lang !== 'fa') return value;
+  if (CHRONO_SPECIAL[value]) return CHRONO_SPECIAL[value];
+  const decade = value.match(/^(\d{4})s$/);
+  if (decade) return `دهه ${formatNumber(decade[1], 'fa')}`;
+  return value.replace(/\d+/g, (number) => formatNumber(number, 'fa'));
+}
 export function sagaLabel(value, lang = currentLang) {
   if (!value) return t('misc.noData');
   const entry = SAGA_LABELS[value];
@@ -414,4 +454,5 @@ export function applyStaticTranslations() {
   });
 }
 
-export { STRINGS, UNIVERSE_LABELS, GENRE_LABELS };
+export { STRINGS, UNIVERSE_LABELS, GENRE_LABELS, FRANCHISE_LABELS };
+

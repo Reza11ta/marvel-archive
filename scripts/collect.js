@@ -102,6 +102,17 @@ async function tmdb(endpoint, params = {}) {
 }
 
 async function findMatch(entry) {
+  if (entry.tmdbId) {
+    return {
+      result: {
+        id: entry.tmdbId,
+        title: entry.title,
+        release_date: `${entry.year}-01-01`,
+        first_air_date: `${entry.year}-01-01`,
+      },
+      warning: [],
+    };
+  }
   const isTv = entry.type === 'tv';
   const data = await tmdb(isTv ? '/search/tv' : '/search/movie', {
     query: entry.title,
@@ -238,7 +249,7 @@ async function processEntry(entry, state) {
   const fa = translations.find((t) => t.iso_639_1 === 'fa' && (t.data?.title || t.data?.name)) ||
     translations.find((t) => t.iso_639_1 === 'fa');
 
-  const titleEn = (isTv ? details.name : details.title) || entry.title;
+  const titleEn = entry.displayTitle || (isTv ? details.name : details.title) || entry.title;
   const originalTitle = (isTv ? details.original_name : details.original_title) || titleEn;
   const overviewEn = (details.overview || '').trim();
   const titleFa = pickName(fa, titleEn);

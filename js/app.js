@@ -514,6 +514,22 @@ function bindEvents() {
 
 }
 
+function initBackToTop() {
+  const button = $('#to-top');
+  if (!button) return;
+  const toggle = () => {
+    const visible = window.scrollY > 620;
+    button.classList.toggle('is-visible', visible);
+    button.tabIndex = visible ? 0 : -1;
+    button.setAttribute('aria-hidden', String(!visible));
+  };
+  toggle();
+  window.addEventListener('scroll', toggle, { passive: true });
+  button.addEventListener('click', () => {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  });
+}
 function initReveal() {
   const elementsToReveal = $$('.reveal');
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -569,6 +585,7 @@ function init() {
   updateLangButtons();
   readUrlState();
   bindEvents();
+  initBackToTop();
   initReveal();
   load();
 }

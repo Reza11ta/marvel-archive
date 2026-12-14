@@ -96,6 +96,41 @@
 
 
 .library-section { padding-top: 26px; }
+.to-top {
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid var(--line-mid);
+  border-radius: 50%;
+  background: rgba(7, 17, 12, 0.86);
+  color: var(--accent-bright);
+  box-shadow: 0 16px 32px -18px rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px) scale(0.94);
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), visibility 0.3s, border-color 0.25s, background 0.25s;
+}
+.to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.to-top:hover {
+  border-color: var(--line-strong);
+  background: rgba(15, 33, 23, 0.95);
+  transform: translateY(-2px);
+}
+.to-top:active { transform: translateY(0); }
+.to-top:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+.to-top svg { width: 20px; height: 20px; }
 .site-footer { padding: 18px 14px 24px; text-align: center; }
 .credit {
   color: var(--text-soft);

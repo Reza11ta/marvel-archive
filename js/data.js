@@ -47,8 +47,8 @@ function normalizeRecord(record) {
 
   return {
     ...record,
-    title: { en: title.en || '', fa: title.fa || '', original: title.original || title.en || '' },
-    overview: { en: overview.en || '', fa: overview.fa || '' },
+    title: { en: title.en || '', fa: title.fa || '', de: title.de || '', original: title.original || title.en || '' },
+    overview: { en: overview.en || '', fa: overview.fa || '', de: overview.de || '' },
     cast,
     genres,
     directors,

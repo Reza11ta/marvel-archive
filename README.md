@@ -157,7 +157,7 @@ Release order is based on real release dates. Chronological order is a curated, 
 
 `npm run validate` checks all records for complete trilingual titles and overviews, duplicate IDs/keys and local artwork availability.
 
-Focused browser checks passed for EN/FA/DE search, combined filters, all five sorting modes, reset and empty states, phase/universe shortcuts, modal opening/closing and focus restoration, language persistence, deep links, loading retry and reduced motion. All 31 animations remain accessible. The five requested featured backdrops were checked on desktop and touch mobile. All three languages were checked at widths of 320, 375, 390, 640, 768, 1024 and 1440 pixels with no horizontal overflow. The fixed language dock, back-to-top button, footer creator links and MCU phase numerals were also verified.
+Focused browser checks passed for EN/FA/DE search, combined filters, all five sorting modes, reset and empty states, phase/universe shortcuts, modal opening/closing and focus restoration, language persistence, deep links, loading retry and reduced motion. All 31 animations remain accessible. The five requested featured backdrops were checked on desktop and touch mobile. All three languages were checked at widths of 320, 390, 768 and 1440 pixels with no horizontal overflow. The fixed language dock, back-to-top button, footer creator links and MCU phase numerals were also verified.
 
 ## Credits
 

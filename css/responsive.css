@@ -93,7 +93,7 @@
   .phase-card { min-height: 174px; padding: 18px; }
   .phase-number { font-size: 3rem; }
   .phase-name { margin-top: 14px; font-size: 1.08rem; }
-  .universe-grid { grid-template-columns: 1fr; gap: 10px; }
+
   .universe-card { min-height: 138px; padding: 15px; }
   .universe-title { font-size: 1rem; }
 
@@ -150,4 +150,7 @@
   .filter-chip { font-size: 0.72rem; padding-block: 3px; }
   .filter-chip button { width: 28px; height: 28px; font-size: 0.95rem; }
   .search-clear { width: 34px; height: 34px; }
+}
+@media (max-width: 479px) {
+  .universe-grid { grid-template-columns: 1fr; gap: 10px; }
 }

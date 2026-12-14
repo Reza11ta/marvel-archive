@@ -23,7 +23,7 @@ index.html
 css/          base, layout, components, responsive
 js/           app, data, i18n, render, modal
 data/         movies, tv-shows, animations, collections, meta
-assets/       fonts, posters, backdrops
+assets/       fonts, posters, backdrops, thumbnails
 scripts/      catalog, collectors, validator, local server
 .github/      TMDB collection workflow
 ```

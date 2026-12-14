@@ -103,9 +103,12 @@ function pickPosters(records, count = 4) {
 
 function stripMarkup(records, count = 5) {
   return pickPosters(records, count)
-    .map((record) => record.posterPath
-      ? `<img src="${escapeHtml(record.posterPath)}" alt="" width="42" height="63" loading="lazy" decoding="async">`
-      : '<span class="strip-ph"></span>')
+    .map((record) => {
+      const src = record.posterPath ? record.posterPath.replace('/posters/', '/thumbs/') : '';
+      return src
+        ? `<img src="${escapeHtml(src)}" alt="" width="42" height="63" loading="lazy" decoding="async">`
+        : '<span class="strip-ph"></span>';
+    })
     .join('');
 }
 

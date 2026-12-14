@@ -56,8 +56,7 @@ The design takes its atmosphere from oxidised emerald, brushed metal and near-bl
 │   ├── fonts/
 │   └── images/
 │       ├── posters/
-│       ├── backdrops/
-│       └── tmdb-logo.svg
+│       └── backdrops/
 ├── scripts/
 │   ├── catalog.js        # curated list of titles
 │   ├── collect.js        # TMDB API collector
@@ -144,7 +143,7 @@ Release order is based on real release dates. Chronological order is a curated, 
 
 ## Attribution and limitations
 
-This product uses the TMDB API but is not endorsed or certified by TMDB.
+- Interface attribution to TMDB was removed at the project owner's request; metadata and artwork are still sourced from TMDB.
 
 - Metadata and artwork originate from [The Movie Database (TMDB)](https://www.themoviedb.org/).
 - Marvel characters, titles and artwork belong to their respective rights holders. This is a non-commercial personal portfolio project.
@@ -161,4 +160,3 @@ Focused browser checks passed for bilingual search, combined filters, all five s
 ## Credits
 
 Made with ☕ by [Reza Tavakoli](https://reza11ta.github.io/portfolio/).
-

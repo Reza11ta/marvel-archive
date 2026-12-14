@@ -99,26 +99,6 @@
   transition: transform 0.25s, opacity 0.25s;
 }
 .credit a:hover::after { transform: scaleX(1); opacity: 0.8; }
-.credit-fa { display: none; }
-html[lang='fa'] .credit-en { display: none; }
-html[lang='fa'] .credit-fa { display: block; }
-
-.attribution {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  color: var(--muted);
-  font-size: 0.7rem;
-  line-height: 1.55;
-}
-.attribution img {
-  flex: none;
-  width: 40px;
-  height: auto;
-  opacity: 0.85;
-  filter: invert(1);
-  margin-top: 1px;
-}
-
-.attribution { justify-content: center; align-items: center; padding-block: 18px 0; }
-.attribution p { max-width: 76ch; }
+.credit-fa, .credit-de { display: none; }
+html[lang='fa'] .credit-en, html[lang='de'] .credit-en { display: none; }
+html[lang='fa'] .credit-fa, html[lang='de'] .credit-de { display: block; }

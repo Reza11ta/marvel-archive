@@ -1,6 +1,6 @@
 # MARVEL ARCHIVE
 
-A premium, bilingual (English / Persian) cinematic library of Marvel films, television series and animation — built as a static website with **HTML5, vanilla CSS and vanilla JavaScript**.
+A premium, trilingual (English / Persian / German) cinematic library of Marvel films, television series and animation — built as a static website with **HTML5, vanilla CSS and vanilla JavaScript**.
 
 The design takes its atmosphere from oxidised emerald, brushed metal and near-black cinematic light. It is an independent, personal portfolio project and is **not** affiliated with Marvel Studios, The Walt Disney Company or TMDB.
 
@@ -11,15 +11,17 @@ The design takes its atmosphere from oxidised emerald, brushed metal and near-bl
 - Curated archive of 133 Marvel productions from 1998 to 2025.
 - MCU phases assigned only to MCU live-action productions; animations keep their own category.
 - Separate universes: MCU, Marvel Television, Fox X-Men, Sony's Spider-Man Universe, Spider-Verse, Raimi trilogy, Amazing Spider-Man, Fantastic Four, Blade, Marvel Knights and more.
-- Search across English and Persian titles, cast, directors, genres and universes.
+- Search across English, Persian and German titles, cast, directors, genres and universes.
 - Filters for type, universe, MCU phase, year and genre; five sort modes including release order and in-universe chronology.
 - Cinematic detail modal with backdrop, poster, overview, cast, crew, runtime, seasons/episodes and timeline.
 - Complete RTL Persian interface with locally hosted Vazirmatn, plus local Sora and Manrope.
+- German and English use a polished LTR layout; a fixed language dock keeps EN / FA / DE reachable while scrolling.
 - Local JSON data and locally downloaded artwork. **No API calls are made when the site is used.**
 - Responsive layouts, lazy images, reduced-motion support, keyboard-friendly controls.
+- Fixed language dock, back-to-top button and refined MCU phase numerals with English digits in every language.
 - Compact archive-first interface with no navigation bar or hero; animations remain in the main library rather than a separate section.
 - Featured cards use local landscape backdrops with titles below the artwork; readable badges distinguish movies, TV series and animation.
-- All 133 productions have English and Persian titles and overviews. Missing translations were completed manually from the existing English summaries.
+- All 133 productions have English, Persian and German titles and overviews, written for natural, conversational reading.
 
 ## Technology
 
@@ -133,9 +135,9 @@ The project is fully static and uses relative paths, so no base-path configurati
 
 Each record contains:
 
-`key`, `tmdbId`, `type`, `format`, `animation`, `category`, `universe`, `franchise`, `mcu`, `phase`, `saga`, `featured`, `title { en, fa, original }`, `overview { en, fa }`, `releaseDate`, `year`, `tagline`, `poster`, `backdrop`, `ratings { tmdb, imdb, votes }`, `runtime`, `episodeRuntime`, `seasons`, `episodes`, `genres`, `directors`, `cast`, `imdbId`, `tmdbUrl`, `chronoOrder`, `chronoGroup`, `releaseOrder`.
+`key`, `tmdbId`, `type`, `format`, `animation`, `category`, `universe`, `franchise`, `mcu`, `phase`, `saga`, `featured`, `title { en, fa, de, original }`, `overview { en, fa, de }`, `releaseDate`, `year`, `tagline`, `poster`, `backdrop`, `ratings { tmdb, imdb, votes }`, `runtime`, `episodeRuntime`, `seasons`, `episodes`, `genres`, `directors`, `cast`, `imdbId`, `tmdbUrl`, `chronoOrder`, `chronoGroup`, `releaseOrder`.
 
-All current records contain both languages. Title and overview helpers also handle blank or whitespace-only values, using another available language or a localized message. Missing images render a designed poster placeholder rather than an empty card.
+All current records contain all three languages. Title and overview helpers also handle blank or whitespace-only values, using another available language or a localized message. Missing images render a designed poster placeholder rather than an empty card.
 
 ## Chronology notes
 
@@ -153,9 +155,9 @@ Release order is based on real release dates. Chronological order is a curated, 
 
 ## Refinement verification
 
-`npm run validate` checks all records for complete bilingual titles and overviews, duplicate IDs/keys and local artwork availability.
+`npm run validate` checks all records for complete trilingual titles and overviews, duplicate IDs/keys and local artwork availability.
 
-Focused browser checks passed for bilingual search, combined filters, all five sorting modes, reset and empty states, phase/universe shortcuts, modal opening/closing and focus restoration, language persistence, deep links, loading retry and reduced motion. All 31 animations remain accessible. The five requested featured backdrops were checked on desktop and touch mobile. Both languages were checked at widths of 320, 375, 390, 640, 768, 1024 and 1440 pixels with no horizontal overflow. Footer links and separate TMDB attribution were also verified.
+Focused browser checks passed for EN/FA/DE search, combined filters, all five sorting modes, reset and empty states, phase/universe shortcuts, modal opening/closing and focus restoration, language persistence, deep links, loading retry and reduced motion. All 31 animations remain accessible. The five requested featured backdrops were checked on desktop and touch mobile. All three languages were checked at widths of 320, 375, 390, 640, 768, 1024 and 1440 pixels with no horizontal overflow. The fixed language dock, back-to-top button, footer creator links and MCU phase numerals were also verified.
 
 ## Credits
 

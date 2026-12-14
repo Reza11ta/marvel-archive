@@ -25,6 +25,7 @@ let missingBackdrops = 0;
 let missingFa = 0;
 let missingEnglish = 0;
 let missingPersianTitles = 0;
+let missingGerman = 0;
 
 for (const record of records) {
   if (!record.key || !record.tmdbId || !record.title?.en) {
@@ -58,6 +59,11 @@ for (const record of records) {
     missingFa += 1;
     errors += 1;
   }
+  if (!record.title?.de?.trim() || !record.overview?.de?.trim()) {
+    console.error(`Missing German title or overview: ${record.key}`);
+    missingGerman += 1;
+    errors += 1;
+  }
 }
 
 const stats = {
@@ -72,6 +78,7 @@ const stats = {
   missingFa,
   missingPersianTitles,
   missingEnglish,
+  missingGerman,
   errors,
 };
 console.log(JSON.stringify(stats, null, 2));

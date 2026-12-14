@@ -111,12 +111,10 @@ function stripMarkup(records, count = 5) {
 
 export function renderPhases(container, collections, records) {
   const phases = collections?.phases?.length ? collections.phases : [1, 2, 3, 4, 5, 6].map((phase) => ({ phase, count: 0, keys: [] }));
-  const maxCount = Math.max(...phases.map((phase) => phase.count || 0), 1);
 
   container.innerHTML = phases
     .filter((phase) => phase.phase >= 1 && phase.phase <= 6)
     .map((phase) => {
-      const percent = Math.round(((phase.count || 0) / maxCount) * 100);
       const saga = phase.phase <= 3 ? t('phases.infinity') : t('phases.multiverse');
       const countLabel = phase.count === 1 ? t('phases.titleOne') : t('phases.titles', { count: formatNumber(phase.count || 0) });
       return `<button type="button" class="phase-card" data-phase="${phase.phase}" aria-label="${escapeHtml(`${phaseLabel(phase.phase)} — ${countLabel}`)}">
@@ -126,7 +124,6 @@ export function renderPhases(container, collections, records) {
         </span>
         <span class="phase-name">${escapeHtml(t('phases.cardName', { n: formatNumber(phase.phase, 'en') }))}</span>
         <span class="phase-saga">${escapeHtml(saga)}</span>
-        <span class="phase-bar" aria-hidden="true"><span style="--p:${percent}%"></span></span>
         <span class="phase-foot"><span>${escapeHtml(t('phases.explore'))}</span><span class="arrow" aria-hidden="true">→</span></span>
       </button>`;
     })

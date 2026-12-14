@@ -506,12 +506,14 @@ html[lang='fa'] .card-title {
   transform: translateY(-1px);
 }
 .phase-count {
-  padding: 3px 8px;
-  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border: 1px solid rgba(142, 240, 194, 0.26);
   border-radius: 999px;
-  color: var(--muted);
-  font-size: 0.75rem;
-  font-weight: 600;
+  background: rgba(47, 191, 130, 0.1);
+  color: var(--text-soft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   white-space: nowrap;
 }
 .phase-name {
@@ -528,27 +530,13 @@ html[lang='fa'] .card-title {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.phase-bar {
-  height: 3px;
-  margin-top: 18px;
-  padding-top: 0;
-  border-radius: 999px;
-  background: rgba(142, 240, 194, 0.08);
-  overflow: hidden;
-}
-.phase-bar span {
-  display: block;
-  height: 100%;
-  width: var(--p, 0%);
-  border-radius: inherit;
-  background: linear-gradient(90deg, #1f9c69, #8ef0c2);
-}
 .phase-foot {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-top: 10px;
+  margin-top: auto;
+  padding-top: 14px;
   color: var(--dim);
   font-size: 0.62rem;
 }
@@ -896,9 +884,6 @@ html[lang='fa'] .modal-overview { line-height: 2; }
 html[dir='rtl'] .card-year::after {
   background: linear-gradient(270deg, rgba(142, 240, 194, 0.24), transparent);
 }
-html[dir='rtl'] .phase-bar span {
-  background: linear-gradient(270deg, #1f9c69, #8ef0c2);
-}
 html[dir='rtl'] .universe-strip { transform: rotate(7deg); }
 html[dir='rtl'] .universe-card:hover .universe-strip { transform: rotate(5deg) translateY(-2px); }
 
@@ -907,8 +892,7 @@ html[dir='rtl'] .universe-card:hover .universe-strip { transform: rotate(5deg) t
 [hidden] { display: none !important; }
 body.modal-open { overflow: hidden; }
 .phase-name,
-.phase-saga,
-.phase-bar { display: block; }
+.phase-saga { display: block; }
 .phase-count { display: inline-flex; align-items: center; }
 
 @media (hover: none) {

@@ -1,4 +1,4 @@
-/* MARVEL ARCHIVE · bilingual dictionary and formatting helpers */
+/* MARVEL ARCHIVE · multilingual dictionary and formatting helpers */
 
 const STORAGE_KEY = 'marvel-archive-lang';
 
@@ -39,7 +39,6 @@ const STRINGS = {
     'library.chipGenre': 'Genre: {value}',
     'phases.kicker': "Marvel Cinematic Universe",
     'phases.title': "MCU phases",
-    'phases.subtitle': "Choose a phase to browse its live-action MCU titles.",
     'phases.cardName': 'Phase {n}',
     'phases.infinity': 'The Infinity Saga',
     'phases.multiverse': 'The Multiverse Saga',
@@ -74,7 +73,6 @@ const STRINGS = {
     'modal.episodeCount': '{n} episodes',
     'modal.noOverview': 'No synopsis is available for this title yet.',
     'modal.featured': 'Featured',
-    'footer.tmdb': 'This product uses the TMDB API but is not endorsed or certified by TMDB.',
     'sort.release': 'Release order',
     'sort.chrono': "Story timeline",
     'sort.newest': 'Newest first',
@@ -135,7 +133,6 @@ const STRINGS = {
     'library.chipGenre': 'ژانر: {value}',
     'phases.kicker': "دنیای سینمایی مارول",
     'phases.title': "فازهای مارول",
-    'phases.subtitle': "یک فاز را انتخاب کنید تا آثار غیرانیمیشنی آن را ببینید.",
     'phases.cardName': 'فاز {n}',
     'phases.infinity': "حماسهٔ بی‌نهایت",
     'phases.multiverse': "حماسهٔ چندجهانی",
@@ -170,7 +167,6 @@ const STRINGS = {
     'modal.episodeCount': '{n} قسمت',
     'modal.noOverview': "خلاصهٔ داستان هنوز در دسترس نیست.",
     'modal.featured': "برگزیده",
-    'footer.tmdb': "این محصول از API تی‌ام‌دی‌بی استفاده می‌کند، اما TMDB آن را تأیید نکرده است.",
     'sort.release': 'ترتیب انتشار',
     'sort.chrono': "ترتیب داستانی",
     'sort.newest': 'جدیدترین',
@@ -195,31 +191,150 @@ const STRINGS = {
     'library.type': 'نوع اثر',
     'library.removeFilter': 'حذف {value}',
   },
+  de: {
+    'a11y.skip': 'Zum Archiv springen',
+    'intro.random': 'Zufälliger Titel',
+    'library.kicker': 'Die Sammlung',
+    'library.title': 'Jede Geschichte. Ein Archiv.',
+    'library.subtitle': 'Filme, Serien und Animationen. Durchsuche das Archiv oder öffne einen Titel für Details.',
+    'library.searchLabel': 'Titel suchen',
+    'library.searchPlaceholder': 'Titel, Besetzung oder Universum suchen…',
+    'library.clearSearch': 'Suche löschen',
+    'library.all': 'Alle',
+    'library.movies': 'Filme',
+    'library.series': 'Serien',
+    'library.animation': 'Animation',
+    'library.universe': 'Universum',
+    'library.phase': 'MCU-Phase',
+    'library.year': 'Erscheinungsjahr',
+    'library.genre': 'Genre',
+    'library.sort': 'Sortieren',
+    'library.reset': 'Alles löschen',
+    'library.results': '{count} Titel',
+    'library.resultsOne': '1 Titel',
+    'library.showing': '{visible} von {total} angezeigt',
+    'library.emptyTitle': 'Keine passenden Titel',
+    'library.emptyText': 'Versuche eine andere Suche oder setze die Filter zurück.',
+    'library.resetFilters': 'Filter zurücksetzen',
+    'library.errorTitle': 'Archiv konnte nicht geladen werden',
+    'library.errorText': 'Die lokalen JSON-Dateien fehlen oder sind blockiert. Starte das Projekt über einen lokalen Webserver und versuche es erneut.',
+    'library.retry': 'Erneut versuchen',
+    'library.chipSearch': 'Suche: „{value}“',
+    'library.chipType': 'Typ: {value}',
+    'library.chipUniverse': 'Universum: {value}',
+    'library.chipPhase': 'Phase {value}',
+    'library.chipYear': 'Jahr: {value}',
+    'library.chipGenre': 'Genre: {value}',
+    'phases.kicker': 'Marvel Cinematic Universe',
+    'phases.title': 'MCU-Phasen',
+    'phases.cardName': 'Phase {n}',
+    'phases.infinity': 'Die Infinity-Saga',
+    'phases.multiverse': 'Die Multiversum-Saga',
+    'phases.titles': '{count} Titel',
+    'phases.titleOne': '1 Titel',
+    'phases.explore': 'Phase ansehen',
+    'universes.kicker': 'Marvel-Welten',
+    'universes.title': 'Universen',
+    'universes.subtitle': 'Wähle ein Universum, um das Archiv zu filtern.',
+    'universes.entries': '{count} Titel',
+    'universes.explore': 'Universum entdecken',
+    'modal.cast': 'Hauptbesetzung',
+    'modal.close': 'Details schließen',
+    'modal.original': 'Originaltitel',
+    'modal.director': 'Regie',
+    'modal.creator': 'Idee',
+    'modal.runtime': 'Laufzeit',
+    'modal.episodes': 'Folgen',
+    'modal.seasons': 'Staffeln',
+    'modal.episodeRuntime': 'Folgenlänge',
+    'modal.release': 'Erschienen',
+    'modal.universe': 'Universum',
+    'modal.phase': 'MCU-Phase',
+    'modal.timeline': 'Zeitleiste',
+    'modal.franchise': 'Reihe',
+    'modal.rating': 'TMDB-Wertung',
+    'modal.imdb': 'IMDb',
+    'modal.minutes': '{n} Min.',
+    'modal.hoursMinutes': '{h} Std. {m} Min.',
+    'modal.seasonCount': '{n} Staffeln',
+    'modal.seasonOne': '1 Staffel',
+    'modal.episodeCount': '{n} Folgen',
+    'modal.noOverview': 'Für diesen Titel ist noch keine Inhaltsangabe verfügbar.',
+    'modal.featured': 'Empfohlen',
+    'sort.release': 'Erscheinungsreihenfolge',
+    'sort.chrono': 'Erzählchronologie',
+    'sort.newest': 'Neueste zuerst',
+    'sort.oldest': 'Älteste zuerst',
+    'sort.rating': 'Beste Bewertung',
+    'type.movie': 'Film',
+    'type.series': 'Serie',
+    'type.animation': 'Animation',
+    'type.special': 'Special',
+    'filter.allUniverses': 'Alle Universen',
+    'filter.allPhases': 'Alle Phasen',
+    'filter.allYears': 'Alle Jahre',
+    'filter.allGenres': 'Alle Genres',
+    'filter.allTypes': 'Alle Typen',
+    'misc.viewDetails': 'Details ansehen',
+    'misc.rating': 'TMDB',
+    'misc.loading': 'Archiv wird geladen…',
+    'misc.retryFailed': 'Das Archiv konnte nicht geladen werden. Prüfe die lokalen Datendateien.',
+    'misc.noData': '—',
+    'misc.featured': 'Empfohlen',
+    'misc.randomFail': 'Das Archiv lädt noch.',
+    'library.type': 'Produktionstyp',
+    'library.removeFilter': '{value} entfernen',
+  },
 };
 
 const UNIVERSE_LABELS = {
-  'MCU': { en: 'Marvel Cinematic Universe', fa: 'دنیای سینمایی مارول' },
-  'Marvel Television': { en: 'Marvel Television', fa: 'تلویزیون مارول' },
-  'X-Men Universe': { en: 'X-Men Universe', fa: 'دنیای مردان ایکس' },
-  "Sony's Spider-Man Universe": { en: "Sony's Spider-Man Universe", fa: 'دنیای مرد عنکبوتی سونی' },
-  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس' },
-  'Raimi Spider-Man Trilogy': { en: 'Raimi Spider-Man Trilogy', fa: 'سه‌گانه سم ریمی' },
-  'The Amazing Spider-Man': { en: 'The Amazing Spider-Man', fa: 'مرد عنکبوتی شگفت‌انگیز' },
-  'Fantastic Four': { en: 'Fantastic Four', fa: 'چهار شگفت‌انگیز' },
-  'Blade': { en: 'Blade', fa: 'بلید' },
-  'Marvel Knights': { en: 'Marvel Knights', fa: 'شوالیه‌های مارول' },
-  'Ghost Rider': { en: 'Ghost Rider', fa: 'گوست رایدر' },
-  'Other Marvel Adaptations': { en: 'Other Marvel Adaptations', fa: 'اقتباس‌های دیگر مارول' },
-  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول' },
+  'MCU': { en: 'Marvel Cinematic Universe', fa: 'دنیای سینمایی مارول', de: 'Marvel Cinematic Universe' },
+  'Marvel Television': { en: 'Marvel Television', fa: 'تلویزیون مارول', de: 'Marvel Television' },
+  'X-Men Universe': { en: 'X-Men Universe', fa: 'دنیای مردان ایکس', de: 'X-Men-Universum' },
+  "Sony's Spider-Man Universe": { en: "Sony's Spider-Man Universe", fa: 'دنیای مرد عنکبوتی سونی', de: 'Sonys Spider-Man-Universum' },
+  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس', de: 'Spider-Verse' },
+  'Raimi Spider-Man Trilogy': { en: 'Raimi Spider-Man Trilogy', fa: 'سه‌گانه سم ریمی', de: 'Raimi-Spider-Man-Trilogie' },
+  'The Amazing Spider-Man': { en: 'The Amazing Spider-Man', fa: 'مرد عنکبوتی شگفت‌انگیز', de: 'The Amazing Spider-Man' },
+  'Fantastic Four': { en: 'Fantastic Four', fa: 'چهار شگفت‌انگیز', de: 'Fantastic Four' },
+  'Blade': { en: 'Blade', fa: 'بلید', de: 'Blade' },
+  'Marvel Knights': { en: 'Marvel Knights', fa: 'شوالیه‌های مارول', de: 'Marvel Knights' },
+  'Ghost Rider': { en: 'Ghost Rider', fa: 'گوست رایدر', de: 'Ghost Rider' },
+  'Other Marvel Adaptations': { en: 'Other Marvel Adaptations', fa: 'اقتباس‌های دیگر مارول', de: 'Weitere Marvel-Adaptionen' },
+  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول', de: 'Marvel Animation' },
 };
 
 const CATEGORY_LABELS = {
-  'MCU': { en: 'MCU', fa: 'MCU' },
-  'X-Men Universe': { en: 'X-Men Universe', fa: 'دنیای مردان ایکس' },
-  'Sony Spider-Man Universe': { en: 'Sony Spider-Man', fa: 'مرد عنکبوتی سونی' },
-  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس' },
-  'Other Marvel Adaptations': { en: 'Other Marvel', fa: 'اقتباس‌های دیگر مارول' },
-  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول' },
+  'MCU': { en: 'MCU', fa: 'MCU', de: 'MCU' },
+  'X-Men Universe': { en: 'X-Men Universe', fa: 'دنیای مردان ایکس', de: 'X-Men-Universum' },
+  'Sony Spider-Man Universe': { en: 'Sony Spider-Man', fa: 'مرد عنکبوتی سونی', de: 'Sonys Spider-Man' },
+  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس', de: 'Spider-Verse' },
+  'Other Marvel Adaptations': { en: 'Other Marvel', fa: 'اقتباس‌های دیگر مارول', de: 'Weitere Marvel' },
+  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول', de: 'Marvel Animation' },
+};
+
+const GENRE_LABELS_DE = {
+  Action: 'Action',
+  Adventure: 'Abenteuer',
+  'Science Fiction': 'Science-Fiction',
+  Fantasy: 'Fantasy',
+  Drama: 'Drama',
+  Thriller: 'Thriller',
+  Animation: 'Animation',
+  Comedy: 'Komödie',
+  Crime: 'Krimi',
+  Mystery: 'Mystery',
+  Horror: 'Horror',
+  Family: 'Familie',
+  Romance: 'Romantik',
+  War: 'Krieg',
+  History: 'Historie',
+  'TV Movie': 'Fernsehfilm',
+  Western: 'Western',
+  Music: 'Musik',
+  'Action & Adventure': 'Action & Abenteuer',
+  'Sci-Fi & Fantasy': 'Sci-Fi & Fantasy',
+  Kids: 'Kinder',
+  Documentary: 'Dokumentation',
 };
 
 const GENRE_LABELS = {
@@ -243,36 +358,36 @@ const GENRE_LABELS = {
   Music: 'موسیقی',
   'Action & Adventure': 'اکشن و ماجراجویی',
   'Sci-Fi & Fantasy': 'علمی‌تخیلی و فانتزی',
-  'Kids': 'کودکان',
-  'Documentary': 'مستند',
+  Kids: 'کودکان',
+  Documentary: 'مستند',
 };
 
 
 const FRANCHISE_LABELS = {
-  'Raimi Trilogy': { en: 'Raimi Trilogy', fa: 'سه‌گانه ریمی' },
-  'Amazing Spider-Man': { en: 'Amazing Spider-Man', fa: 'مرد عنکبوتی شگفت‌انگیز' },
-  'Fantastic Four': { en: 'Fantastic Four', fa: 'چهار شگفت‌انگیز' },
-  'Blade': { en: 'Blade', fa: 'بلید' },
-  'Marvel Knights': { en: 'Marvel Knights', fa: 'شوالیه‌های مارول' },
-  'Ghost Rider': { en: 'Ghost Rider', fa: 'گوست رایدر' },
-  'X-Men Television': { en: 'X-Men Television', fa: 'تلویزیون مردان ایکس' },
-  'X-Men Animation': { en: 'X-Men Animation', fa: 'انیمیشن مردان ایکس' },
-  'Spider-Man Animation': { en: 'Spider-Man Animation', fa: 'انیمیشن مرد عنکبوتی' },
-  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول' },
-  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس' },
-  "Sony's Spider-Man Universe": { en: "Sony's Spider-Man Universe", fa: 'دنیای مرد عنکبوتی سونی' },
-  'Marvel Cinematic Universe': { en: 'Marvel Cinematic Universe', fa: 'دنیای سینمایی مارول' },
-  'Marvel Television': { en: 'Marvel Television', fa: 'تلویزیون مارول' },
-  'Fox X-Men': { en: 'Fox X-Men', fa: 'مردان ایکس فاکس' },
+  'Raimi Trilogy': { en: 'Raimi Trilogy', fa: 'سه‌گانه ریمی', de: 'Raimi-Trilogie' },
+  'Amazing Spider-Man': { en: 'Amazing Spider-Man', fa: 'مرد عنکبوتی شگفت‌انگیز', de: 'The Amazing Spider-Man' },
+  'Fantastic Four': { en: 'Fantastic Four', fa: 'چهار شگفت‌انگیز', de: 'Fantastic Four' },
+  'Blade': { en: 'Blade', fa: 'بلید', de: 'Blade' },
+  'Marvel Knights': { en: 'Marvel Knights', fa: 'شوالیه‌های مارول', de: 'Marvel Knights' },
+  'Ghost Rider': { en: 'Ghost Rider', fa: 'گوست رایدر', de: 'Ghost Rider' },
+  'X-Men Television': { en: 'X-Men Television', fa: 'تلویزیون مردان ایکس', de: 'X-Men (TV)' },
+  'X-Men Animation': { en: 'X-Men Animation', fa: 'انیمیشن مردان ایکس', de: 'X-Men (Animation)' },
+  'Spider-Man Animation': { en: 'Spider-Man Animation', fa: 'انیمیشن مرد عنکبوتی', de: 'Spider-Man (Animation)' },
+  'Marvel Animation': { en: 'Marvel Animation', fa: 'انیمیشن مارول', de: 'Marvel Animation' },
+  'Spider-Verse': { en: 'Spider-Verse', fa: 'اسپایدرورس', de: 'Spider-Verse' },
+  "Sony's Spider-Man Universe": { en: "Sony's Spider-Man Universe", fa: 'دنیای مرد عنکبوتی سونی', de: 'Sonys Spider-Man-Universum' },
+  'Marvel Cinematic Universe': { en: 'Marvel Cinematic Universe', fa: 'دنیای سینمایی مارول', de: 'Marvel Cinematic Universe' },
+  'Marvel Television': { en: 'Marvel Television', fa: 'تلویزیون مارول', de: 'Marvel Television' },
+  'Fox X-Men': { en: 'Fox X-Men', fa: 'مردان ایکس فاکس', de: 'Fox X-Men' },
 };
 
 const CHRONO_SPECIAL = {
-  'TVA / Outside Time': 'TVA / خارج از زمان',
-  '1960s · Earth-828': 'دهه ۱۹۶۰ · زمین ۸۲۸',
+  'TVA / Outside Time': { fa: 'TVA / خارج از زمان', de: 'TVA / Außerhalb der Zeit' },
+  '1960s · Earth-828': { fa: 'دهه ۱۹۶۰ · زمین ۸۲۸', de: '1960er · Erde-828' },
 };
 const SAGA_LABELS = {
-  'The Infinity Saga': { en: 'The Infinity Saga', fa: 'حماسهٔ بی‌نهایت' },
-  'The Multiverse Saga': { en: 'The Multiverse Saga', fa: 'حماسهٔ چندجهانی' },
+  'The Infinity Saga': { en: 'The Infinity Saga', fa: 'حماسهٔ بی‌نهایت', de: 'Die Infinity-Saga' },
+  'The Multiverse Saga': { en: 'The Multiverse Saga', fa: 'حماسهٔ چندجهانی', de: 'Die Multiversum-Saga' },
 };
 
 let currentLang = 'en';
@@ -280,7 +395,7 @@ let currentLang = 'en';
 export function getLang() {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === 'fa' || stored === 'en') return stored;
+    if (stored === 'en' || stored === 'fa' || stored === 'de') return stored;
   } catch {
     /* storage unavailable */
   }
@@ -288,10 +403,11 @@ export function getLang() {
 }
 
 export function setLang(lang) {
-  currentLang = lang === 'fa' ? 'fa' : 'en';
+  currentLang = lang === 'fa' ? 'fa' : lang === 'de' ? 'de' : 'en';
   document.documentElement.lang = currentLang;
   document.documentElement.dir = currentLang === 'fa' ? 'rtl' : 'ltr';
   document.body.classList.toggle('lang-fa', currentLang === 'fa');
+  document.body.classList.toggle('lang-de', currentLang === 'de');
   try {
     localStorage.setItem(STORAGE_KEY, currentLang);
   } catch {
@@ -313,13 +429,15 @@ export const isRtl = () => currentLang === 'fa';
 export function formatNumber(value, lang = currentLang) {
   const number = Number(value);
   if (!Number.isFinite(number)) return '—';
-  return new Intl.NumberFormat(lang === 'fa' ? 'fa-IR' : 'en-US').format(number);
+  const locale = lang === 'fa' ? 'fa-IR' : lang === 'de' ? 'de-DE' : 'en-US';
+  return new Intl.NumberFormat(locale).format(number);
 }
 
 export function formatYear(value, lang = currentLang) {
   const number = Number(value);
   if (!Number.isFinite(number)) return '—';
-  return new Intl.NumberFormat(lang === 'fa' ? 'fa-IR' : 'en-US', { useGrouping: false }).format(number);
+  const locale = lang === 'fa' ? 'fa-IR' : lang === 'de' ? 'de-DE' : 'en-US';
+  return new Intl.NumberFormat(locale, { useGrouping: false }).format(number);
 }
 
 export function formatRating(value) {
@@ -333,13 +451,18 @@ export function formatRuntime(minutes, lang = currentLang) {
   if (value < 60) return t('modal.minutes', { n: formatNumber(value, lang) });
   const hours = Math.floor(value / 60);
   const rest = value % 60;
-  if (!rest) return lang === 'fa' ? `${formatNumber(hours, lang)} ساعت` : `${hours}h`;
+  if (!rest) {
+    if (lang === 'fa') return `${formatNumber(hours, lang)} ساعت`;
+    if (lang === 'de') return `${formatNumber(hours, lang)} Std.`;
+    return `${hours}h`;
+  }
   return t('modal.hoursMinutes', { h: formatNumber(hours, lang), m: formatNumber(rest, lang) });
 }
 
 export function phaseLabel(phase, lang = currentLang) {
-  const number = formatNumber(phase, lang);
-  return lang === 'fa' ? `فاز ${number}` : `Phase ${number}`;
+  const number = formatNumber(phase, 'en');
+  if (lang === 'fa') return `فاز ${number}`;
+  return `Phase ${number}`;
 }
 
 export function universeLabel(value, lang = currentLang) {
@@ -356,7 +479,9 @@ export function categoryLabel(value, lang = currentLang) {
 
 export function genreLabel(value, lang = currentLang) {
   if (!value) return t('misc.noData');
-  return lang === 'fa' ? GENRE_LABELS[value] || value : value;
+  if (lang === 'fa') return GENRE_LABELS[value] || value;
+  if (lang === 'de') return GENRE_LABELS_DE[value] || value;
+  return value;
 }
 
 
@@ -368,11 +493,18 @@ export function franchiseLabel(value, lang = currentLang) {
 
 export function chronoLabel(value, lang = currentLang) {
   if (!value) return t('misc.noData');
-  if (lang !== 'fa') return value;
-  if (CHRONO_SPECIAL[value]) return CHRONO_SPECIAL[value];
-  const decade = value.match(/^(\d{4})s$/);
-  if (decade) return `دهه ${formatNumber(decade[1], 'fa')}`;
-  return value.replace(/\d+/g, (number) => formatNumber(number, 'fa'));
+  if (lang === 'fa') {
+    if (CHRONO_SPECIAL[value]) return CHRONO_SPECIAL[value].fa;
+    const decade = value.match(/^(\d{4})s$/);
+    if (decade) return `دهه ${formatNumber(decade[1], 'fa')}`;
+    return value.replace(/\d+/g, (number) => formatNumber(number, 'fa'));
+  }
+  if (lang === 'de') {
+    if (CHRONO_SPECIAL[value]) return CHRONO_SPECIAL[value].de || value;
+    const decade = value.match(/^(\d{4})s$/);
+    if (decade) return `${decade[1]}er`;
+  }
+  return value;
 }
 export function sagaLabel(value, lang = currentLang) {
   if (!value) return t('misc.noData');
@@ -388,16 +520,16 @@ export function recordTypeLabel(record, lang = currentLang) {
 
 export function recordTitle(record, lang = currentLang) {
   const titles = record.title || {};
-  return [titles[lang], titles.en, titles.fa, titles.original]
+  return [titles[lang], titles.en, titles.de, titles.fa, titles.original]
     .find((value) => typeof value === 'string' && value.trim())?.trim()
-    || (lang === 'fa' ? 'عنوان ثبت نشده' : 'Untitled');
+    || (lang === 'fa' ? 'عنوان ثبت نشده' : lang === 'de' ? 'Ohne Titel' : 'Untitled');
 }
 
 export function recordOverview(record, lang = currentLang) {
   const overviews = record.overview || {};
-  return [overviews[lang], overviews.en, overviews.fa]
+  return [overviews[lang], overviews.en, overviews.de, overviews.fa]
     .find((value) => typeof value === 'string' && value.trim())?.trim()
-    || (lang === 'fa' ? 'خلاصهٔ داستان هنوز در دسترس نیست.' : 'A synopsis is not available yet.');
+    || (lang === 'fa' ? 'خلاصهٔ داستان هنوز در دسترس نیست.' : lang === 'de' ? 'Noch keine Inhaltsangabe verfügbar.' : 'A synopsis is not available yet.');
 }
 
 export function applyStaticTranslations() {

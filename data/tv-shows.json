@@ -15,11 +15,13 @@
     "title": {
       "en": "Blade: The Series",
       "fa": "بلید: سریال",
-      "original": "Blade: The Series"
+      "original": "Blade: The Series",
+      "de": "Blade: The Series"
     },
     "overview": {
       "en": "Blade is a half-man, half-vampire who employs his extraordinary powers in a crusade to save mankind from the demonic creatures who walk the night. Set in Detroit, Blade investigates the vampire house of Chthon. Along the way he forms an uneasy alliance with Krista Starr, a former military veteran who becomes entrenched in the world of vampires while investigating the murder of her twin brother.",
-      "fa": "بلید، موجودی نیمه‌انسان و نیمه‌خون‌آشام، از قدرت‌های خارق‌العاده‌اش برای نجات بشر از موجودات شب استفاده می‌کند. او در دیترویت دربارهٔ خاندان خون‌آشام کتون تحقیق می‌کند و با کریستا استار، نظامی سابقی که هنگام تحقیق دربارهٔ قتل برادر دوقلویش وارد دنیای خون‌آشام‌ها شده، اتحادی پرتنش شکل می‌دهد."
+      "fa": "بلید، موجودی نیمه‌انسان و نیمه‌خون‌آشام، از قدرت‌های خارق‌العاده‌اش برای نجات بشر از موجودات شب استفاده می‌کند. او در دیترویت دربارهٔ خاندان خون‌آشام کتون تحقیق می‌کند و با کریستا استار، نظامی سابقی که هنگام تحقیق دربارهٔ قتل برادر دوقلویش وارد دنیای خون‌آشام‌ها شده، اتحادی پرتنش شکل می‌دهد.",
+      "de": "Der Halbvampir Blade kämpft in Detroit gegen die Vampirkaste der Chthons. Dabei verbündet er sich mit der Ex-Soldatin Krista Starr, die den Mord an ihrem Bruder aufklären will."
     },
     "releaseDate": "2006-06-28",
     "year": 2006,
@@ -93,11 +95,13 @@
     "title": {
       "en": "Marvel's Agents of S.H.I.E.L.D.",
       "fa": "ماموران ش.ی.ل.د",
-      "original": "Marvel's Agents of S.H.I.E.L.D."
+      "original": "Marvel's Agents of S.H.I.E.L.D.",
+      "de": "Marvel’s Agents of S.H.I.E.L.D."
     },
     "overview": {
       "en": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary.",
-      "fa": "مامور فیل کولسن افرادی را از سراسر جهان برای حضور در گروهی ویژه بنام ش.ی.ل.د جمع اوری می‌کند . این گروه در مورد نیرو‌های ناشناس ، تاریک و فراطبیعی تحقیق می‌کند و همچنین از مردم عادی در برابر غیر عادی‌ها حفاظت می‌کند . گروه ماموران فیل کولسن شامل افرادی مانند مامور گرنت وارد بطور ویژه اموزش دیده در زمینه‌های جاسوسی و رزمی ، مامور ملیندا می خلبان متخصص و هنرمند رزمی ، مامور لیو فیتز یک مهندس به تمام معنا و در اخر مامور جِما سیمونز یک نابغه در زمینه های شیمی و زیست شناسی ، می‌باشند . در این گروه نابغه ها و بهترین‌ها یه همکار جدید نیز بنام اسکای هم حضور دارد که وظیفه‌ی هکری و مدیریت کامپیوتر ها را برعهده دارد."
+      "fa": "مامور فیل کولسن افرادی را از سراسر جهان برای حضور در گروهی ویژه بنام ش.ی.ل.د جمع اوری می‌کند . این گروه در مورد نیرو‌های ناشناس ، تاریک و فراطبیعی تحقیق می‌کند و همچنین از مردم عادی در برابر غیر عادی‌ها حفاظت می‌کند . گروه ماموران فیل کولسن شامل افرادی مانند مامور گرنت وارد بطور ویژه اموزش دیده در زمینه‌های جاسوسی و رزمی ، مامور ملیندا می خلبان متخصص و هنرمند رزمی ، مامور لیو فیتز یک مهندس به تمام معنا و در اخر مامور جِما سیمونز یک نابغه در زمینه های شیمی و زیست شناسی ، می‌باشند . در این گروه نابغه ها و بهترین‌ها یه همکار جدید نیز بنام اسکای هم حضور دارد که وظیفه‌ی هکری و مدیریت کامپیوتر ها را برعهده دارد.",
+      "de": "Phil Coulson stellt bei S.H.I.E.L.D. ein Team zusammen, das weltweit das Neue, Seltsame und Unbekannte untersucht – und die Normalen vor dem Außergewöhnlichen schützt."
     },
     "releaseDate": "2013-09-24",
     "year": 2013,
@@ -172,11 +176,13 @@
     "title": {
       "en": "Marvel's Agent Carter",
       "fa": "مأمور کارتر مارول",
-      "original": "Marvel's Agent Carter"
+      "original": "Marvel's Agent Carter",
+      "de": "Marvel’s Agent Carter"
     },
     "overview": {
       "en": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers.",
-      "fa": "سال ۱۹۴۶ است و با بازگشت مردان از جنگ، پگی کارتر در محیط کار به حاشیه رانده می‌شود. او در سازمان مخفی ذخیرهٔ علمی راهبردی، میان کارهای اداری و مأموریت‌های پنهانی برای هاوارد استارک تعادل برقرار می‌کند؛ در حالی که باید با زندگی مستقل در آمریکا و فقدان استیو راجرز، عشق زندگی‌اش، کنار بیاید."
+      "fa": "سال ۱۹۴۶ است و با بازگشت مردان از جنگ، پگی کارتر در محیط کار به حاشیه رانده می‌شود. او در سازمان مخفی ذخیرهٔ علمی راهبردی، میان کارهای اداری و مأموریت‌های پنهانی برای هاوارد استارک تعادل برقرار می‌کند؛ در حالی که باید با زندگی مستقل در آمریکا و فقدان استیو راجرز، عشق زندگی‌اش، کنار بیاید.",
+      "de": "1946 wird Peggy Carter nach dem Krieg an den Rand gedrängt. Beim geheimen SSR balanciert sie Büroarbeit und geheime Missionen für Howard Stark – und ein Leben als alleinstehende Frau."
     },
     "releaseDate": "2015-01-06",
     "year": 2015,
@@ -249,11 +255,13 @@
     "title": {
       "en": "Marvel's Daredevil",
       "fa": "بی باک",
-      "original": "Marvel's Daredevil"
+      "original": "Marvel's Daredevil",
+      "de": "Marvel’s Daredevil"
     },
     "overview": {
       "en": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
-      "fa": "‫حادثه‌ای عجیب اتفاق می‌افتد، پسرکی جوان جان پیرمردی را در حادثه تصادف نجات می‌دهد اما نجات جانش بهایی گذاف به همراه دارت و آن نابینایی پسرک است. به کم استاد نابینایش توانست قابلیت‌های ادراکی خود را به حد بی‌نهایت برساند. و اینک مت مرداک در روز وکیل و در شب قهرمانی نقاب برچهره به دنبال عدالت است."
+      "fa": "‫حادثه‌ای عجیب اتفاق می‌افتد، پسرکی جوان جان پیرمردی را در حادثه تصادف نجات می‌دهد اما نجات جانش بهایی گذاف به همراه دارت و آن نابینایی پسرک است. به کم استاد نابینایش توانست قابلیت‌های ادراکی خود را به حد بی‌نهایت برساند. و اینک مت مرداک در روز وکیل و در شب قهرمانی نقاب برچهره به دنبال عدالت است.",
+      "de": "Der blinde Anwalt Matt Murdock nutzt seine geschärften Sinne, um nachts in Hell’s Kitchen als Daredevil gegen das Verbrechen zu kämpfen."
     },
     "releaseDate": "2015-04-10",
     "year": 2015,
@@ -326,11 +334,13 @@
     "title": {
       "en": "Marvel's Jessica Jones",
       "fa": "جسیکا جونز",
-      "original": "Marvel's Jessica Jones"
+      "original": "Marvel's Jessica Jones",
+      "de": "Marvel’s Jessica Jones"
     },
     "overview": {
       "en": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City.",
-      "fa": "جسیکا جونز از بیماری اختلال روانی و استرس رنج می‌برد و این مسئله باعث می‌شود تا لباس ابرقهرمانی خود را کنار بگذارد و به جای آن تبدیل به یک کارآگاه خصوصی شود و..."
+      "fa": "جسیکا جونز از بیماری اختلال روانی و استرس رنج می‌برد و این مسئله باعث می‌شود تا لباس ابرقهرمانی خود را کنار بگذارد و به جای آن تبدیل به یک کارآگاه خصوصی شود و...",
+      "de": "Nach dem jähen Ende ihrer kurzen Superheldenkarriere baut Jessica Jones als Privatdetektivin ihr Leben neu auf – und landet immer wieder bei Fällen mit außergewöhnlichen Menschen."
     },
     "releaseDate": "2015-11-20",
     "year": 2015,
@@ -402,11 +412,13 @@
     "title": {
       "en": "Marvel's Luke Cage",
       "fa": "لوک کیج",
-      "original": "Marvel's Luke Cage"
+      "original": "Marvel's Luke Cage",
+      "de": "Marvel’s Luke Cage"
     },
     "overview": {
       "en": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire.",
-      "fa": "مردی که به اشتباه متهم شده و در یک آزمایش خرابکارانه به او قدرت و دوام فوق‌العاده‌ای داده شده، از زندان فرار می‌کند تا به یک ابرقهرمان استخدامی تبدیل شود."
+      "fa": "مردی که به اشتباه متهم شده و در یک آزمایش خرابکارانه به او قدرت و دوام فوق‌العاده‌ای داده شده، از زندان فرار می‌کند تا به یک ابرقهرمان استخدامی تبدیل شود.",
+      "de": "Durch ein sabotiertes Experiment erhält ein zu Unrecht verurteilter Mann Superkräfte. Aus dem Gefängnis entkommen, wird er zum Superhelden für Hire."
     },
     "releaseDate": "2016-09-30",
     "year": 2016,
@@ -479,11 +491,13 @@
     "title": {
       "en": "Legion",
       "fa": "لژیون",
-      "original": "Legion"
+      "original": "Legion",
+      "de": "Legion"
     },
     "overview": {
       "en": "David Haller, AKA Legion, is a troubled young man who may be more than human. Diagnosed as schizophrenic, David has been in and out of psychiatric hospitals for years. But after a strange encounter with a fellow patient, he’s confronted with the possibility that the voices he hears and the visions he sees might be real.",
-      "fa": "این سریال که بر اساس کمیک های مارول ساخته شده و بخشی از دنیای سینمایی مجموعه X-Men می باشد، بر روی شخصیت \"دیوید هالر\" تمرکز دارد که به عنوان یک بیمار اسکیزوفرنی تشخیص داده شده است که تظاهر می‌کند بیماری روانی دارد، اما واضح است که او چیزی فراتر از انسان است و در حال گسترش و نیرومند کردن قدرت تخیل اش می باشد..."
+      "fa": "این سریال که بر اساس کمیک های مارول ساخته شده و بخشی از دنیای سینمایی مجموعه X-Men می باشد، بر روی شخصیت \"دیوید هالر\" تمرکز دارد که به عنوان یک بیمار اسکیزوفرنی تشخیص داده شده است که تظاهر می‌کند بیماری روانی دارد، اما واضح است که او چیزی فراتر از انسان است و در حال گسترش و نیرومند کردن قدرت تخیل اش می باشد...",
+      "de": "David Haller, genannt Legion, gilt als schizophren. Doch nach einer seltsamen Begegnung ahnt er, dass die Stimmen und Visionen vielleicht real sind – und er mehr als menschlich ist."
     },
     "releaseDate": "2017-02-08",
     "year": 2017,
@@ -556,11 +570,13 @@
     "title": {
       "en": "Marvel's Iron Fist",
       "fa": "آیرون فیست",
-      "original": "Marvel's Iron Fist"
+      "original": "Marvel's Iron Fist",
+      "de": "Marvel’s Iron Fist"
     },
     "overview": {
       "en": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny.",
-      "fa": "دنی رند ۱۵ سال پس از آنکه گمان می‌رفت مرده است، دوباره ظاهر می‌شود. اکنون، با قدرت مشت آهنین، او به دنبال بازپس‌گیری گذشته و تحقق سرنوشت خود است."
+      "fa": "دنی رند ۱۵ سال پس از آنکه گمان می‌رفت مرده است، دوباره ظاهر می‌شود. اکنون، با قدرت مشت آهنین، او به دنبال بازپس‌گیری گذشته و تحقق سرنوشت خود است.",
+      "de": "15 Jahre nach seinem vermeintlichen Tod taucht Danny Rand wieder auf. Mit der Kraft der eisernen Faust will er seine Vergangenheit zurückgewinnen und sein Schicksal erfüllen."
     },
     "releaseDate": "2017-03-17",
     "year": 2017,
@@ -633,11 +649,13 @@
     "title": {
       "en": "Marvel's The Defenders",
       "fa": "مدافعان",
-      "original": "Marvel's The Defenders"
+      "original": "Marvel's The Defenders",
+      "de": "Marvel’s The Defenders"
     },
     "overview": {
       "en": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces to take on common enemies as a sinister conspiracy threatens New York City.",
-      "fa": "دردویل، جسیکا جونز، لوک کیج و آیرون فیست با هم متحد می‌شوند تا در حالی که توطئه‌ای شوم شهر نیویورک را تهدید می‌کند، با دشمنان مشترک خود مقابله کنند."
+      "fa": "دردویل، جسیکا جونز، لوک کیج و آیرون فیست با هم متحد می‌شوند تا در حالی که توطئه‌ای شوم شهر نیویورک را تهدید می‌کند، با دشمنان مشترک خود مقابله کنند.",
+      "de": "Daredevil, Jessica Jones, Luke Cage und Iron Fist tun sich zusammen, um eine dunkle Verschwörung zu stoppen, die New York bedroht."
     },
     "releaseDate": "2017-08-18",
     "year": 2017,
@@ -711,11 +729,13 @@
     "title": {
       "en": "Marvel's Inhumans",
       "fa": "ناانسان‌های مارول",
-      "original": "Marvel's Inhumans"
+      "original": "Marvel's Inhumans",
+      "de": "Marvel’s Inhumans"
     },
     "overview": {
       "en": "After the Royal Family of Inhumans is splintered by a military coup, they barely escape to Hawaii where their surprising interactions with the lush world and humanity around them may prove to not only save them, but Earth itself.",
-      "fa": "پس از یک کودتای نظامی، خانوادهٔ سلطنتی ناانسان‌ها از هم می‌پاشد و به‌سختی به هاوایی می‌گریزد. برخوردهای غیرمنتظرهٔ آن‌ها با طبیعت و انسان‌های پیرامونشان شاید نه‌فقط خودشان، بلکه زمین را نیز نجات دهد."
+      "fa": "پس از یک کودتای نظامی، خانوادهٔ سلطنتی ناانسان‌ها از هم می‌پاشد و به‌سختی به هاوایی می‌گریزد. برخوردهای غیرمنتظرهٔ آن‌ها با طبیعت و انسان‌های پیرامونشان شاید نه‌فقط خودشان، بلکه زمین را نیز نجات دهد.",
+      "de": "Nach einem Militärputsch flieht die königliche Familie der Inhumans nach Hawaii. Die Begegnung mit der Menschheit könnte ihre letzte Rettung sein."
     },
     "releaseDate": "2017-09-29",
     "year": 2017,
@@ -788,11 +808,13 @@
     "title": {
       "en": "The Gifted",
       "fa": "بااستعداد",
-      "original": "The Gifted"
+      "original": "The Gifted",
+      "de": "The Gifted"
     },
     "overview": {
       "en": "A suburban couple's ordinary lives are rocked by the sudden discovery that their children possess mutant powers. Forced to go on the run from a hostile government, the family joins up with an underground network of mutants and must fight to survive.",
-      "fa": "زندگی عادی یک خانواده با کشف قدرت‌های جهش‌یافتهٔ فرزندانشان زیرورو می‌شود. آن‌ها برای فرار از دولتی دشمن‌خو به شبکه‌ای زیرزمینی از جهش‌یافته‌ها می‌پیوندند و برای زنده ماندن مبارزه می‌کنند."
+      "fa": "زندگی عادی یک خانواده با کشف قدرت‌های جهش‌یافتهٔ فرزندانشان زیرورو می‌شود. آن‌ها برای فرار از دولتی دشمن‌خو به شبکه‌ای زیرزمینی از جهش‌یافته‌ها می‌پیوندند و برای زنده ماندن مبارزه می‌کنند.",
+      "de": "Das Leben eines Vorstadtpaares gerät aus den Fugen, als es erfährt, dass seine Kinder Mutantenkräfte haben. Auf der Flucht vor dem Staat schließen sie sich einem Untergrundnetzwerk an."
     },
     "releaseDate": "2017-10-02",
     "year": 2017,
@@ -865,11 +887,13 @@
     "title": {
       "en": "Marvel's The Punisher",
       "fa": "مجازات گر",
-      "original": "Marvel's The Punisher"
+      "original": "Marvel's The Punisher",
+      "de": "Marvel’s The Punisher"
     },
     "overview": {
       "en": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
-      "fa": "فرانک هنگام رانندگی در ایالت میشیگان، برای خرید نوشیدنی وارد رستورانی می‌شود که کنار جاده قرار دارد. اما از آنجایی که دوری کردن از دردسر، هرگز برای او آسان نبوده‌است. هنگامیکه یک دشمن خطرناک درصدد به دام انداختن فرانک و ریچل برمی‌آید، آنها تصمیم به فرار می‌گیرند. از سوی دیگر، مدنی سرزده به سراغ روسو می‌رود و…"
+      "fa": "فرانک هنگام رانندگی در ایالت میشیگان، برای خرید نوشیدنی وارد رستورانی می‌شود که کنار جاده قرار دارد. اما از آنجایی که دوری کردن از دردسر، هرگز برای او آسان نبوده‌است. هنگامیکه یک دشمن خطرناک درصدد به دام انداختن فرانک و ریچل برمی‌آید، آنها تصمیم به فرار می‌گیرند. از سوی دیگر، مدنی سرزده به سراغ روسو می‌رود و…",
+      "de": "Ein ehemaliger Marine will die Mörder seiner Familie bestrafen und gerät dabei in eine militärische Verschwörung."
     },
     "releaseDate": "2017-11-17",
     "year": 2017,
@@ -942,11 +966,13 @@
     "title": {
       "en": "Marvel's Runaways",
       "fa": "فراری‌های مارول",
-      "original": "Marvel's Runaways"
+      "original": "Marvel's Runaways",
+      "de": "Marvel’s Runaways"
     },
     "overview": {
       "en": "Every teenager thinks their parents are evil. What if you found out they actually were? Six diverse teenagers who can barely stand each other must unite against a common foe – their parents.",
-      "fa": "همهٔ نوجوان‌ها گاهی فکر می‌کنند والدینشان آدم‌های بدی‌اند؛ اما اگر این تصور واقعیت داشته باشد چه؟ شش نوجوان متفاوت که حتی به‌سختی یکدیگر را تحمل می‌کنند، باید علیه دشمن مشترکشان، یعنی والدین خود، متحد شوند."
+      "fa": "همهٔ نوجوان‌ها گاهی فکر می‌کنند والدینشان آدم‌های بدی‌اند؛ اما اگر این تصور واقعیت داشته باشد چه؟ شش نوجوان متفاوت که حتی به‌سختی یکدیگر را تحمل می‌کنند، باید علیه دشمن مشترکشان، یعنی والدین خود، متحد شوند.",
+      "de": "Jeder Teenager hält seine Eltern für böse – doch was, wenn sie es wirklich sind? Sechs Jugendliche müssen sich gegen einen gemeinsamen Feind verbünden: ihre Eltern."
     },
     "releaseDate": "2017-11-21",
     "year": 2017,
@@ -1020,11 +1046,13 @@
     "title": {
       "en": "Marvel's Cloak & Dagger",
       "fa": "شنل و خنجر مارول",
-      "original": "Marvel's Cloak & Dagger"
+      "original": "Marvel's Cloak & Dagger",
+      "de": "Marvel’s Cloak & Dagger"
     },
     "overview": {
       "en": "Two teenagers from very different backgrounds awaken to newly acquired superpowers which mysteriously link them to one another.",
-      "fa": "دو نوجوان از دو دنیای کاملاً متفاوت به قدرت‌های فراطبیعی تازه‌ای دست پیدا می‌کنند؛ قدرت‌هایی که به شکلی مرموز آن‌ها را به یکدیگر پیوند می‌دهد."
+      "fa": "دو نوجوان از دو دنیای کاملاً متفاوت به قدرت‌های فراطبیعی تازه‌ای دست پیدا می‌کنند؛ قدرت‌هایی که به شکلی مرموز آن‌ها را به یکدیگر پیوند می‌دهد.",
+      "de": "Zwei Teenager aus völlig verschiedenen Welten entdecken ihre Superkräfte – und sind auf mysteriöse Weise miteinander verbunden."
     },
     "releaseDate": "2018-06-07",
     "year": 2018,
@@ -1097,11 +1125,13 @@
     "title": {
       "en": "WandaVision",
       "fa": "وانداویژن",
-      "original": "WandaVision"
+      "original": "WandaVision",
+      "de": "WandaVision"
     },
     "overview": {
       "en": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
-      "fa": "سریال سبک کامیک های کلاسیک را با مدرن ترکیب می کند که در آن واندا ماکسیمف و ویژن دو موجود فوق العاده قدرتمند که در ایده آل های خود زندگی می کنند ..."
+      "fa": "سریال سبک کامیک های کلاسیک را با مدرن ترکیب می کند که در آن واندا ماکسیمف و ویژن دو موجود فوق العاده قدرتمند که در ایده آل های خود زندگی می کنند ...",
+      "de": "Wanda Maximoff und Vision führen ein perfektes Vorstadtleben. Doch die beiden beginnen zu ahnen, dass längst nicht alles so ist, wie es scheint."
     },
     "releaseDate": "2021-01-15",
     "year": 2021,
@@ -1174,11 +1204,13 @@
     "title": {
       "en": "The Falcon and the Winter Soldier",
       "fa": "فالکون و سرباز زمستان",
-      "original": "The Falcon and the Winter Soldier"
+      "original": "The Falcon and the Winter Soldier",
+      "de": "The Falcon and the Winter Soldier"
     },
     "overview": {
       "en": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
-      "fa": "پس از رویدادهای «انتقام‌جویان: پایان بازی»، سم ویلسون در نقش فالکون و باکی بارنز در نقش سرباز زمستان با هم همراه می‌شوند. ماجراجویی آن‌ها در سراسر جهان، توانایی‌ها و صبرشان را به آزمون می‌گذارد."
+      "fa": "پس از رویدادهای «انتقام‌جویان: پایان بازی»، سم ویلسون در نقش فالکون و باکی بارنز در نقش سرباز زمستان با هم همراه می‌شوند. ماجراجویی آن‌ها در سراسر جهان، توانایی‌ها و صبرشان را به آزمون می‌گذارد.",
+      "de": "Nach „Avengers: Endgame“ verbünden sich Sam Wilson und Bucky Barnes für ein globales Abenteuer, das ihre Fähigkeiten – und ihre Geduld – auf die Probe stellt."
     },
     "releaseDate": "2021-03-19",
     "year": 2021,
@@ -1251,11 +1283,13 @@
     "title": {
       "en": "Loki",
       "fa": "لوکی",
-      "original": "Loki"
+      "original": "Loki",
+      "de": "Loki"
     },
     "overview": {
       "en": "After stealing the Tesseract during the events of “Avengers: Endgame,” an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a “time variant” or help fix the timeline and stop a greater threat.",
-      "fa": "پس از دزدیده شدن مکعب کیهانی، لوکی به یک سازمان شرور و اسرارآمیز می پیوندد. او توسط یک دریچه تغییر زمان، دست به کارهای تبهکارانه و خطرناک می زند و..."
+      "fa": "پس از دزدیده شدن مکعب کیهانی، لوکی به یک سازمان شرور و اسرارآمیز می پیوندد. او توسط یک دریچه تغییر زمان، دست به کارهای تبهکارانه و خطرناک می زند و...",
+      "de": "Eine Variante von Loki landet bei der mysteriösen Zeitbehörde TVA. Er soll die Zeitlinie reparieren – oder aus der Existenz gelöscht werden."
     },
     "releaseDate": "2021-06-09",
     "year": 2021,
@@ -1327,11 +1361,13 @@
     "title": {
       "en": "Hawkeye",
       "fa": "هاکای",
-      "original": "Hawkeye"
+      "original": "Hawkeye",
+      "de": "Hawkeye"
     },
     "overview": {
       "en": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
-      "fa": "انتقامجوی سابق کلینت بارتون، مأموریت به ظاهر ساده‌ای دارد: برگشتن پیش خانواده‌اش برای کریسمس. امکان پذیر است؟ شایدبه کمک کیت بیشاپ، کماندار ۲۲ ساله‌ای که رویای قهرمان شدن دارد."
+      "fa": "انتقامجوی سابق کلینت بارتون، مأموریت به ظاهر ساده‌ای دارد: برگشتن پیش خانواده‌اش برای کریسمس. امکان پذیر است؟ شایدبه کمک کیت بیشاپ، کماندار ۲۲ ساله‌ای که رویای قهرمان شدن دارد.",
+      "de": "Clint Barton will einfach nur Weihnachten mit seiner Familie verbringen. Mit der jungen Bogenschützin Kate Bishop muss er sich jedoch mit einem Geist aus seiner Vergangenheit auseinandersetzen."
     },
     "releaseDate": "2021-11-24",
     "year": 2021,
@@ -1404,11 +1440,13 @@
     "title": {
       "en": "Moon Knight",
       "fa": "شوالیه ماه",
-      "original": "Moon Knight"
+      "original": "Moon Knight",
+      "de": "Moon Knight"
     },
     "overview": {
       "en": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt.",
-      "fa": "هنگامی که استیون گرانت، کارمند خوش‌اخلاق‌ مغازه کادو فروشی، گرفتار از حال رفتن‌ها و خاطرات یک زندگی دیگر می‌شود، متوجه می‌شود که دچار اختلال چند‌هویتی شده و یک بدن را با مارک اسپکتور مزدور به اشتراک می‌گذارد. هنگامی که دشمنان استیون/مارک به آن‌ها نزدیک می‌شوند، آن‌ها باید از پس هویت‌های پیچیده خود را بر بیایند و در عین حال در میان خدایان قدرتمند مصر در یک راز مرگبار پیش می‌روند."
+      "fa": "هنگامی که استیون گرانت، کارمند خوش‌اخلاق‌ مغازه کادو فروشی، گرفتار از حال رفتن‌ها و خاطرات یک زندگی دیگر می‌شود، متوجه می‌شود که دچار اختلال چند‌هویتی شده و یک بدن را با مارک اسپکتور مزدور به اشتراک می‌گذارد. هنگامی که دشمنان استیون/مارک به آن‌ها نزدیک می‌شوند، آن‌ها باید از پس هویت‌های پیچیده خود را بر بیایند و در عین حال در میان خدایان قدرتمند مصر در یک راز مرگبار پیش می‌روند.",
+      "de": "Der sanfte Museumsshop-Angestellte Steven Grant hat Aussetzer und Erinnerungen an ein anderes Leben. Er teilt seinen Körper mit dem Söldner Marc Spector – und gerät in ein tödliches Rätsel der ägyptischen Götter."
     },
     "releaseDate": "2022-03-30",
     "year": 2022,
@@ -1481,11 +1519,13 @@
     "title": {
       "en": "Ms. Marvel",
       "fa": "خانم مارول",
-      "original": "Ms. Marvel"
+      "original": "Ms. Marvel",
+      "de": "Ms. Marvel"
     },
     "overview": {
       "en": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?",
-      "fa": "کامالا خان دانش‌آموزی موفق، عاشق بازی‌های ویدیویی و نویسندهٔ پرشور داستان‌های هواداری است که قهرمانان، به‌ویژه کاپیتان مارول، را تحسین می‌کند. او در خانه و مدرسه احساس می‌کند جای خود را پیدا نکرده؛ تا اینکه مانند قهرمانان محبوبش قدرت‌های ویژه‌ای به دست می‌آورد. اما آیا داشتن قدرت واقعاً زندگی را آسان‌تر می‌کند؟"
+      "fa": "کامالا خان دانش‌آموزی موفق، عاشق بازی‌های ویدیویی و نویسندهٔ پرشور داستان‌های هواداری است که قهرمانان، به‌ویژه کاپیتان مارول، را تحسین می‌کند. او در خانه و مدرسه احساس می‌کند جای خود را پیدا نکرده؛ تا اینکه مانند قهرمانان محبوبش قدرت‌های ویژه‌ای به دست می‌آورد. اما آیا داشتن قدرت واقعاً زندگی را آسان‌تر می‌کند؟",
+      "de": "Kamala Khan ist eine begeisterte Gamerin und Superhelden-Fan – besonders von Captain Marvel. Als sie selbst Kräfte bekommt, wird ihr Leben kompliziert."
     },
     "releaseDate": "2022-06-08",
     "year": 2022,
@@ -1558,11 +1598,13 @@
     "title": {
       "en": "She-Hulk: Attorney at Law",
       "fa": "شی هالک‌ : وکیل دادگستری",
-      "original": "She-Hulk: Attorney at Law"
+      "original": "She-Hulk: Attorney at Law",
+      "de": "She-Hulk: Die Anwältin"
     },
     "overview": {
       "en": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
-      "fa": "جنیفر والترز وکیل جوانی است که در میانه سی سالگی خود، ویژگی های ابر قهرمانی هالک شگفت انگیز را به دست می آورد و..."
+      "fa": "جنیفر والترز وکیل جوانی است که در میانه سی سالگی خود، ویژگی های ابر قهرمانی هالک شگفت انگیز را به دست می آورد و...",
+      "de": "Jennifer Walters ist eine 30-jährige Anwältin – und ein grüner, fast zwei Meter großer Hulk. Ihr Alltag ist alles andere als einfach."
     },
     "releaseDate": "2022-08-18",
     "year": 2022,
@@ -1634,11 +1676,13 @@
     "title": {
       "en": "Secret Invasion",
       "fa": "تهاجم مخفی",
-      "original": "Secret Invasion"
+      "original": "Secret Invasion",
+      "de": "Secret Invasion"
     },
     "overview": {
       "en": "Nick Fury and Talos discover a faction of shapeshifting Skrulls who have been infiltrating Earth for years.",
-      "fa": "شاهد بازگشت نیک فیوری هستیم که حالا وارد ماموریتی می‌شود که تصمیم ندارد در آن از کسی کمک بگیرد. درواقع نیک فیوری در تلاش است تا دوباره هویت خود را باز پس بگیرد و نژاد اسکرال به‌دنبال متوقف کردن او هستند."
+      "fa": "شاهد بازگشت نیک فیوری هستیم که حالا وارد ماموریتی می‌شود که تصمیم ندارد در آن از کسی کمک بگیرد. درواقع نیک فیوری در تلاش است تا دوباره هویت خود را باز پس بگیرد و نژاد اسکرال به‌دنبال متوقف کردن او هستند.",
+      "de": "Nick Fury und Talos entdecken eine Fraktion formwandelnder Skrulls, die sich seit Jahren auf der Erde eingenistet haben."
     },
     "releaseDate": "2023-06-21",
     "year": 2023,
@@ -1711,11 +1755,13 @@
     "title": {
       "en": "Echo",
       "fa": "اکو",
-      "original": "Echo"
+      "original": "Echo",
+      "de": "Echo"
     },
     "overview": {
       "en": "Pursued by Wilson Fisk's criminal empire, Maya's journey brings her home and she must confront her own family and legacy.",
-      "fa": "تحت تعقیب امپراتوری جنایتکار ویلسون فیسک، سفر مایا او را به خانه می‌کشاند و او باید با خانواده و میراث خود روبرو شود."
+      "fa": "تحت تعقیب امپراتوری جنایتکار ویلسون فیسک، سفر مایا او را به خانه می‌کشاند و او باید با خانواده و میراث خود روبرو شود.",
+      "de": "Auf der Flucht vor Wilson Fisks Verbrecherimperium kehrt Maya in ihre Heimat zurück – und muss sich ihrer Familie und ihrem Erbe stellen."
     },
     "releaseDate": "2024-01-09",
     "year": 2024,
@@ -1786,11 +1832,13 @@
     "title": {
       "en": "Agatha All Along",
       "fa": "آگاتا تمام مدت",
-      "original": "Agatha All Along"
+      "original": "Agatha All Along",
+      "de": "Agatha All Along"
     },
     "overview": {
       "en": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
-      "fa": "آگاتا جادوگر شرور، به کمک تین از افسون واندا آزاد می شود و تصمیم می گیرد با کمک گروهی از زنان جادوگر، به جاده جادوگرها، تنها جایی که می تواند قدرت از دست رفته جادوگران را بازگرداند، برود..."
+      "fa": "آگاتا جادوگر شرور، به کمک تین از افسون واندا آزاد می شود و تصمیم می گیرد با کمک گروهی از زنان جادوگر، به جاده جادوگرها، تنها جایی که می تواند قدرت از دست رفته جادوگران را بازگرداند، برود...",
+      "de": "Agatha Harkness versammelt einen Hexenzirkel und begibt sich auf den Hexenweg – hinab, immer weiter hinab."
     },
     "releaseDate": "2024-09-18",
     "year": 2024,
@@ -1862,11 +1910,13 @@
     "title": {
       "en": "Daredevil: Born Again",
       "fa": "دردویل:  دوباره متولد می شود",
-      "original": "Daredevil: Born Again"
+      "original": "Daredevil: Born Again",
+      "de": "Daredevil: Born Again"
     },
     "overview": {
       "en": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
-      "fa": "مت مرداک، یک وکیل نابینا با توانایی‌های فراانسانی، در حال مبارزه برای عدالت از طریق دفتر حقوقی شلوغش است، در حالی که ویلسون فیسک، رئیس سابق مافیا، به دنبال تلاش‌های سیاسی خود در نیویورک است. زمانی که هویت‌های گذشته هر دو نفر شروع به ظهور می‌کند، هر دو مرد خود را در یک مسیر برخورد اجتناب‌ناپذیر می‌یابند."
+      "fa": "مت مرداک، یک وکیل نابینا با توانایی‌های فراانسانی، در حال مبارزه برای عدالت از طریق دفتر حقوقی شلوغش است، در حالی که ویلسون فیسک، رئیس سابق مافیا، به دنبال تلاش‌های سیاسی خود در نیویورک است. زمانی که هویت‌های گذشته هر دو نفر شروع به ظهور می‌کند، هر دو مرد خود را در یک مسیر برخورد اجتناب‌ناپذیر می‌یابند.",
+      "de": "Der blinde Anwalt Matt Murdock kämpft mit seiner Kanzlei für Gerechtigkeit, während Wilson Fisk politische Ambitionen verfolgt. Ihre alten Identitäten holen beide ein."
     },
     "releaseDate": "2025-03-04",
     "year": 2025,
@@ -1941,11 +1991,13 @@
     "title": {
       "en": "Ironheart",
       "fa": "قلب آهنین",
-      "original": "Ironheart"
+      "original": "Ironheart",
+      "de": "Ironheart"
     },
     "overview": {
       "en": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
-      "fa": "ریری ویلیامز، نابغه‌ای جوان و سازنده‌ی زرهی پیشرفته، پس از بازگشت به شیکاگو درگیر نبردی مرموز میان علم و جادو می‌شود. حالا او باید با تهدیدی جادویی روبه‌رو شود که آینده‌اش را برای همیشه تغییر خواهد داد."
+      "fa": "ریری ویلیامز، نابغه‌ای جوان و سازنده‌ی زرهی پیشرفته، پس از بازگشت به شیکاگو درگیر نبردی مرموز میان علم و جادو می‌شود. حالا او باید با تهدیدی جادویی روبه‌رو شود که آینده‌اش را برای همیشه تغییر خواهد داد.",
+      "de": "Riri Williams, junge Erfinderin aus Chicago, tritt mit ihren Iron-Suits gegen Magie an – und gerät dabei an den charismatischen Parker Robbins, den Hood."
     },
     "releaseDate": "2025-06-24",
     "year": 2025,

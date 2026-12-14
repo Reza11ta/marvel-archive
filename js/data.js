@@ -32,6 +32,7 @@ function normalizeRecord(record) {
   const searchText = normalizeText([
     title.en,
     title.fa,
+    title.de,
     title.original,
     record.universe,
     record.category,

@@ -168,7 +168,7 @@ function populateFilters() {
     { value: 'all', label: t('filter.allGenres') },
     ...state.genres
       .slice()
-      .sort((a, b) => genreLabel(a).localeCompare(genreLabel(b), state.lang === 'fa' ? 'fa' : 'en'))
+      .sort((a, b) => genreLabel(a).localeCompare(genreLabel(b), state.lang === 'fa' ? 'fa' : state.lang === 'de' ? 'de' : 'en'))
       .map((genre) => ({ value: genre, label: genreLabel(genre) })),
   ];
   state.genre = setSelectOptions(elements.genre, genreOptions, state.genre);
@@ -376,7 +376,7 @@ function renderSections() {
 
 function changeLanguage(lang) {
   if (lang === state.lang) return;
-  state.lang = lang === 'fa' ? 'fa' : 'en';
+  state.lang = lang === 'fa' ? 'fa' : lang === 'de' ? 'de' : 'en';
   setLang(state.lang);
   applyStaticTranslations();
   updateLangButtons();

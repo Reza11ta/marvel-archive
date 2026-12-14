@@ -53,6 +53,11 @@
 @media (max-width: 640px) {
   .shell { width: min(100% - 28px, var(--shell)); }
 
+  .lang-dock { padding: 7px 12px; }
+  .lang-dock .lang-switch button { height: 28px; min-width: 34px; }
+  .to-top { width: 44px; height: 44px; left: 14px; bottom: 14px; }
+  .toast { bottom: 84px; }
+
   .btn { min-height: 42px; padding-inline: 17px; font-size: 0.86rem; }
 
 
@@ -86,7 +91,7 @@
 
   .phase-grid { grid-template-columns: 1fr; gap: 10px; }
   .phase-card { min-height: 174px; padding: 18px; }
-  .phase-number { font-size: 2.65rem; }
+  .phase-number { font-size: 3rem; }
   .phase-name { margin-top: 14px; font-size: 1.08rem; }
   .universe-grid { grid-template-columns: 1fr; gap: 10px; }
   .universe-card { min-height: 138px; padding: 15px; }
@@ -137,7 +142,7 @@
 @media (max-width: 640px) {
   .archive-heading { flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
   .archive-heading p { font-size: 0.8rem; }
-  .archive-actions { width: 100%; justify-content: space-between; }
+  .archive-actions { width: auto; margin-inline-start: auto; justify-content: flex-end; }
   .type-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
   .type-tabs button { min-width: 0; height: 42px; padding-inline: 5px; font-size: 0.72rem; }
   .type-badge { font-size: 0.68rem; padding: 3px 6px; }

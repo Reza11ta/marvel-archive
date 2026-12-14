@@ -121,10 +121,10 @@ export function renderPhases(container, collections, records) {
       const countLabel = phase.count === 1 ? t('phases.titleOne') : t('phases.titles', { count: formatNumber(phase.count || 0) });
       return `<button type="button" class="phase-card" data-phase="${phase.phase}" aria-label="${escapeHtml(`${phaseLabel(phase.phase)} — ${countLabel}`)}">
         <span class="phase-top">
-          <span class="phase-number">${escapeHtml(formatNumber(phase.phase))}</span>
+          <span class="phase-number">${escapeHtml(formatNumber(phase.phase, 'en'))}</span>
           <span class="phase-count">${escapeHtml(countLabel)}</span>
         </span>
-        <span class="phase-name">${escapeHtml(t('phases.cardName', { n: formatNumber(phase.phase) }))}</span>
+        <span class="phase-name">${escapeHtml(t('phases.cardName', { n: formatNumber(phase.phase, 'en') }))}</span>
         <span class="phase-saga">${escapeHtml(saga)}</span>
         <span class="phase-bar" aria-hidden="true"><span style="--p:${percent}%"></span></span>
         <span class="phase-foot"><span>${escapeHtml(t('phases.explore'))}</span><span class="arrow" aria-hidden="true">→</span></span>
@@ -192,7 +192,7 @@ export function renderFiltersChips(container, state, labels, onRemove) {
   if (state.query.trim()) add('query', t('library.chipSearch', { value: state.query.trim() }));
   if (state.type !== 'all') add('type', t('library.chipType', { value: labels.type }));
   if (state.universe !== 'all') add('universe', t('library.chipUniverse', { value: labels.universe }));
-  if (state.phase !== 'all') add('phase', t('library.chipPhase', { value: formatNumber(state.phase) }));
+  if (state.phase !== 'all') add('phase', t('library.chipPhase', { value: formatNumber(state.phase, 'en') }));
   if (state.year !== 'all') add('year', t('library.chipYear', { value: formatNumber(state.year) }));
   if (state.genre !== 'all') add('genre', t('library.chipGenre', { value: labels.genre }));
 
